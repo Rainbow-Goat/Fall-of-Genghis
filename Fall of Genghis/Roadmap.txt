@@ -25,9 +25,9 @@ Moderate content:
     - Native American Tribes (Started)
     - The Rifian Caliphate (Advanced concept stage)
     - Holy Order of New Castille (Decisions almost done, needs loc and GFX + events)
-    - The Quebecois Occupation Zone (Started)
+    - The Occupied Territories (Started)
 Minor content:
-    - Kurdish Free State (Advanced concept stage)
+    - Kurdish Free State (Started)
     - The Pied-Rouge (Finished Concept Stage)
 
 V1.4 - Glory of the Gods

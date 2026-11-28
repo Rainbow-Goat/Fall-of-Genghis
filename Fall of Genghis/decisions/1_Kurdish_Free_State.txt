@@ -1,0 +1,98 @@
+political_decisions = {
+    alaska_1 = {
+        picture = map_alaska
+        potential = {
+            tag = KDS
+            NOT = { owns = 2631 }
+        }
+        allow = {
+            basic_chemistry = 1
+        }
+        effect = {
+            2631 = {
+                secede_province = THIS
+                life_rating = 5
+            }
+            2599 = {
+                secede_province = THIS
+                life_rating = 5
+            }
+            13 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+            15 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+        }
+    }
+
+    alaska_2 = {
+        picture = map_alaska
+        potential = {
+            tag = KDS
+            owns = 2631
+            NOT = { owns = 16 }
+        }
+        allow = {
+            medicine = 1
+        }
+        effect = {
+            21 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+            20 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+            19 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+            16 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+        }
+    }
+
+    alaska_3 = {
+        picture = map_alaska
+        potential = {
+            tag = KDS
+            owns = 16
+            NOT = { owns = 6 }
+        }
+        allow = {
+            inorganic_chemistry = 1
+        }
+        effect = {
+            6 = {
+                secede_province = THIS
+                life_rating = 5
+            }
+            7 = {
+                secede_province = THIS
+                life_rating = 5
+            }
+            8 = {
+                secede_province = THIS
+                life_rating = 5
+            }
+            17 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+            18 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+            2629 = {
+                secede_province = THIS
+                life_rating = 10
+            }
+        }
+    }
+}

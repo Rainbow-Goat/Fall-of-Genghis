@@ -124,6 +124,9 @@ negotiated_transfer_cb = {
 	good_relation_militancy_factor = 0
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		THIS = { ai = no } 
 		ai = no
 		number_of_states = 2 # annex if you want their last state
@@ -175,6 +178,9 @@ gunboat = {
 	
 	can_use = {
 		in_default = THIS
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 		OR =
 		{
@@ -314,6 +320,9 @@ afghan_jihad = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			AND = {
 				any_owned_province = { is_core = CHK }
@@ -405,6 +414,9 @@ destroy_caliphate = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		THIS = {
 			government = caliphate
 		}
@@ -467,6 +479,9 @@ conquest = {
 	crisis = no
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -602,6 +617,9 @@ add_to_sphere = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -655,6 +673,9 @@ take_from_sphere = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		this = { is_greater_power = yes }
 		is_greater_power = yes
 		NOT = { is_our_vassal = THIS }
@@ -972,6 +993,9 @@ acquire_state_small = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		number_of_states = 2 # annex if you want their last state
 		any_owned_province = {
 			not = { is_core = THIS }
@@ -1054,6 +1078,9 @@ acquire_state_medium = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		number_of_states = 2 # annex if you want their last state
 		any_owned_province = {
 			not = { is_core = THIS }
@@ -1136,6 +1163,9 @@ acquire_state_large = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		number_of_states = 2 # annex if you want their last state
 		any_owned_province = {
 			not = { is_core = THIS }
@@ -1218,6 +1248,9 @@ acquire_state_huge = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		number_of_states = 2 # annex if you want their last state
 		any_owned_province = {
 			not = { is_core = THIS }
@@ -1301,6 +1334,9 @@ place_in_the_sun_small = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		any_owned_province = {
 			is_colonial = yes
 		}
@@ -1360,6 +1396,9 @@ place_in_the_sun_medium = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		any_owned_province = {
 			is_colonial = yes
 		}
@@ -1419,6 +1458,9 @@ place_in_the_sun_large = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		any_owned_province = {
 			is_colonial = yes
 		}
@@ -1479,6 +1521,9 @@ place_in_the_sun_huge = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		any_owned_province = {
 			is_colonial = yes
 		}
@@ -1580,6 +1625,9 @@ cut_down_to_size = {
 	war_name = WAR_NAME
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 		is_disarmed = no
 		NOT = { tag = GHO }
@@ -1603,6 +1651,9 @@ cut_down_to_size_boxer = {
 	crisis = no
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 		is_disarmed = no
 	}
@@ -1658,6 +1709,9 @@ free_peoples_small = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { tag = GHO tag = SMA  tag = MED  tag = LRG  tag = HUG }
 		THIS = {
 			civilized = yes
@@ -1732,6 +1786,9 @@ free_peoples_medium = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { tag = GHO  tag = SMA  tag = MED  tag = LRG  tag = HUG }
 		THIS = {
 			civilized = yes
@@ -1806,6 +1863,9 @@ free_peoples_large = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { tag = GHO  tag = SMA  tag = MED  tag = LRG  tag = HUG }
 		THIS = {
 			civilized = yes
@@ -1880,6 +1940,9 @@ free_peoples_huge = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { tag = GHO  tag = SMA  tag = MED  tag = LRG  tag = HUG }
 		THIS = {
 			civilized = yes
@@ -1955,6 +2018,9 @@ liberate_country = {
 	
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 	}
 
@@ -2048,6 +2114,9 @@ dismantle_forts = {
 	
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { tag = GHO }
 		NOT = { is_our_vassal = THIS }
 	}
@@ -2101,6 +2170,9 @@ take_puppet = {
 	good_relation_militancy_factor = 1
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2185,6 +2257,9 @@ release_puppet = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		num_of_vassals_no_substates = 1
 		NOT = { is_our_vassal = THIS }
 		NOT = { tag = CAN }
@@ -2234,6 +2309,9 @@ make_puppet = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2296,6 +2374,9 @@ become_independent = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		is_our_vassal = THIS
 	}
 	
@@ -2356,6 +2437,9 @@ humiliate = {
 	war_name = WAR_HUMILIATE_NAME
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 		has_recently_lost_war = no
 		NOT = { tag = GHO }
@@ -2395,6 +2479,9 @@ demand_concession_casus_belli_small = {
 	always = no
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2453,6 +2540,9 @@ demand_concession_casus_belli_medium = {
 	always = no
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2511,6 +2601,9 @@ demand_concession_casus_belli_large = {
 	always = no
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2569,6 +2662,9 @@ demand_concession_casus_belli_huge = {
 	always = no
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2627,6 +2723,9 @@ establish_protectorate_casus_belli = {
 	always = no
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2691,6 +2790,9 @@ unification_humiliate_cb = {
 	always = yes
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2748,6 +2850,9 @@ unification_release_puppet_cb = {
 	always = yes
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2814,6 +2919,9 @@ unification_casus_belli = {
 	always = yes
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2887,6 +2995,9 @@ unification_annex_casus_belli = {
 	
 	always = yes
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -2952,6 +3063,9 @@ rude_boy = {
 	always = yes
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		badboy = 1
 		NOT = { is_our_vassal = THIS }
 	}
@@ -2993,6 +3107,9 @@ install_communist_gov_cb = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		THIS = {
 			# If actor is a great power
 			is_greater_power = yes
@@ -3072,6 +3189,9 @@ uninstall_communist_gov_cb = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		THIS = {
 			# If actor ruling party is not communist
 			NOT = {
@@ -3150,6 +3270,9 @@ mongol_subjugation = {
 	crisis = no
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 	}
 
@@ -3201,6 +3324,9 @@ take_capital = {
 	good_relation_militancy_factor = 1
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -3266,6 +3392,9 @@ conquest_low = {
 	crisis = no
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -3335,6 +3464,9 @@ conquest_tiny = {
 	crisis = no
 
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		OR = {
 			NOT = { has_country_flag = native_american }
 			year = 1880
@@ -3422,6 +3554,9 @@ manifest_destiny_cb = {
 	construction_speed = 1
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 		has_country_flag = native_american
 		is_vassal = no
@@ -3477,6 +3612,9 @@ war_against_natives_cb = {
 	construction_speed = 1
 	
 	can_use = {
+		NOT = {
+			THIS = { has_country_flag = war_justification_blocked }
+		}
 		NOT = { is_our_vassal = THIS }
 		has_country_flag = native_american
 		is_vassal = no
