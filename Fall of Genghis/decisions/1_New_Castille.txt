@@ -22,8 +22,36 @@ political_decisions = {
         }
     }
 
-    integrate_former_slaves_ncs = {
+    ncs_abolish_slavery = {
         picture = black_guy
+        potential = {
+            tag = NCS
+            has_country_flag = slavery_not_abolished
+            NOT = { has_country_flag = slave_revolt }
+        }
+        allow = {
+            war = no
+            ruling_party_ideology = liberal
+            state_n_government = 1
+            realism = 1
+            functionalism = 1
+        }
+        effect = {
+            prestige = 30
+            clr_country_flag = slavery_not_abolished
+            political_reform = no_slavery
+            any_pop = {
+                limit = {
+                    has_pop_culture = nuevo_castillian
+                }
+                militancy = 7
+                consciousness = 4
+            }
+        }
+    }
+
+    integrate_former_slaves_ncs = {
+        picture = free_slaves
         potential = {
             tag = NCS
             NOT = { has_country_flag = slavery_not_abolished }

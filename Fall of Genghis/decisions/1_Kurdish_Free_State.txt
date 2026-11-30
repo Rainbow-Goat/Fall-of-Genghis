@@ -2,7 +2,10 @@ political_decisions = {
     alaska_1 = {
         picture = map_alaska
         potential = {
-            tag = KDS
+            OR = {
+                tag = KDS
+                tag = CSD
+            }
             NOT = { owns = 2631 }
         }
         allow = {
@@ -31,7 +34,10 @@ political_decisions = {
     alaska_2 = {
         picture = map_alaska
         potential = {
-            tag = KDS
+            OR = {
+                tag = KDS
+                tag = CSD
+            }
             owns = 2631
             NOT = { owns = 16 }
         }
@@ -61,7 +67,10 @@ political_decisions = {
     alaska_3 = {
         picture = map_alaska
         potential = {
-            tag = KDS
+            OR = {
+                tag = KDS
+                tag = CSD
+            }
             owns = 16
             NOT = { owns = 6 }
         }
@@ -93,6 +102,107 @@ political_decisions = {
                 secede_province = THIS
                 life_rating = 10
             }
+        }
+    }
+
+    cores_kiowa_kds = {
+        picture = picture
+        potential = {
+            OR = {
+                tag = KDS
+                tag = CSD
+            }
+            NOT = { has_country_flag = kiowa_cored }
+            has_country_flag = kurdishfornia
+            owns = 21
+        }
+        allow = {
+            war = no
+            state_n_government = 1
+            KIO = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+        }
+        effect = {
+            prestige = 15
+            KIO = {
+                all_core = {
+                    add_core = THIS
+                }
+            }
+            set_country_flag = kiowa_cored
+        }
+    }
+
+    kds_claim_south = {
+        picture = picture
+        potential = {
+            tag = KDS
+            NOT = { has_country_flag = kurdishfornia }
+        }
+        allow = {
+            war = no
+            ideological_thought = 1
+        }
+        effect = {
+            set_country_flag = kurdishfornia
+            badboy = 10
+            MEX_85 = { add_core = THIS }
+            MEX_94 = { add_core = THIS }
+        }
+    }
+
+    kds_claim_more_south = {
+        picture = picture
+        potential = {
+            tag = KDS
+            has_country_flag = kurdishfornia
+            NOT = { has_country_flag = kurdish_penis }
+        }
+        allow = {
+            war = no
+            state_n_government = 1
+            owns = 87
+            owns = 94
+            owns = 97
+        }
+        effect = {
+            set_country_flag = kurdish_penis
+            badboy = 8
+            MEX_2138 = { add_core = THIS }
+            100 = { add_core = THIS }
+            101 = { add_core = THIS }
+            102 = { add_core = THIS }
+        }
+    }
+
+    kds_form_cascadia = {
+        picture = picture
+        potential = {
+            tag = KDS
+            has_country_flag = kurdish_penis
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            KDS = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+        }
+        effect = {
+            prestige = 25
+            change_tag = CSD
+            KDS = {
+                all_core = {
+                    add_core = CSD
+                    remove_core = KDS
+                }
+            }
+            add_country_modifier = { name = home_of_the_free duration = -1 }
         }
     }
 }

@@ -19,15 +19,15 @@ V1.3 - The Great Plains
 - Rework to the starting map of North America (Finished)
 - Unique colonial mechanic for N. America (Finished)
 - Extensive content
-    - Quebec (Finished concept stage)
+    - Quebec (Finished Concept Stage)
     - Nova Scotia (Almost done, just needs loc and GFX)
 Moderate content:
     - Native American Tribes (Started)
     - The Rifian Caliphate (Advanced concept stage)
-    - Holy Order of New Castille (Decisions almost done, needs loc and GFX + events)
+    - Holy Order of New Castille (Decisions almost done, needs loc and GFX + 1 event)
     - The Occupied Territories (Started)
 Minor content:
-    - Kurdish Free State (Started)
+    - Kurdish Free State (Almost done, just needs loc and GFX)
     - The Pied-Rouge (Finished Concept Stage)
 
 V1.4 - Glory of the Gods

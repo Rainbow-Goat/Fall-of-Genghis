@@ -277,3 +277,36 @@ federal_republic = {
 	duration = 48
 	appoint_ruling_party = yes
 }
+
+fascist_monarchy = {
+	fascist = yes
+
+	election = no
+	flagType = monarchy
+}
+
+divine_monarchy = {
+	liberal = yes
+	conservative = yes
+	reactionary = yes
+	fascist = yes
+	socialist = yes
+	
+	election = yes
+	duration = 48
+	appoint_ruling_party = yes
+	flagType = monarchy
+}
+
+revolutionary_republic = {
+	liberal = yes
+	conservative = yes
+	socialist = yes
+	communist = yes
+	fascist = yes
+	anarcho_liberal = yes
+
+	election = yes
+	duration = 48
+	flagtype = republic
+}
