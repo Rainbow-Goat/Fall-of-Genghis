@@ -91,10 +91,9 @@ V2.0 - A New Dawn
 - Potentially porting the mod to HPM or some sort of Hybrid, depends on if I have any competent team members to help me with that.
 - Expanding on the country path selector system / adding additional options to it.
 
-Updates that will be worked on when I have finished base content for the entire mod (V1.9 and beyond):
-(These updates may be worked on in whatever order I feel like, they may be roadmapped eventually but for now the Century of Humiliation is the 1.9 rework and the rest are unscheduled)
+Updates that will be worked on when I have finished base content for the entire mod (V2.1 and beyond):
+(These updates may be worked on in whatever order I feel like, they might be added to the roadmap eventually)
 (They are also way more oriented towards SP than MP)
-(Century of Humiliation is probably gonna be the 1.9 update, just cause that region is quite secluded and is gonna be somewhat barebones for MP reasons before then)
 
 
 
