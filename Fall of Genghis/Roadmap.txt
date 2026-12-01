@@ -19,7 +19,7 @@ V1.3 - The Great Plains (Active development)
 - Rework to the starting map of North America (Finished)
 - Unique colonial mechanic for N. America (Finished)
 - Extensive content
-    - Quebec (Finished Concept Stage)
+    - Quebec (Started)
     - Nova Scotia (Done, just needs loc and GFX)
 Moderate content:
     - Native American Tribes (Started)

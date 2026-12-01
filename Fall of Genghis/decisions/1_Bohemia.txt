@@ -39,6 +39,17 @@ political_decisions = {
             AUS_647 = { add_core = THIS }
             AUS_654 = { add_core = THIS }
         }
+        ai_will_do = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = { year = 1850 }
+            }
+            modifier = {
+                factor = 0
+                has_global_flag = AI_Bohemia_HSE
+            }
+        }
     }
 
     three_crowns = {

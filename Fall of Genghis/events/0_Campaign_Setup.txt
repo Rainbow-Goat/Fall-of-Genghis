@@ -77,7 +77,7 @@ country_event = {
 country_event = {
     id = 120102
     title = "Country Path Selector Page I"
-    desc = "120102D"
+    desc = "country_path_descriptor_generic"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -117,7 +117,7 @@ country_event = {
 country_event = {
     id = 120107
     title = "Country Path Selector Page II"
-    desc = "120107D"
+    desc = "country_path_descriptor_generic"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -157,7 +157,7 @@ country_event = {
 country_event = {
     id = 120112
     title = "Country Path Selector Page III"
-    desc = "120112D"
+    desc = "country_path_descriptor_generic"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -183,8 +183,8 @@ country_event = {
     }
 
     option = {
-        name = "Return to the First Page"
-        country_event = 120102
+        name = "Next Page"
+        country_event = 120117
     }
 
     option = {
@@ -195,9 +195,49 @@ country_event = {
 }
 
 country_event = {
+    id = 120117
+    title = "Country Path Selector Page IV"
+    desc = "country_path_descriptor_generic"
+    picture = Country_Path_Selector
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = "Quebec"
+        country_event = 120118
+    }
+    
+    option = {
+        name = "The Occupied Nova Scotian Territories"
+        country_event = 120119
+    }
+
+    option = {
+        name = "(This one does nothing)"
+        country_event = 120120
+    }
+
+    option = {
+        name = "(This one too)"
+        country_event = 120121
+    }
+
+    option = {
+        name = "Return to the First Page"
+        country_event = 120102
+    }
+
+    option = {
+        name = "Return to the Main Menu"
+        country_event = 120100
+    }
+
+}
+
+country_event = {
     id = 120103
     title = "Country Path Selector: Burgundy"
-    desc = "120103D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -229,7 +269,7 @@ country_event = {
 country_event = {
     id = 120104
     title = "Country Path Selector: France"
-    desc = "120104D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -261,20 +301,20 @@ country_event = {
 country_event = {
     id = 120105
     title = "Country Path Selector: Bohemia"
-    desc = "120105D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
     
     option = {
-        name = "Holy Slavic Empire"
+        name = "Unite the Empire"
         set_global_flag = AI_Bohemia_HSE
         country_event = 120102
     }
     
     option = {
-        name = "Holy Slavic Union"
-        set_global_flag = AI_Bohemia_HSU
+        name = "Unite the Three Crowns"
+        set_global_flag = AI_Bohemia_BHA
         country_event = 120102
     }
 
@@ -287,7 +327,7 @@ country_event = {
 country_event = {
     id = 120106
     title = "Country Path Selector: Bulgaria"
-    desc = "120106D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -313,7 +353,7 @@ country_event = {
 country_event = {
     id = 120108
     title = "Country Path Selector: Russia"
-    desc = "120108D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -345,7 +385,7 @@ country_event = {
 country_event = {
     id = 120109
     title = "Country Path Selector: Ukraine"
-    desc = "120109D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -371,7 +411,7 @@ country_event = {
 country_event = {
     id = 120110
     title = "Country Path Selector: Castille"
-    desc = "120110D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -397,7 +437,7 @@ country_event = {
 country_event = {
     id = 120111
     title = "Country Path Selector: Prussia"
-    desc = "120111D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -423,7 +463,7 @@ country_event = {
 country_event = {
     id = 120113
     title = "Country Path Selector: Cappadocia"
-    desc = "120113D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -455,7 +495,7 @@ country_event = {
 country_event = {
     id = 120114
     title = "Country Path Selector: Venice"
-    desc = "120114D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -481,7 +521,7 @@ country_event = {
 country_event = {
     id = 120115
     title = "Country Path Selector: Taichiud"
-    desc = "120115D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -507,7 +547,7 @@ country_event = {
 country_event = {
     id = 120116
     title = "Country Path Selector: Scandinavia"
-    desc = "120116D"
+    desc = "country_path_descriptor_subevent"
     picture = Country_Path_Selector
     
     is_triggered_only = yes
@@ -527,5 +567,75 @@ country_event = {
     option = {
         name = "Keep it random"
         country_event = 120112
+    }
+}
+
+country_event = {
+    id = 120118
+    title = "Country Path Selector: Quebec"
+    desc = "country_path_descriptor_subevent"
+    picture = Country_Path_Selector
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = "A Liberal Constitution"
+        QUE = { set_country_flag = AI_Quebec_Liberal }
+        country_event = 120117
+    }
+    
+    option = {
+        name = "A Federal Constitution"
+        QUE = { set_country_flag = AI_Quebec_Federal }
+        country_event = 120117
+    }
+
+    option = {
+        name = "A Integralist Constitution"
+        QUE = { set_country_flag = AI_Quebec_Integralist }
+        country_event = 120117
+    }
+
+    option = {
+        name = "Imperial RP Path"
+        QUE = { set_country_flag = AI_Quebec_Imperial }
+        country_event = 120117
+    }
+
+    option = {
+        name = "Keep it random"
+        country_event = 120117
+    }
+}
+
+country_event = {
+    id = 120119
+    title = "Country Path Selector: The Occupied Nova Scotian Territories"
+    desc = "country_path_descriptor_subevent"
+    picture = Country_Path_Selector
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = "A Quebecois Governor"
+        CAN = { set_country_flag = AI_quebecois_path }
+        country_event = 120117
+    }
+    
+    option = {
+        name = "A Nova Scotian Governor"
+        CAN = { set_country_flag = AI_avalonian_path }
+        country_event = 120117
+    }
+
+    option = {
+        name = "A Revolutionary Governor"
+        CAN = { set_country_flag = AI_revolutionary_path }
+        country_event = 120117
+    }
+
+    option = {
+        name = "Keep it random"
+        country_event = 120117
     }
 }

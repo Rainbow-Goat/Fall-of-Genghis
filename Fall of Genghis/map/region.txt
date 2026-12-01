@@ -1235,3 +1235,9 @@ canadie_loyal_text = {}
 canadie_secede_text = {}
 canadie_revolution_text = {}
 canadie_unite_text = {}
+
+#Dynamic loc - Quebec Constitution
+quebec_liberal_big_w = {}
+quebec_federalist_big_w = {}
+quebec_integralist_big_w = {}
+quebec_convention_fail = {}

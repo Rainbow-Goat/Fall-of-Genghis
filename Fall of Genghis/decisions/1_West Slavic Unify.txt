@@ -116,6 +116,13 @@ political_decisions = {
 			clr_country_flag = hidden_tooltip
 			set_global_flag = holy_slavic_empire
 		}
+		ai_will_do = {
+            factor = 1
+            modifier = {
+                factor = 0
+                has_global_flag = AI_Bohemia_BHA
+            }
+        }
 	}
 	
 	form_kingdom_of_slavia = {

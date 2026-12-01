@@ -1,0 +1,17 @@
+political_decisions = {
+    start_constitutional_convention_que = {
+        picture = brg_peace
+        potential = {
+            tag = QUE
+            NOT = { has_country_flag = constitutional_convention }
+        }
+        allow = {
+            war = no
+            state_n_government = 1
+        }
+        effect = {
+            set_country_flag = constitutional_convention
+            country_event = { id = 101326 days = 15 }
+        }
+    }
+}

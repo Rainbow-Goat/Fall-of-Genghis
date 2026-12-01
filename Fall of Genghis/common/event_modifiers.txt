@@ -1579,3 +1579,49 @@ home_of_the_free = {
 	political_reform_desire = 0.15
 	social_reform_desire = 0.15
 }
+
+#Quebec Constitution stuff
+#Admin modifiers
+que_liberal_administrators = {
+	administrative_efficiency_modifier = 0.1
+	global_pop_militancy_modifier = -0.1
+	global_pop_consciousness_modifier = -0.1
+}
+
+que_federal_administrators = {
+	administrative_efficiency_modifier = 0.1
+	core_pop_militancy_modifier = -0.1
+	core_pop_consciousness_modifier = -0.1
+}
+
+que_integralist_administrators = {
+	administrative_efficiency_modifier = 0.1
+	global_pop_militancy_modifier = 0.1
+	global_pop_consciousness_modifier = 0.1
+}
+#Political Structure
+que_strong_parliament = {}
+que_seperation_of_powers = {}
+que_centralised_power = {}
+#Status of French-Indian Territories
+que_fit_trade = {}
+que_fit_assimilate = {}
+que_fuck_fit = {}
+#Status of Language
+que_multilingual = {}
+que_bilingual = {}
+que_monolingual = {}
+#Military Structure
+que_large_military = {}
+que_meritocratic_military = {}
+que_racist_military = {}
+#Religious Policy
+que_secular = {} # Big migration boost
+que_freedom_of_faith = {} # Decent migration boost
+que_catholic = {} #Minor migration debuff
+
+
+liberal_temp = {}
+federalist_temp = {}
+integralist_temp = {}
+chaos_temp = {}

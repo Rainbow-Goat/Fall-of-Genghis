@@ -153,3 +153,482 @@ country_event = {
         }
     }
 }
+
+country_event = {
+    id = 101326
+    title = "Introduction Event"
+    desc = "101326D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Okie Dokie!"
+        set_variable = { which = liberal_rizz value = 0 }
+        set_variable = { which = federalist_rizz value = 0 }
+        set_variable = { which = integralist_rizz value = 0 }
+        country_event = { id = 101327 days = 15 }
+    }
+}
+
+country_event = {
+    id = 101327
+    title = "Administration"
+    desc = "101327D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Liberal Option"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_liberal_administrators duration = 7300 }
+        country_event = { id = 101328 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Federalist Option"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_federal_administrators duration = 7300 }
+        CAN = { add_country_modifier = { name = que_federal_administrators duration = 7300 } }
+        FIT = { add_country_modifier = { name = que_federal_administrators duration = 7300 } }
+        country_event = { id = 101328 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+        }
+    }
+
+    option = {
+        name = "Integralist Option"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_integralist_administrators duration = 7300 }
+        country_event = { id = 101328 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101328
+    title = "Political Structure"
+    desc = "101328D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Liberal Option"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_strong_parliament duration = -1 }
+        country_event = { id = 101329 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Federalist Option"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_seperation_of_powers duration = -1 }
+        country_event = { id = 101329 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "Integralist Option"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_centralised_power duration = -1 }
+        country_event = { id = 101329 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101329
+    title = "Status of the French-Indian Territories"
+    desc = "101329D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Liberal Option"
+        change_variable = { which = liberal_rizz value = 1 }
+        FIT = { add_country_modifier = { name = que_fit_trade duration = -1 } }
+        country_event = { id = 101330 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Federalist Option"
+        change_variable = { which = federalist_rizz value = 1 }
+        FIT = { add_country_modifier = { name = que_fit_assimilate duration = -1 } }
+        country_event = { id = 101330 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "Integralist Option"
+        change_variable = { which = integralist_rizz value = 1 }
+        FIT = { add_country_modifier = { name = que_fuck_fit duration = -1 } }
+        country_event = { id = 101330 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101330
+    title = "Status of Language"
+    desc = "101330D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Liberal Option"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_multilingual duration = -1 }
+        country_event = { id = 101331 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Federalist Option"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_bilingual duration = -1 }
+        country_event = { id = 101331 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+        }
+    }
+
+    option = {
+        name = "Integralist Option"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_monolingual duration = -1 }
+        country_event = { id = 101331 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101331
+    title = "Military Structure"
+    desc = "101331D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Liberal Option"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_large_military duration = 10950 }
+        country_event = { id = 101332 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "Federalist Option"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_meritocratic_military duration = 10950 }
+        country_event = { id = 101332 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+        }
+    }
+
+    option = {
+        name = "Integralist Option"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_racist_military duration = 10950 }
+        country_event = { id = 101332 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101332
+    title = "Religious Policy"
+    desc = "101332D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Liberal Option"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_secular duration = -1 }
+        country_event = { id = 101333 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Federalist Option"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_freedom_of_faith duration = -1 }
+        country_event = { id = 101333 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "Integralist Option"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_catholic duration = -1 }
+        country_event = { id = 101333 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101333
+    title = "The Convention Comes to an End"
+    desc = ""
+    picture = parliament
+    
+    is_triggered_only = yes
+    immediate = {
+        random_owned = {
+            limit = {
+                owner = {
+                    check_variable = { which = liberal_rizz value = 3 }
+                    NOT = { check_variable = { which = federalist_rizz value = 3 } }
+                    NOT = { check_variable = { which = integralist_rizz value = 3 } }
+                }
+            }
+            owner = {
+                set_country_flag = liberal_constitution
+                quebec_liberal_big_w = {} 
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    check_variable = { which = federalist_rizz value = 3 }
+                    NOT = { check_variable = { which = liberal_rizz value = 3 } }
+                    NOT = { check_variable = { which = integralist_rizz value = 3 } }
+                }
+            }
+            owner = {
+                set_country_flag = federalist_constitution
+                quebec_federalist_big_w = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    check_variable = { which = integralist_rizz value = 3 }
+                    NOT = { check_variable = { which = federalist_rizz value = 3 } }
+                    NOT = { check_variable = { which = liberal_rizz value = 3 } }
+                }
+            }
+            owner = {
+                set_country_flag = integralist_constitution
+                quebec_integralist_big_w = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    OR = {
+                        AND = {
+                            check_variable = { which = integralist_rizz value = 2 }
+                            check_variable = { which = federalist_rizz value = 2 }
+                            check_variable = { which = liberal_rizz value = 2 }
+                        }
+                        AND = {
+                            check_variable = { which = integralist_rizz value = 3 }
+                            check_variable = { which = federalist_rizz value = 3 }
+                        }
+                        AND = {
+                            check_variable = { which = integralist_rizz value = 3 }
+                            check_variable = { which = liberal_rizz value = 3 }
+                        }
+                        AND = {
+                            check_variable = { which = federalist_rizz value = 3 }
+                            check_variable = { which = liberal_rizz value = 3 }
+                        }
+                    }
+                }
+            }
+            owner = {
+                set_country_flag = convention_failed
+                quebec_convention_fail = {}
+            }
+        }
+    }
+
+    option = {
+        name = "Without a constitution society is lawless"
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = liberal_constitution
+                }
+            }
+            owner = {
+                add_country_modifier = { name = liberal_temp duration = -1 }
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = federalist_constitution
+                }
+            }
+            owner = {
+                add_country_modifier = { name = federalist_temp duration = -1 }
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = integralist_constitution
+                }
+            }
+            owner = {
+                add_country_modifier = { name = integralist_temp duration = -1 }
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = convention_failed
+                }
+            }
+            owner = {
+                add_country_modifier = { name = chaos_temp duration = -1 }
+            }
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
