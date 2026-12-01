@@ -75,6 +75,7 @@ FIT     = "countries/French-Indian Tribes.txt"
 TEX     = "countries/Texas.txt"
 ITE     = "countries/Islamic Texas.txt"
 CTE     = "countries/Catholic Texas.txt"
+AZT     = "countries/Aztec Empire.txt"
 
 #Egyptian Vassal States
 ANA     = "countries/Anatolia.txt"

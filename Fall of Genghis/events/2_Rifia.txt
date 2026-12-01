@@ -1,0 +1,36 @@
+country_event = {
+    id = 101350
+    title = "Fall of the Rifian Caliphate"
+    desc = "101350D"
+    major = yes
+    
+    trigger = {
+        tag = MEX
+        AND = {
+            NOT = {
+                owns = 129
+                owns = 134
+                owns = 137
+                owns = 96
+                owns = 87
+                owns = 100
+            }
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Long live the Empire!"
+        government = absolute_monarchy
+        prestige = -40
+        
+        ai_chance = {
+            factor = 1
+        }
+    }
+}

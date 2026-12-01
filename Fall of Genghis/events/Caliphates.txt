@@ -76,8 +76,8 @@ country_event = {
 		months = 1
 	}
 
-	title = "The fall of the Mexican Caliphate"
-	desc = "The Mexican Caliphate, which our scholars viewed as the true leader of islam, has fallen. Our nations religious leaders are in turmoil!"
+	title = "The fall of the Rifian Caliphate"
+	desc = "The Rifian Caliphate, which our scholars viewed as the true leader of islam, has fallen. Our nations religious leaders are in turmoil!"
 
 	option = {
 		name = "How could this happen!?"
@@ -197,6 +197,10 @@ country_event = {
 				government = caliphate
 			}
 			SCL = {
+				exists = no
+				government = caliphate
+			}
+			HNA = {
 				exists = no
 				government = caliphate
 			}

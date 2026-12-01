@@ -80,9 +80,9 @@ party = {
 
 	economic_policy = laissez_faire
 	trade_policy = free_trade
-	religious_policy = secularized
+	religious_policy = pro_atheism
 	citizenship_policy = limited_citizenship
-	war_policy = anti_military
+	war_policy = jingoism
 }
 
 party = {
@@ -106,11 +106,11 @@ party = {
 
 	ideology = liberal
 
-	economic_policy = state_capitalism
+	economic_policy = interventionism
 	trade_policy = protectionism
 	religious_policy = pro_atheism
 	citizenship_policy = residency
-	war_policy = jingoism
+	war_policy = pro_military
 }
 
 party = {
@@ -128,7 +128,7 @@ party = {
 }
 
 party = {
-	name = "CSA_communist"
+	name = "NCS_communist"
 	start_date = 1848.1.1
 	end_date = 2000.1.1
 
@@ -148,7 +148,7 @@ party = {
 
 	ideology = liberal
 
-	economic_policy = laissez_faire
+	economic_policy = interventionism
 	trade_policy = free_trade
 	religious_policy = pluralism
 	citizenship_policy = full_citizenship
@@ -178,9 +178,9 @@ party = {
 
 	economic_policy = laissez_faire
 	trade_policy = free_trade
-	religious_policy = secularized
+	religious_policy = pro_atheism
 	citizenship_policy = full_citizenship
-	war_policy = anti_military
+	war_policy = pro_military
 }
 
 party = {

@@ -128,7 +128,7 @@ party = {
 }
 
 party = {
-	name = "CSA_communist"
+	name = "SCR_communist"
 	start_date = 1848.1.1
 	end_date = 2000.1.1
 

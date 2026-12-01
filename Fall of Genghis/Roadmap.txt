@@ -1,30 +1,30 @@
 BEING DEVELOPED IN THE ORDER LISTED
 
-V1.2 - Riches of the Orient
+V1.2 - Riches of the Orient (Released 2026/11/15)
 Extensive content:
-    - Rashidun Caliphate (DONE)
-    - Egypt (DONE)
-    - Sultanate of Rum (DONE)
-    - Persia (DONE)
-        - Shia (DONE for now, will be revisited in the future.)
-        - Ilkhanate (DONE)
-        - Qajar (DONE)
+    - Rashidun Caliphate
+    - Egypt
+    - Sultanate of Rum
+    - Persia
+        - Shia Insurrection
+        - Ilkhanate
+        - Safavid Dynasty
 Moderate content:
-    - Afghanistan (DONE)
-    - Religious Mechanics (DONE)
+    - Afghanistan
+    - Religious Mechanics
 Minor content:
-    - Armenia (DONE)
+    - Armenia
 
-V1.3 - The Great Plains
+V1.3 - The Great Plains (Active development)
 - Rework to the starting map of North America (Finished)
 - Unique colonial mechanic for N. America (Finished)
 - Extensive content
     - Quebec (Finished Concept Stage)
-    - Nova Scotia (Almost done, just needs loc and GFX)
+    - Nova Scotia (Done, just needs loc and GFX)
 Moderate content:
     - Native American Tribes (Started)
-    - The Rifian Caliphate (Advanced concept stage)
-    - Holy Order of New Castille (Decisions almost done, needs loc and GFX + 1 event)
+    - The Rifian Caliphate (Done, just needs loc and GFX)
+    - Holy Order of New Castille (Done, needs loc and GFX)
     - The Occupied Territories (Started)
 Minor content:
     - Kurdish Free State (Almost done, just needs loc and GFX)
@@ -75,18 +75,41 @@ V1.8 - The Heart of Darkness
 - Zulu content 
 - Etc 
 
-Updates that will be worked on when I have extra time or once I get the urge to:
-(These updates may be worked on or released inbetween or after the roadmapped updates)
-(They are also more oriented towards SP than MP)
+V1.9 - Century of Humiliation
+- Chinese content
+- Chinese Empire mechanic
+- Total Overhaul of the starting Chinese map
+- New Japanese content related to China
+- Korea Rework
+- Manchurian content
+- Treaty port system
+
+V2.0 - A New Dawn
+- Lots of changes to make the mod more SP oriented
+- Adding any GFX that are still missing (mainly old European events and stuff)
+- Most likely the removal of the state sizing system.
+- Potentially porting the mod to HPM or some sort of Hybrid, depends on if I have any competent team members to help me with that.
+- Expanding on the country path selector system / adding additional options to it.
+
+Updates that will be worked on when I have finished base content for the entire mod (V1.9 and beyond):
+(These updates may be worked on in whatever order I feel like, they may be roadmapped eventually but for now the Century of Humiliation is the 1.9 rework and the rest are unscheduled)
+(They are also way more oriented towards SP than MP)
 (Century of Humiliation is probably gonna be the 1.9 update, just cause that region is quite secluded and is gonna be somewhat barebones for MP reasons before then)
 
 
 
 (This update will be the most complicated as it ties in to most other areas of Europe in some way)
 An Empire in Crisis
-- HSE Overhaul
+- HSE Total Overhaul
+    - New imperial diet mechanic
+    - New imperial reform mechanic
+    - New imperial member flavor
+    - Major rework of the starting HSE map
+    - Several new events and decisions for the HSE nations
 - Bohemia Overhaul
-- Pomerania / Sorbian overhaul
+- Pomerania / Sorbian total overhaul
+- Total German overhaul
+- Prussian Rework
 - Burgundy rework
 
 
@@ -123,16 +146,6 @@ For King and Country
 - Kalmar Union major rework
 - Denmark rework
 - Sweden rework
-- Teutonic Order rework
-
-
-
-(Secluded update)
-Century of Humiliation
-- Chinese system
-- Total China Overhaul
-- New Japanese content related to China
-- Korea Rework
 
 
 
@@ -142,6 +155,7 @@ The Crown of St Stephan
 - Hungary Rework
 - Serbia Rework
 - Potential Bulgar Empire rework (undecided)
+- Romanian Rework
 
 The Heirs to Rome
 - Italian content overhaul
@@ -151,9 +165,28 @@ The Heirs to Rome
     - Papal States content
     - Provence Rework
 - Aragon Rework
-- Cappadocia Rework
+
 
 The Reconquista
 - Andalus Slight Rework
 - Castille Moderate Rework
 
+The Caliph and the Conquistador
+- Rifian Caliphate rework
+- New Castille rework
+- Kurdish Free State Rework
+
+
+The Rise of the Turks
+- Cappadocia Rework
+- Overhaul of the starting Middle East map
+- Sultanate of Rum rework
+- Egyptian Rework
+- Persian slight rework
+- Armenian overhaul
+
+Viva libertad
+- Starting map of South America rework
+- Bolivarian Alliance Overhaul
+- Castillian New world Overhaul
+- Incan Khanate Rework

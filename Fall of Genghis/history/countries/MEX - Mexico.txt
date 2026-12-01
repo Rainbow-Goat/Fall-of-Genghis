@@ -1,6 +1,5 @@
 capital = 2172
 primary_culture = rifian
-culture = mexican
 religion = sunni
 set_country_flag = religion_sunni
 government = caliphate
@@ -57,7 +56,6 @@ the_command_principle = 1
 classicism_n_early_romanticism = 1
 late_enlightenment_philosophy = 1
 malthusian_thought = 1
-enlightenment_thought = 1
 introspectionism = 1
 private_banks = 1
 stock_exchange = 1
@@ -88,3 +86,4 @@ consciousness = 2
 nonstate_consciousness = 0
 
 oob = "MEX_oob.txt"
+schools = culture_tech_school

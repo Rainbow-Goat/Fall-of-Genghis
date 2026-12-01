@@ -240,7 +240,6 @@ political_decisions = {
                     remove_core = NCS
                 }
             }
-            country_event = { id = 101340 days = 16 }
         }
     }
 
@@ -277,7 +276,6 @@ political_decisions = {
         }
         allow = {
             war = no
-            state_n_government = 1
             functionalism = 1
             TEX = {
                 all_core = {
