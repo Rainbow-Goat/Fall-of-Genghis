@@ -609,6 +609,10 @@ assimilation_chance =
 		}
 	}
 	modifier = {
+		factor = 8
+		has_country_flag = integralist_constitution
+	}
+	modifier = {
 		factor = 22
 		has_country_flag = magyarization
 	}

@@ -908,6 +908,12 @@ country_event = {
             }
         }
         inherit = FIT
+        FIT = {
+            all_core = {
+                add_core = IFR
+                remove_core = FIT
+            }
+        }
         set_country_flag = allowed_to_invade_natives
         
         ai_chance = {
@@ -971,7 +977,7 @@ province_event = {
     }
     
     mean_time_to_happen = {
-        months = 3
+        months = 2
     }
 
     option = {
@@ -1010,10 +1016,6 @@ province_event = {
                 total_pops = 300000
             }
         }
-    }
-    
-    mean_time_to_happen = {
-        months = 1
     }
 
     option = {

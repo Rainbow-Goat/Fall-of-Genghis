@@ -115,7 +115,7 @@ latin_colonial = {
 
 new_british = {
 	new_scottish = {
-		color = { 0 20 140 }
+		color = { 144 11 46 }
 		first_names = { James Robert Henry Alexander Arthur Walter John Charles Malcolm Donald David Duncan 
 			Alan Ailpein Bruce Cameron Conall Douglas Duff Edan Evander 
 			Fraser Garry Glen Ian Keir Kennedy Logan Mungo Munroe Scott Wallace Adam 

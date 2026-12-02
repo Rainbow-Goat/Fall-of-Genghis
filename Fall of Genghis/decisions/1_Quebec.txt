@@ -7,7 +7,7 @@ political_decisions = {
         }
         allow = {
             war = no
-            state_n_government = 1
+            ideological_thought = 1
         }
         effect = {
             set_country_flag = constitutional_convention
@@ -23,6 +23,10 @@ political_decisions = {
             OR = {
                 has_country_flag = liberal_constitution
                 has_country_flag = federalist_constitution
+                AND = {
+                    has_country_flag = integralist_constitution
+                    NOT = { has_country_flag = quebec_imperial }
+                }
             }
             exists = FIT
             NOT = { has_global_flag = iroquois_active }
@@ -53,7 +57,10 @@ political_decisions = {
     quebec_annex_can = {
         picture = picture
         potential = {
-            tag = QUE
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
             OR = {
                 has_country_flag = liberal_constitution
                 has_country_flag = federalist_constitution
@@ -67,6 +74,13 @@ political_decisions = {
             OR = {
                 NOT = { NVR = { has_country_flag = nova_scotia_liberated } }
                 NVR = { has_country_flag = nova_scotian_defeat_vs_quebec }
+            }
+            OR = {
+                has_global_flag = nova_scotian_war_happened
+                AND = {
+                    NOT = { exists = NVR }
+                    NOT = { exists = AVL }
+                }
             }
         }
         allow = {
@@ -493,13 +507,160 @@ political_decisions = {
         }
     }
 
+    integralist_nova_scotia = {
+        picture = picture
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            has_country_flag = integralist_constitution
+            NOT = { has_country_flag = integralist_nova_core }
+        }
+        allow = {
+            war = no
+            state_n_government = 1
+            owns = 224
+            owns = 238
+            owns = 243
+            owns = 219
+            owns = 212
+        }
+        effect = {
+            set_country_flag = integralist_nova_core
+            prestige = 20
+            USA_232 = { add_core = THIS }
+            USA_247 = { add_core = THIS }
+            USA_219 = { add_core = THIS }
+            NVR_220 = { add_core = THIS }
+        }
+    }
+
+    integralist_natives_cores = {
+        picture = picture
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            has_country_flag = integralist_constitution
+            has_country_flag = integralist_nova_core
+            NOT = { has_country_flag = native_cores }
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            MIA = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+            SHA = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+            CHY = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+            HOC = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+        }
+        effect = {
+            set_country_flag = native_cores
+            prestige = 20
+            IRO_178 = { add_core = THIS }
+            USA_178 = { add_core = THIS }
+            USA_168 = { add_core = THIS }
+        }
+    }
+
+    integralist_new_castille_cores = {
+        picture = picture
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            has_country_flag = integralist_constitution
+            has_country_flag = integralist_nova_core
+            NOT = { has_country_flag = east_coast_conquered }
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            owns = 211
+            owns = 2556
+            owns = 184
+            owns = 195
+            owns = 200
+            owns = 139
+        }
+        effect = {
+            prestige = 30
+            set_country_flag = east_coast_conquered
+            USA_211 = { add_core = THIS }
+            USA_2556 = { add_core = THIS }
+            USA_185 = { add_core = THIS }
+            USA_201 = { add_core = THIS }
+            USA_200 = { add_core = THIS }
+            USA_139 = { add_core = THIS }
+        }
+    }
+
+    french_empire_fasc_monarchy = {
+        picture = picture
+        potential = {
+            tag = IFR
+            has_country_flag = integralist_constitution
+            year = 1860
+            NOT = { government = fascist_monarchy }
+        }
+        allow = {
+            war = no
+            OR = {
+                ruling_party_ideology = reactionary
+                ruling_party_ideology = fascist
+            }
+            revolution_n_counterrevolution = 1
+        }
+        effect = {
+            prestige = -40
+            government = fascist_monarchy
+            political_reform = none_voting
+            political_reform = party_appointed
+        }
+    }
+
+
     form_franceatlantic_empire = {
         picture = picture
         potential = {
             tag = IFR
+            NOT = { government = fascist_monarchy }
+            has_country_flag = east_coast_conquered
+            has_country_flag = canadie_annexed
         }
         allow = {
-            
+            war = no
+            revolution_n_counterrevolution = 1
+            owns = 418
+            owns = 420
+            owns = 442
+            owns = 458
+            owns = 445
+            owns = 455
+            owns = 461
+            owns = 428
+            owns = 451
+            owns = 438
+            owns = 425
+            owns = 411
         }
         effect = {
             prestige = 100
@@ -532,6 +693,7 @@ political_decisions = {
             tag = IFR
             government = fascist_monarchy
             NOT = { has_country_flag = kidnap_the_french }
+            has_global_flag = meme_yes
         }
         allow = {
             war = no
