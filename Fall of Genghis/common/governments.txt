@@ -262,6 +262,7 @@ beylik = {
 	election = yes
 	appoint_ruling_party = yes
 	flagType = monarchy
+	duration = 48
 }
 
 federal_republic = {
@@ -280,6 +281,7 @@ federal_republic = {
 
 fascist_monarchy = {
 	fascist = yes
+	reactionary = yes
 
 	election = no
 	flagType = monarchy
@@ -308,5 +310,13 @@ revolutionary_republic = {
 
 	election = yes
 	duration = 48
+	flagtype = republic
+}
+
+anarchic_state = {
+	anarcho_liberal = yes
+
+	election = yes
+	duration = 120
 	flagtype = republic
 }

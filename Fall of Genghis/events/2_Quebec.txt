@@ -60,10 +60,12 @@ country_event = {
         clr_country_flag = nova_scotian_war
         clr_country_flag = custom_treaty_loser
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_loyal }
                 }
+            }
+            owner = {
                 ENG_68 = { 
                     secede_province = QUE 
                     add_core = QUE
@@ -79,10 +81,14 @@ country_event = {
                     }
                 }
             }
-            owner = {
-                limit = {
+        }
+        random_owned = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_secede }
                 }
+            }
+            owner = {
                 NVR = {
                     inherit = CAN
                 }
@@ -127,10 +133,12 @@ country_event = {
         clr_country_flag = nova_scotian_war
         NVR = { country_event = { id = 101305 days = 5 } }
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_secede }
                 }
+            }
+            owner = {
                 NVR = {
                     release_vassal = CAN
                     leave_alliance = CAN
@@ -591,6 +599,7 @@ country_event = {
             }
             owner = {
                 add_country_modifier = { name = liberal_temp duration = -1 }
+                government = democracy
             }
         }
         random_owned = {
@@ -621,6 +630,7 @@ country_event = {
             }
             owner = {
                 add_country_modifier = { name = chaos_temp duration = -1 }
+                prestige = -60
             }
         }
         
@@ -628,6 +638,398 @@ country_event = {
             factor = 1
             modifier = {
                 factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101334
+    title = "The Dauphin Requests Permission to Return Home"
+    desc = "101334D"
+    picture = picture
+    
+    trigger = {
+        tag = QUE
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "We wish him well in winning back his throne"
+        set_country_flag = dauphin_bye_bye
+        relation = { who = ORL value = -150 }
+
+        ai_chance = {
+            factor = 5
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+    
+    option = {
+        name = "The Dauphin would not be safe, he must stay in Quebec"
+        set_country_flag = dauphin_stays
+        prestige = 20
+
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101335
+    title = "A Proposal to End the Deadlock"
+    desc = "101335D"
+    picture = parliament
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = dauphin_stays
+        has_country_modifier = chaos_temp
+    }
+    
+    mean_time_to_happen = {
+        months = 24
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Long live the King!"
+        set_country_flag = quebec_imperial
+        government = absolute_monarchy
+        prestige = 10
+        country_event = { id = 101337 days = 30 }
+
+        ai_chance = {
+            factor = 6
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+    
+    option = {
+        name = "We are a Republic and will remain a Republic!"
+        prestige = -10
+        set_country_flag = rejected_compromise
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101336
+    title = "The Defection of the Moderate Federalists"
+    desc = "101336D"
+    picture = parliament
+    
+    trigger = {
+        tag = QUE
+        has_country_modifier = chaos_temp
+        OR = {
+            NOT = { has_country_flag = dauphin_stays }
+            has_country_flag = rejected_compromise
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "The Constitution has been enacted!"
+        set_country_flag = quebec_liberal
+        add_country_modifier = { name = liberal_temp duration = -1 }
+        
+        ai_chance = {
+            factor = 6
+            modifier = {
+                factor = 1 
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101337
+    title = "Declaring support for one of the parties"
+    desc = "101337D"
+    picture = parliament
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "Support the Liberal constitution"
+        remove_country_modifier = chaos_temp
+        add_country_modifier = { name = liberal_temp duration = -1 }
+        set_country_flag = liberal_constitution
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+    
+    option = {
+        name = "Support the Federalist constitution"
+        remove_country_modifier = chaos_temp
+        add_country_modifier = { name = federalist_temp duration = -1 }
+        set_country_flag = federalist_constitution
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+
+    option = {
+        name = "Support the Integralist constitution"
+        remove_country_modifier = chaos_temp
+        add_country_modifier = { name = integralist_temp duration = -1 }
+        set_country_flag = integralist_constitution
+        
+        ai_chance = {
+            factor = 6
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101338
+    title = "Kidnapping French People"
+    desc = "101338D"
+    picture = Picture
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "Ok"
+        
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101339
+    title = "The New French Man"
+    desc = "101339D"
+    picture = school
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = integralist_constitution
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "The Dawn of a New France"
+        primary_culture = francien
+        65 = { assimilate = yes }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101340
+    title = "The Declaration of the French Empire"
+    desc = "101340D"
+    picture = Picture
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = integralist_constitution
+        has_country_flag = quebec_imperial
+        primary_culture = francien
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Vive le Dauphin, Vive l'Empire!"
+        change_tag = IFR
+        QUE = {
+            all_core = {
+                add_core = IFR
+                remove_core = QUE
+            }
+        }
+        inherit = FIT
+        set_country_flag = allowed_to_invade_natives
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101341
+    title = "The French Plan"
+    desc = "101341D"
+    picture = Picture
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "A better life awaits them"
+        any_owned = {
+            limit = {
+                OR = {
+                    culture = french
+                    culture = norman
+                    culture = occitan
+                    is_core = FRA
+                }
+            }
+            add_province_modifier = { name = french_land duration = -1 }
+        }
+        any_owned = {
+            limit = {
+                continent = north_america
+                NOT = { total_pops = 200000 } 
+            }
+            add_province_modifier = { name = new_land duration = -1 }
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+province_event = {
+    id = 101342
+    title = "Another ship departs"
+    desc = "101342D"
+    
+    trigger = {
+        tag = IFR
+        has_country_flag = kidnap_the_french
+        any_owned_province = {
+            has_province_modifier = french_land
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 3
+    }
+
+    option = {
+        name = "Bon voyage!"
+        random_owned = {
+            limit = {
+                has_province_modifier = french_land
+            }
+            any_pop = {
+                move_pop = 65
+            }
+            remove_province_modifier = french_land
+            add_province_modifier = { name = desolate_wasteland duration = -1 }
+            secede_province = FRA
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+province_event = {
+    id = 101343
+    title = "Another Succesfull Integration"
+    desc = "101343D"
+    
+    trigger = {
+        tag = IFR
+        any_owned_province = {
+            AND = {
+                has_province_modifier = new_land
+                total_pops = 300000
+            }
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 1
+    }
+
+    option = {
+        name = "Splendid!"
+        any_owned = {
+            limit = {
+                has_province_modifier = new_land
+                total_pops = 300000
+            }
+            remove_province_modifier = new_land
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 3
             }
         }
     }

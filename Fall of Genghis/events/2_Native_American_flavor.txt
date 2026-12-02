@@ -99,6 +99,7 @@ country_event = {
 
     option = {
         name = "§RFrom the Mississippi to the Atlantic Sea, Turtle Island will be free!§!"
+        set_global_flag = iroquois_active
         change_tag = IRO
         civilized = yes
         any_country = {

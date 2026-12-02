@@ -1620,6 +1620,20 @@ que_secular = {} # Big migration boost
 que_freedom_of_faith = {} # Decent migration boost
 que_catholic = {} #Minor migration debuff
 
+atlantique_hegemony = {}
+french_land = {}
+
+new_land = {
+	immigrant_attract = 20
+	pop_militancy_modifier = 0.03
+	pop_consciousness_modifier = 0.03
+}
+
+desolate_wasteland = {
+	immigrant_push = 10
+	life_rating = -1
+	population_growth = -1
+}
 
 liberal_temp = {}
 federalist_temp = {}

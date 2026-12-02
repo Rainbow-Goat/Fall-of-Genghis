@@ -104,6 +104,13 @@ latin_colonial = {
 		last_names = { Belleau Caron "de St.-Just" Robitaille Masson Angers Chapleau Jotte Langelier Damasne LeBlanc Brodeur Perodeau
 		}
 	}
+	francien = { 
+		color = { 3 32 181 }
+		first_names = { Narcisse Rene Edouard Luc Letellier Theodore Louis Francois Auguste Joseph Pierre Luis-Phillippe Jean Gaspard Eugene Huguel Jean-Pierre Gilles
+		}
+		last_names = { Belleau Caron "de St.-Just" Robitaille Masson Angers Chapleau Jotte Langelier Damasne LeBlanc Brodeur Perodeau
+		}
+	}
 }
 
 new_british = {

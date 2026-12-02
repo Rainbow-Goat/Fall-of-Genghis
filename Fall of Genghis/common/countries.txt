@@ -138,6 +138,8 @@ BHA     = "countries/Bohemia-Hungary-Austria.txt"
 AVL     = "countries/Avalonia.txt"
 SCR     = "countries/Seventh Crusade.txt"
 CSD     = "countries/Cascadia.txt"
+FAE     = "countries/Franceatlantic Empire.txt"
+IFR     = "countries/Imperial France.txt"
 
 
 

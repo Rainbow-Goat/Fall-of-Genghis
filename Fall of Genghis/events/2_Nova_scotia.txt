@@ -49,18 +49,22 @@ country_event = {
 
     immediate = {
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_loyal }
                 }
+            }
+            owner = {
                 canadie_loyal_text = {}
             }
         }
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_secede }
                 }
+            }
+            owner = {
                 canadie_secede_text = {}
             }
         }
@@ -69,10 +73,12 @@ country_event = {
     option = {
         name = "§RThe Connecticut river will run red with their blood!§!"
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_loyal }
                 }
+            }
+            owner = {
                 war = {
                     target = QUE
                     attacker_goal = {
@@ -86,10 +92,12 @@ country_event = {
             }
         }
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_secede }
                 }
+            }
+            owner = {
                 create_alliance = CAN
                 create_vassal = CAN
                 war = {
@@ -121,16 +129,22 @@ country_event = {
 
     immediate = {
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_revolution }
                 }
-                canadie_revolution_text = {}
             }
             owner = {
-                limit = {
+                canadie_revolution_text = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_unite }
                 }
+            }
+            owner = {
                 canadie_unite_text = {}
             }
         }
@@ -139,10 +153,12 @@ country_event = {
     option = {
         name = "Long live the Commonwealth of Nova Scotia!"
         random_owned = {
-            owner = {
-                limit = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_unite }
                 }
+            }
+            owner = {
                 ENG_68 = { 
                     secede_province = QUE 
                     add_core = QUE
@@ -157,10 +173,14 @@ country_event = {
                 clr_country_flag = nova_scotian_war
                 set_country_flag = nova_scotia_liberated
             }
-            owner = {
-                limit = {
+        }
+        random_owned = {
+            limit = {
+                owner = {
                     CAN = { has_country_flag = canadie_revolution }
                 }
+            }
+            owner = {
                 war = {
                     target = CAN
                     attacker_goal = {

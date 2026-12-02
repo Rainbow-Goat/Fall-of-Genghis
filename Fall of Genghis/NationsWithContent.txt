@@ -1,34 +1,44 @@
-#Extensive content
+#Nations are simply grouped based on the amount and content of decisions and events, so nations like Switzerland are still fun despite being simple content wise
+#The Best nations in terms of writing, content and unique vibes
 Burgundy
+Quebec
 Teutonic Order
 Taichiud
-Cappadocia
-Wurtemburg
 Sultanate of Rum
+
+#Extensive Content
+Cappadocia
 Egypt
 Afghanistan
+New Castille
+Nova Scotia
+Bulgaria
 
-#Fully fleshed content
+#Moderate Amount of Content
 Scandinavia (Denmark and Sweden)
 Orleans
-Bulgaria
+Kurdish Free State
+Rifian Caliphate
 Castille
 Ilkhanate
 Venice
+Wurtemburg
+Bohemia
+Scotland
+Native American Tribes - They all share the same content
 
 #Decent amount of content
 Aragon
 Hungary
-Bohemia
 Lithuania
 Luhansk
 Umayyads
-Scotland
 Safavid Dynasty
 Russia (Novgorod, Smolensk, Ryazan and Vladimir)
+Les Territoires Occupés
 Rashidun Caliphate (They are kinda weird to place anywhere)
 
-#Has a formable / some expansion
+#Minor amount of content
 Normandy
 Provence
 Englaland
@@ -37,3 +47,4 @@ Pommerania
 Serbia
 Shia Insurrection
 Armenia
+Switzerland

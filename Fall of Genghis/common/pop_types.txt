@@ -342,6 +342,16 @@ migration_chance =
 			}
 	}
 
+	modifier = {
+		factor = 60
+		is_culture_group = french 
+		THIS = {
+			any_owned_province = {
+				has_province_modifier = new_land
+			}
+		}
+	}
+
 	group = {
 		modifier = {
 			factor = 0.3
@@ -555,6 +565,11 @@ emigration_chance =
 	modifier = {
 		factor = -2.0
 		state_scope = { is_colonial = yes }
+	}
+
+	modifier = {
+		factor = -10
+		THIS = { has_country_flag = quebec_imperial }
 	}
 }
 
