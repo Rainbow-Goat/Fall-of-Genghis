@@ -1,5 +1,5 @@
 capital = 109
-primary_culture = osage
+primary_culture = navajo
 religion = animist
 set_country_flag = native_american
 government = tribal_confederation
@@ -47,3 +47,4 @@ nonstate_consciousness = 1
 schools = traditional_academic
 
 oob = "WCH_oob.txt"
+culture = osage

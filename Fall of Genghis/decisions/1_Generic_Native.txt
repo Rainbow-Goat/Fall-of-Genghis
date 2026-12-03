@@ -4,30 +4,57 @@ political_decisions = {
         potential = {
             has_global_flag = iroquois_active
             OR = {
-                tag = NVR
-                tag = AVL
-                tag = QUE
-                tag = NCS
-                tag = MEX
-                tag = KDS
-                tag = FIT
-                tag = CAN
+                AND = {
+                    tag = NVR
+                    has_global_flag = native_avalonian_war
+                }
+                AND = {
+                    tag = AVL
+                    has_global_flag = native_avalonian_war
+                }
+                AND = {
+                    tag = QUE
+                    has_global_flag = native_french_war
+                }
+                AND = {
+                    tag = IFR
+                    has_global_flag = native_french_war
+                }
+                AND = {
+                    tag = FAE
+                    has_global_flag = native_french_war
+                }
+                AND = {
+                    tag = NCS
+                    has_global_flag = native_castille_war
+                }
+                AND = {
+                    tag = SCR
+                    has_global_flag = native_castille_war
+                }
+                AND = {
+                    tag = MEX
+                    has_global_flag = native_rifian_war
+                }
+                AND = {
+                    tag = KDS
+                    has_global_flag = native_kurdish_war
+                }
+                AND = {
+                    tag = CSD
+                    has_global_flag = native_kurdish_war
+                }
             }
         }
         allow = {
             war = no
-            is_greater_power = yes
-            NOT = { exists = IRO }
+            IRO = { has_country_flag = custom_treaty_loser }
         }
         effect = {
             set_global_flag = iroquois_defeated
             clr_global_flag = iroquois_active
             prestige = 100
-            IRO = {
-                all_core = {
-                    remove_core = IRO
-                }
-            }
+            IRO = { country_event = { id = 101389 days = -1 } }
         }
     }
 

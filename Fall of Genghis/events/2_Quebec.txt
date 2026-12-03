@@ -929,7 +929,7 @@ country_event = {
     id = 101341
     title = "The French Plan"
     desc = "101341D"
-    picture = Picture
+    picture = frenchkidnapping
     
     is_triggered_only = yes
 

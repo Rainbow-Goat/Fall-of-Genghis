@@ -127,3 +127,147 @@ country_event = {
         }
     }
 }
+
+country_event = {
+    id = 101345
+    title = "The Appointment of a New Governor"
+    desc = "101345"
+    picture = parliament
+    
+    trigger = {
+        tag = CAN
+    }
+    
+    mean_time_to_happen = {
+        months = 36
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Strengthen Quebecois Control"
+        relation = { who = QUE value = 100 }
+        set_country_flag = quebecois_governor
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                NVR = {
+                    ai = no
+                }
+            }
+        }
+    }
+    
+    option = {
+        name = "Try to appease both sides"
+        relation = { who = QUE value = -50 }
+        relation = { who = NVR value = -50 }
+        set_country_flag = canadien_governor
+        
+        ai_chance = {
+            factor = 8
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                AND = {
+                    QUE = {
+                        ai = no
+                    }
+                    NVR = {
+                        ai = no
+                    }
+                }
+                
+
+            }
+        }
+    }
+
+    option = {
+        name = "Appease the Avalonians"
+        relation = { who = NVR value = 100 }
+        set_country_flag = avalonian_governor
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                QUE = {
+                    ai = no
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101346
+    title = "The Revolution is Triumphant!"
+    desc = "101346D"
+    picture = celebration
+    
+    trigger = {
+        tag = CAN
+        has_global_flag = canadie_revolution_war
+        OR = {
+            QUE = { has_country_flag = custom_treaty_loser }
+            IFR = { has_country_flag = custom_treaty_loser }
+        }
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Long live the Free Canadien Republic!"
+        set_global_flag = canadie_independant
+        clr_global_flag = canadie_revolution_war
+        65 = {
+            owner = {
+                clr_country_flag = custom_treaty_loser
+            }
+        }
+        prestige = 20
+        war_exhaustion = -20
+        QUE_238 = {
+            limit = {
+                owner = {
+                    OR = {
+                        tag = QUE
+                        tag = IFR
+                    }
+                }
+            }
+            add_core = CAN
+            secede_province = CAN
+        }
+        CAN = {
+            any_core = {
+                limit = {
+                    OR = {
+                        is_core = QUE
+                        is_core = IFR
+                    }
+                }
+                remove_core = QUE
+                remove_core = IFR
+            }
+        }
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}

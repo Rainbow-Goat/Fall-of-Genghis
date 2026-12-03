@@ -23,6 +23,7 @@ political_decisions = {
         picture = picture
         potential = {
             tag = NVR
+            exists = CAN
             NOT = { has_country_flag = nova_scotian_war }
             NOT = { has_country_flag = nova_scotia_liberated }
             NOT = { has_country_flag = nova_scotian_defeat_vs_quebec }

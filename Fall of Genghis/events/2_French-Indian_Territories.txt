@@ -1,0 +1,77 @@
+country_event = {
+    id = 101344
+    title = "A Native Tribe Seeks our Protection"
+    desc = "101344D"
+    picture = Picture
+    
+    trigger = {
+        tag = FIT
+        exists = yes
+        OR = {
+            AND = {
+                QUE = { has_country_flag = liberal_constitution }
+                GHO = { check_variable = { which = native_fear value = 10 } }
+            }
+            AND = {
+                QUE = { has_country_flag = federalist_constitution }
+                GHO = { check_variable = { which = native_fear value = 15 } }
+            }
+            AND = {
+                QUE = { has_country_flag = integralist_constitution }
+                GHO = { check_variable = { which = native_fear value = 20 } }
+            }
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    option = {
+        name = "We welcome them to our fold"
+        random_country = {
+            limit = {
+                neighbour = FIT
+                OR = {
+                    primary_culture = iroquois
+                    AND = {
+                        FIT = {
+                            NOT = {
+                                any_neighbor_country = {
+                                    primary_culture = iroquois
+                                }
+                            }
+                        }
+                        primary_culture = dakota
+                    }
+                }
+            }
+            annex_to = FIT
+            all_core = {
+                add_core = FIT
+            }
+        }
+        GHO = {
+            change_variable = { which = native_fear value = -10 }
+        }
+        
+        ai_chance = {
+            factor = 12
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+    
+    option = {
+        name = "At this moment we think it'd be best not to"
+        GHO = { change_variable = { which = native_fear value = -6 } }
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
