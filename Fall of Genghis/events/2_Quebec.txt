@@ -1,8 +1,8 @@
 country_event = {
     id = 101320
-    title = "The Nova Scotians Demand the Occupation Ends"
+    title = "The Nova Scotians Demand an end to the Occupation"
     desc = "101320D"
-    picture = Picture
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 
@@ -20,7 +20,7 @@ country_event = {
     }
     
     option = {
-        name = "We are left with no choice..."
+        name = "We are left with no choice, we shall abandon the region"
         clr_country_flag = nova_scotian_war
         CAN = { country_event = { id = 101322 days = 7 } }
         NVR = { country_event = { id = 101303 days = 30 } }
@@ -28,7 +28,7 @@ country_event = {
         ai_chance = {
             factor = 1
             modifier = {
-                factor = 4
+                factor = 6
                 THIS = {
                     NOT = {
                         brigades_compare = 0.5
@@ -42,8 +42,8 @@ country_event = {
 country_event = {
     id = 101323
     title = "Defeat in the Nova Scotian War"
-    desc = "101323"
-    picture = Picture
+    desc = "101323D"
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 
@@ -113,7 +113,7 @@ country_event = {
 
 country_event = {
     id = 101324
-    title = "The Nova Scotians have been Defeated Once Again!"
+    title = "The Nova Scotians have been Defeated once again!"
     desc = "101324D"
     major = yes
     
@@ -164,14 +164,14 @@ country_event = {
 
 country_event = {
     id = 101326
-    title = "Introduction Event"
+    title = "The Opening of the Convention"
     desc = "101326D"
     picture = parliament
 
     is_triggered_only = yes
 
     option = {
-        name = "Okie Dokie!"
+        name = "Let us hope that we can get along this time"
         set_variable = { which = liberal_rizz value = 0 }
         set_variable = { which = federalist_rizz value = 0 }
         set_variable = { which = integralist_rizz value = 0 }
@@ -181,14 +181,14 @@ country_event = {
 
 country_event = {
     id = 101327
-    title = "Administration"
+    title = "The Issue of Administration and Bureaucracy"
     desc = "101327D"
     picture = parliament
 
     is_triggered_only = yes
 
     option = {
-        name = "Liberal Option"
+        name = "A diverse administration is needed"
         change_variable = { which = liberal_rizz value = 1 }
         add_country_modifier = { name = que_liberal_administrators duration = 7300 }
         country_event = { id = 101328 days = 15 }
@@ -202,7 +202,7 @@ country_event = {
     }
 
     option = {
-        name = "Federalist Option"
+        name = "Local people know their needs best"
         change_variable = { which = federalist_rizz value = 1 }
         add_country_modifier = { name = que_federal_administrators duration = 7300 }
         CAN = { add_country_modifier = { name = que_federal_administrators duration = 7300 } }
@@ -218,7 +218,7 @@ country_event = {
     }
 
     option = {
-        name = "Integralist Option"
+        name = "Have you ever met an Italian? They are clearly untrustworthy"
         change_variable = { which = integralist_rizz value = 1 }
         add_country_modifier = { name = que_integralist_administrators duration = 7300 }
         country_event = { id = 101328 days = 15 }
@@ -238,14 +238,14 @@ country_event = {
 
 country_event = {
     id = 101328
-    title = "Political Structure"
+    title = "The Political Structure of Quebec"
     desc = "101328D"
     picture = parliament
 
     is_triggered_only = yes
 
     option = {
-        name = "Liberal Option"
+        name = "The Parliament is the only way to achieve a pure democracy"
         change_variable = { which = liberal_rizz value = 1 }
         add_country_modifier = { name = que_strong_parliament duration = -1 }
         country_event = { id = 101329 days = 15 }
@@ -259,7 +259,7 @@ country_event = {
     }
 
     option = {
-        name = "Federalist Option"
+        name = "We must enact safeguards against despotism and tyranny"
         change_variable = { which = federalist_rizz value = 1 }
         add_country_modifier = { name = que_seperation_of_powers duration = -1 }
         country_event = { id = 101329 days = 15 }
@@ -277,7 +277,7 @@ country_event = {
     }
 
     option = {
-        name = "Integralist Option"
+        name = "We can not allow foreign powers to infiltrate our nation"
         change_variable = { which = integralist_rizz value = 1 }
         add_country_modifier = { name = que_centralised_power duration = -1 }
         country_event = { id = 101329 days = 15 }
@@ -300,7 +300,7 @@ country_event = {
     is_triggered_only = yes
 
     option = {
-        name = "Liberal Option"
+        name = "Trade and diplomacy are increasingly important in the modern age"
         change_variable = { which = liberal_rizz value = 1 }
         FIT = { add_country_modifier = { name = que_fit_trade duration = -1 } }
         country_event = { id = 101330 days = 15 }
@@ -314,7 +314,7 @@ country_event = {
     }
 
     option = {
-        name = "Federalist Option"
+        name = "Our mission on this continent is to civilize the natives"
         change_variable = { which = federalist_rizz value = 1 }
         FIT = { add_country_modifier = { name = que_fit_assimilate duration = -1 } }
         country_event = { id = 101330 days = 15 }
@@ -332,7 +332,7 @@ country_event = {
     }
 
     option = {
-        name = "Integralist Option"
+        name = "Do you seriously think that savages can be tamed?"
         change_variable = { which = integralist_rizz value = 1 }
         FIT = { add_country_modifier = { name = que_fuck_fit duration = -1 } }
         country_event = { id = 101330 days = 15 }
@@ -348,14 +348,14 @@ country_event = {
 
 country_event = {
     id = 101330
-    title = "Status of Language"
+    title = "The Status of Language"
     desc = "101330D"
     picture = parliament
 
     is_triggered_only = yes
 
     option = {
-        name = "Liberal Option"
+        name = "Let every voice sing their own song"
         change_variable = { which = liberal_rizz value = 1 }
         add_country_modifier = { name = que_multilingual duration = -1 }
         country_event = { id = 101331 days = 15 }
@@ -369,7 +369,7 @@ country_event = {
     }
 
     option = {
-        name = "Federalist Option"
+        name = "Some flexibility is required if we wish to govern well"
         change_variable = { which = federalist_rizz value = 1 }
         add_country_modifier = { name = que_bilingual duration = -1 }
         country_event = { id = 101331 days = 15 }
@@ -383,7 +383,7 @@ country_event = {
     }
 
     option = {
-        name = "Integralist Option"
+        name = "Any man found speaking Gaellic should be beaten with a stick"
         change_variable = { which = integralist_rizz value = 1 }
         add_country_modifier = { name = que_monolingual duration = -1 }
         country_event = { id = 101331 days = 15 }
@@ -403,14 +403,14 @@ country_event = {
 
 country_event = {
     id = 101331
-    title = "Military Structure"
+    title = "The Affairs of the Military"
     desc = "101331D"
     picture = parliament
 
     is_triggered_only = yes
 
     option = {
-        name = "Liberal Option"
+        name = "An Army of the People"
         change_variable = { which = liberal_rizz value = 1 }
         add_country_modifier = { name = que_large_military duration = 10950 }
         country_event = { id = 101332 days = 15 }
@@ -428,7 +428,7 @@ country_event = {
     }
 
     option = {
-        name = "Federalist Option"
+        name = "A meritocratic society is a just society"
         change_variable = { which = federalist_rizz value = 1 }
         add_country_modifier = { name = que_meritocratic_military duration = 10950 }
         country_event = { id = 101332 days = 15 }
@@ -442,7 +442,7 @@ country_event = {
     }
 
     option = {
-        name = "Integralist Option"
+        name = "No one should be forced to fight alongside Dutch 'people'"
         change_variable = { which = integralist_rizz value = 1 }
         add_country_modifier = { name = que_racist_military duration = 10950 }
         country_event = { id = 101332 days = 15 }
@@ -458,14 +458,14 @@ country_event = {
 
 country_event = {
     id = 101332
-    title = "Religious Policy"
+    title = "The Issue of Church and State"
     desc = "101332D"
     picture = parliament
 
     is_triggered_only = yes
 
     option = {
-        name = "Liberal Option"
+        name = "Religion is a private matter"
         change_variable = { which = liberal_rizz value = 1 }
         add_country_modifier = { name = que_secular duration = -1 }
         country_event = { id = 101333 days = 15 }
@@ -479,7 +479,7 @@ country_event = {
     }
 
     option = {
-        name = "Federalist Option"
+        name = "Religion permeates all of politics"
         change_variable = { which = federalist_rizz value = 1 }
         add_country_modifier = { name = que_freedom_of_faith duration = -1 }
         country_event = { id = 101333 days = 15 }
@@ -497,7 +497,7 @@ country_event = {
     }
 
     option = {
-        name = "Integralist Option"
+        name = "The Catholic Church is the only true faith"
         change_variable = { which = integralist_rizz value = 1 }
         add_country_modifier = { name = que_catholic duration = -1 }
         country_event = { id = 101333 days = 15 }
@@ -590,7 +590,7 @@ country_event = {
     }
 
     option = {
-        name = "Without a constitution society is lawless"
+        name = "§!Without a constitution society is lawless"
         random_owned = {
             limit = {
                 owner = {
@@ -610,6 +610,7 @@ country_event = {
             }
             owner = {
                 add_country_modifier = { name = federalist_temp duration = -1 }
+                set_country_flag = allowed_to_invade_natives
             }
         }
         random_owned = {
@@ -647,7 +648,7 @@ country_event = {
     id = 101334
     title = "The Dauphin Requests Permission to Return Home"
     desc = "101334D"
-    picture = picture
+    picture = valois_exile
     
     trigger = {
         tag = QUE
@@ -665,7 +666,7 @@ country_event = {
         relation = { who = ORL value = -150 }
 
         ai_chance = {
-            factor = 5
+            factor = 7
             modifier = {
                 factor = 1
             }
@@ -716,7 +717,7 @@ country_event = {
         country_event = { id = 101337 days = 30 }
 
         ai_chance = {
-            factor = 6
+            factor = 7
             modifier = {
                 factor = 1
             }
@@ -828,27 +829,6 @@ country_event = {
 }
 
 country_event = {
-    id = 101338
-    title = "Kidnapping French People"
-    desc = "101338D"
-    picture = Picture
-    
-    is_triggered_only = yes
-
-    option = {
-        name = "Ok"
-        
-        
-        ai_chance = {
-            factor = 1
-            modifier = {
-                factor = 1
-            }
-        }
-    }
-}
-
-country_event = {
     id = 101339
     title = "The New French Man"
     desc = "101339D"
@@ -866,7 +846,7 @@ country_event = {
     fire_only_once = yes
 
     option = {
-        name = "The Dawn of a New France"
+        name = "The Dawn of a New Quebec"
         primary_culture = francien
         65 = { assimilate = yes }
         
@@ -883,7 +863,7 @@ country_event = {
     id = 101340
     title = "The Declaration of the French Empire"
     desc = "101340D"
-    picture = Picture
+    major = yes
     
     trigger = {
         tag = QUE
@@ -989,9 +969,9 @@ province_event = {
             any_pop = {
                 move_pop = 65
             }
+            secede_province = FRA
             remove_province_modifier = french_land
             add_province_modifier = { name = desolate_wasteland duration = -1 }
-            secede_province = FRA
         }
         
         ai_chance = {

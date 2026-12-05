@@ -17,7 +17,7 @@ political_decisions = {
     }
 
     quebec_annex_fit = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = QUE
             OR = {
@@ -74,7 +74,7 @@ political_decisions = {
     }
 
     quebec_annex_can = {
-        picture = picture
+        picture = newengland
         potential = {
             OR = {
                 tag = QUE
@@ -124,7 +124,7 @@ political_decisions = {
     }
 
     quebec_liberal_core_1 = {
-        picture = picture
+        picture = canadamap
         potential = {
             tag = QUE
             has_country_flag = liberal_constitution
@@ -158,7 +158,7 @@ political_decisions = {
     }
 
     quebec_liberal_core_2 = {
-        picture = picture
+        picture = canadamap
         potential = {
             tag = QUE
             has_country_flag = liberal_constitution
@@ -254,12 +254,14 @@ political_decisions = {
         allow = {
             war = no
             organic_chemistry = 1
+            treasury = 600000
             owns = 3
             owns = 14
         }
         effect = {
             set_country_flag = quebec_boost_lr
             prestige = 10
+            treasury = -500000
             any_owned = {
                 limit = {
                     continent = north_america
@@ -280,7 +282,7 @@ political_decisions = {
     }
 
     quebec_federalist_kill_nvr = {
-        picture = picture
+        picture = map_newyork
         potential = {
             tag = QUE
             has_country_flag = federalist_constitution
@@ -314,7 +316,7 @@ political_decisions = {
     }
 
     quebec_federalist_destroy_nvr = {
-        picture = picture
+        picture = burning_whitehouse
         potential = {
             tag = QUE
             has_country_flag = quebec_kill_nvr
@@ -323,6 +325,7 @@ political_decisions = {
         allow = {
             war = no
             revolution_n_counterrevolution = 1
+            biologism = 1
             NOT = { exists = NVR }
             NOT = { exists = AVL }
         }
@@ -343,7 +346,7 @@ political_decisions = {
     }
 
     quebec_federalist_core_1 = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = QUE
             has_country_flag = federalist_constitution
@@ -393,7 +396,7 @@ political_decisions = {
     }
 
     quebec_federalist_core_2 = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = QUE
             has_country_flag = federalist_constitution
@@ -461,7 +464,7 @@ political_decisions = {
     }
 
     quebec_federalist_core_3 = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = QUE
             has_country_flag = federalist_constitution
@@ -527,7 +530,7 @@ political_decisions = {
     }
 
     integralist_nova_scotia = {
-        picture = picture
+        picture = map_newyork
         potential = {
             OR = {
                 tag = QUE
@@ -556,7 +559,7 @@ political_decisions = {
     }
 
     integralist_natives_cores = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             OR = {
                 tag = QUE
@@ -600,7 +603,7 @@ political_decisions = {
     }
 
     integralist_new_castille_cores = {
-        picture = picture
+        picture = map_south_usa
         potential = {
             OR = {
                 tag = QUE
@@ -635,13 +638,14 @@ political_decisions = {
 
 
     french_empire_fasc_monarchy = {
-        picture = picture
+        picture = burg_force_pm
         potential = {
             tag = IFR
             has_country_flag = integralist_constitution
             year = 1860
             NOT = { has_country_flag = french_ambitions }
             NOT = { government = fascist_monarchy }
+            has_country_modifier = que_centralised_power
         }
         allow = {
             war = no
@@ -712,7 +716,7 @@ political_decisions = {
 
 
     form_franceatlantic_empire = {
-        picture = picture
+        picture = map_north_atlantic
         potential = {
             tag = IFR
             NOT = { government = fascist_monarchy }
@@ -732,20 +736,26 @@ political_decisions = {
         }
         effect = {
             prestige = 100
-            change_tag = FAE
-            IFR = {
-                all_core = {
-                    add_core = FAE
-                    remove_core = IFR
+            set_country_flag = hidden_tooltip
+            random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
+                owner = {
+                    change_tag = FAE
+                    IFR = {
+                        all_core = {
+                            add_core = FAE
+                            remove_core = IFR
+                        }
+                    }
                 }
             }
+            clr_country_flag = hidden_tooltip
             add_accepted_culture = french
             add_country_modifier = { name = atlantique_hegemony duration = -1 }
         }
     }
 
     quebec_the_french_plan = {
-        picture = picture
+        picture = mapfrance
         potential = {
             tag = IFR
             government = fascist_monarchy
