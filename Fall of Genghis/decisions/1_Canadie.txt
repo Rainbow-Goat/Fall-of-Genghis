@@ -1,6 +1,6 @@
 political_decisions = {
     the_canadien_revolution = {
-        picture = picture
+        picture = canadian_revolution
         potential = {
             tag = CAN
             has_country_flag = canadien_governor
@@ -14,25 +14,54 @@ political_decisions = {
         effect = {
             set_country_flag = canadie_revolution
             set_global_flag = canadie_revolution_war
-            war = {
-                target = QUE
-                attacker_goal = {
-                    casus_belli = scripted_war_for_treaty_cb
+            random_owned = {
+                limit = {
+                    owner = {
+                        vassal_of = QUE
+                    }
                 }
-                defender_goal = {
-                    casus_belli = scripted_war_for_land_cb
+                owner = {
+                    war = {
+                        target = QUE
+                        attacker_goal = {
+                            casus_belli = scripted_war_for_treaty_cb
+                        }
+                        defender_goal = {
+                            casus_belli = scripted_war_for_land_cb
+                        }
+                        call_ally = no
+                    }
                 }
-                call_ally = no
+            }
+            random_owned = {
+                limit = {
+                    owner = {
+                        vassal_of = IFR
+                    }
+                }
+                owner = {
+                    war = {
+                        target = IFR
+                        attacker_goal = {
+                            casus_belli = scripted_war_for_treaty_cb
+                        }
+                        defender_goal = {
+                            casus_belli = scripted_war_for_land_cb
+                        }
+                        call_ally = no
+                    }
+                }
             }
         }
     }
 
     the_canadien_people = {
-        picture = picture
+        picture = canadian_revolution
         potential = {
             tag = CAN
             has_country_flag = canadien_governor
             has_global_flag = canadie_independant
+            NOT = { has_country_flag = custom_treaty_loser }
         }
         allow = {
             war = no
@@ -52,7 +81,7 @@ political_decisions = {
     }
 
     can_quebecois_accepted = {
-        picture = picture
+        picture = map_quebec
         potential = {
             tag = CAN
             has_global_flag = canadie_independant
@@ -88,7 +117,7 @@ political_decisions = {
     }
 
     can_avalonian_accepted = {
-        picture = picture
+        picture = map_newyork
         potential = {
             tag = CAN
             has_global_flag = canadie_independant

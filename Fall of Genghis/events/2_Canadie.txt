@@ -2,7 +2,7 @@ country_event = {
     id = 101321
     title = "The Dawn of the Second Nova Scotian Liberation War"
     desc = "101321D"
-    picture = Picture
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 
@@ -42,7 +42,7 @@ country_event = {
     id = 101322
     title = "The Dawn of the Second Nova Scotian Liberation War"
     desc = "101322D"
-    picture = Picture
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 
