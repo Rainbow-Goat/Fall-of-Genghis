@@ -106,7 +106,7 @@ political_decisions = {
     }
 
     cores_kiowa_kds = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             OR = {
                 tag = KDS
@@ -137,7 +137,7 @@ political_decisions = {
     }
 
     kds_claim_south = {
-        picture = picture
+        picture = california_map
         potential = {
             tag = KDS
             NOT = { has_country_flag = kurdishfornia }
@@ -155,7 +155,7 @@ political_decisions = {
     }
 
     kds_claim_more_south = {
-        picture = picture
+        picture = california_map
         potential = {
             tag = KDS
             has_country_flag = kurdishfornia
@@ -179,7 +179,7 @@ political_decisions = {
     }
 
     kds_form_cascadia = {
-        picture = picture
+        picture = map_pacificstates
         potential = {
             tag = KDS
             has_country_flag = kurdish_penis

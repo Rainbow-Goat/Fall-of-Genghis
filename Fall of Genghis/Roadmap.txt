@@ -26,9 +26,9 @@ Moderate content:
     - The Rifian Caliphate (Done, needs loc and GFX)
     - Holy Order of New Castille (Done, needs loc and GFX)
 Minor content:
-    - Kurdish Free State (Done, needs loc and GFX)
+    - Kurdish Free State (Done)
     - The Occupied Territories (Done)
-    - The Pied-Rouge (Done, needs loc and GFX for *1* event)
+    - The Pied-Rouge (Done)
 
 V1.4 - Glory of the Gods
 Extensive content:

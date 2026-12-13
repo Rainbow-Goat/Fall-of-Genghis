@@ -325,19 +325,19 @@
 	artisans = {
 		culture = kurdish
 		religion = sunni
-		size = 5069
+		size = 12558
 	}
 
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 13179
+		size = 2362
 	}
 
 	farmers = {
 		culture = kurdish
 		religion = sunni
-		size = 68327
+		size = 71655
 	}
 }
 #Spokane (4000/1000 POPS)
@@ -357,13 +357,13 @@
 	artisans = {
 		culture = kurdish
 		religion = sunni
-		size = 10138
+		size = 17136
 	}
 
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 9124
+		size = 2126
 	}
 
 	farmers = {
@@ -389,13 +389,13 @@
 	artisans = {
 		culture = kurdish
 		religion = sunni
-		size = 3041
+		size = 4203
 	}
 
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 3041
+		size = 1879
 	}
 
 	farmers = {
@@ -423,13 +423,13 @@
 	artisans = {
 		culture = kurdish
 		religion = sunni
-		size = 17234
+		size = 24150
 	}
 
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 13179
+		size = 6263
 	}
 
 	farmers = {
@@ -455,13 +455,13 @@
 	artisans = {
 		culture = kurdish
 		religion = sunni
-		size = 5069
+		size = 6835
 	}
 
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 3041
+		size = 1275
 	}
 
 	farmers = {
@@ -487,19 +487,19 @@
 	artisans = {
 		culture = kurdish
 		religion = sunni
-		size = 1014
+		size = 2985
 	}
 
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 2231
+		size = 801
 	}
 
 	farmers = {
 		culture = kurdish
 		religion = sunni
-		size = 20072
+		size = 19531
 	}
 }
 #California Region (64000)
@@ -527,13 +527,13 @@
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 5418
+		size = 1415
 	}
 
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 24381
+		size = 28384
 	}
 
 	aristocrats = {
@@ -557,13 +557,13 @@
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 12441
+		size = 3249
 	}
 
 	farmers = {
 		culture = kurdish
 		religion = sunni
-		size = 84893
+		size = 94085
 	}
 	aristocrats = {
 		culture = navajo
@@ -583,12 +583,12 @@
 	soldiers = {
 		culture = navajo
 		religion = sunni
-		size = 2909
+		size = 760
 	}
 	farmers = {
 		culture = navajo
 		religion = sunni
-		size = 19855
+		size = 22004
 	}
 	aristocrats = {
 		culture = rifian
@@ -608,12 +608,12 @@
 	soldiers = {
 		culture = rifian
 		religion = animist
-		size = 582
+		size = 152
 	}
 	farmers = {
 		culture = rifian
 		religion = animist
-		size = 2619
+		size = 3049
 	}
 	aristocrats = {
 		culture = kurdish
@@ -633,12 +633,12 @@
 	soldiers = {
 		culture = kurdish
 		religion = animist
-		size = 1337
+		size = 349
 	}
 	farmers = {
 		culture = kurdish
 		religion = animist
-		size = 9119
+		size = 10107
 	}
 	aristocrats = {
 		culture = navajo
@@ -658,12 +658,12 @@
 	soldiers = {
 		culture = navajo
 		religion = animist
-		size = 313
+		size = 82
 	}
 	farmers = {
 		culture = navajo
 		religion = animist
-		size = 2133
+		size = 2364
 	}
 }
 #Eureka (4000/1000 POPS)
@@ -689,13 +689,13 @@
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 5519
+		size = 1802
 	}
 
 	farmers = {
 		culture = kurdish
 		religion = sunni
-		size = 29960
+		size = 33677
 	}
 	aristocrats = {
 		culture = navajo
@@ -715,12 +715,12 @@
 	soldiers = {
 		culture = navajo
 		religion = sunni
-		size = 774
+		size = 253
 	}
 	farmers = {
 		culture = navajo
 		religion = sunni
-		size = 4202
+		size = 4723
 	}
 	aristocrats = {
 		culture = kurdish
@@ -740,12 +740,12 @@
 	soldiers = {
 		culture = kurdish
 		religion = animist
-		size = 620
+		size = 202
 	}
 	farmers = {
 		culture = kurdish
 		religion = animist
-		size = 3366
+		size = 3784
 	}
 	aristocrats = {
 		culture = navajo
@@ -765,12 +765,12 @@
 	soldiers = {
 		culture = navajo
 		religion = animist
-		size = 87
+		size = 28
 	}
 	farmers = {
 		culture = navajo
 		religion = animist
-		size = 472
+		size = 531
 	}
 }
 #Sacramento (12000/3000 POPS)
@@ -796,13 +796,13 @@
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 3744
+		size = 2062
 	}
 
 	farmers = {
 		culture = kurdish
 		religion = sunni
-		size = 40433
+		size = 42115
 	}
 	aristocrats = {
 		culture = navajo
@@ -822,12 +822,12 @@
 	soldiers = {
 		culture = navajo
 		religion = sunni
-		size = 676
+		size = 372
 	}
 	farmers = {
 		culture = navajo
 		religion = sunni
-		size = 7304
+		size = 7608
 	}
 	aristocrats = {
 		culture = kurdish
@@ -847,12 +847,12 @@
 	soldiers = {
 		culture = kurdish
 		religion = animist
-		size = 491
+		size = 270
 	}
 	farmers = {
 		culture = kurdish
 		religion = animist
-		size = 5305
+		size = 5526
 	}
 	aristocrats = {
 		culture = navajo
@@ -872,12 +872,12 @@
 	soldiers = {
 		culture = navajo
 		religion = animist
-		size = 89
+		size = 49
 	}
 	farmers = {
 		culture = navajo
 		religion = animist
-		size = 958
+		size = 998
 	}
 }
 #Monterey (6400/1600 POPS)
@@ -1577,13 +1577,13 @@
 	soldiers = {
 		culture = kurdish
 		religion = sunni
-		size = 3497
+		size = 71
 	}
 
 	farmers = {
 		culture = kurdish
 		religion = sunni
-		size = 3898
+		size = 7324
 	}
 	aristocrats = {
 		culture = navajo
@@ -1603,12 +1603,12 @@
 	soldiers = {
 		culture = navajo
 		religion = sunni
-		size = 4290
+		size = 87
 	}
 	farmers = {
 		culture = navajo
 		religion = sunni
-		size = 5136
+		size = 9339
 	}
 	aristocrats = {
 		culture = kurdish
@@ -1628,12 +1628,12 @@
 	soldiers = {
 		culture = kurdish
 		religion = animist
-		size = 1868
+		size = 38
 	}
 	farmers = {
 		culture = kurdish
 		religion = animist
-		size = 2081
+		size = 3911
 	}
 	aristocrats = {
 		culture = navajo
@@ -1653,12 +1653,12 @@
 	soldiers = {
 		culture = navajo
 		religion = animist
-		size = 2288
+		size = 46
 	}
 	farmers = {
 		culture = navajo
 		religion = animist
-		size = 2740
+		size = 4982
 	}
 }
 #Elko (4000/1000 POPS)
@@ -4401,13 +4401,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 390
+		size = 346
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 146
+		size = 190
 	}
 
 	farmers = {
@@ -4439,12 +4439,12 @@
 	artisans = {
 		culture = cherokee
 		religion = animist
-		size = 3898
+		size = 3464
 	}
 	soldiers = {
 		culture = cherokee
 		religion = animist
-		size = 1462
+		size = 1896
 	}
 	farmers = {
 		culture = cherokee
@@ -4460,7 +4460,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 263
+		size = 234
 	}
 
 	farmers = {
@@ -4473,6 +4473,11 @@
 		culture = afro_castillian
 		religion = catholic
 		size = 7405
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 29
 	}
 }
 #Hot Springs (16000/4000 POPS)
@@ -6103,13 +6108,13 @@
 	artisans = {
 		culture = cherokee
 		religion = animist
-		size = 600
+		size = 175
 	}
 
 	soldiers = {
 		culture = cherokee
 		religion = animist
-		size = 75
+		size = 500
 	}
 
 	farmers = {
@@ -6133,13 +6138,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 475
+		size = 138
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 225
+		size = 562
 	}
 
 	farmers = {
@@ -6157,7 +6162,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 500
+		size = 146
 	}
 
 	farmers = {
@@ -6171,6 +6176,11 @@
 		religion = catholic
 		size = 7075
 	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 354
+	}
 }
 #Chattanooga (132000/33000 POPS)
 191 = {
@@ -6183,7 +6193,7 @@
 	artisans = {
 		culture = cherokee
 		religion = animist
-		size = 400
+		size = 162
 	}
 
 	soldiers = {
@@ -6213,13 +6223,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 825
+		size = 333
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 200
+		size = 692
 	}
 
 	farmers = {
@@ -6237,7 +6247,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 350
+		size = 141
 	}
 
 	farmers = {
@@ -6267,19 +6277,24 @@
 	artisans = {
 		culture = cherokee
 		religion = animist
-		size = 100
+		size = 40
 	}
 
 	soldiers = {
 		culture = cherokee
 		religion = animist
-		size = 25
+		size = 323
 	}
 
 	farmers = {
 		culture = cherokee
 		religion = animist
 		size = 1600
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 209
 	}
 }
 #Mississippi Region (340000)
@@ -6289,7 +6304,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 525
+		size = 160
 	}
 
 	bureaucrats = {
@@ -6313,13 +6328,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1650
+		size = 1242
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 400
+		size = 1173
 	}
 
 	farmers = {
@@ -6337,7 +6352,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 300
+		size = 226
 	}
 
 	farmers = {
@@ -6350,6 +6365,11 @@
 		culture = afro_castillian
 		religion = catholic
 		size = 17650
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 74
 	}
 }
 #Vicksburg (100000/25000 POPS)
@@ -6625,7 +6645,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 450
+		size = 112
 	}
 
 	clergymen = {
@@ -6637,7 +6657,7 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 600
+		size = 475
 	}
 
 	soldiers = {
@@ -6655,7 +6675,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 15
+		size = 4
 	}
 
 	clergymen = {
@@ -6667,13 +6687,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 100
+		size = 79
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 25
+		size = 520
 	}
 
 	farmers = {
@@ -6691,7 +6711,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 300
+		size = 238
 	}
 
 	farmers = {
@@ -6705,6 +6725,11 @@
 		religion = catholic
 		size = 17650
 	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 62
+	}
 }
 #Florida Region (88000)
 #ruled by the USA
@@ -6713,7 +6738,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 100
+		size = 45
 	}
 
 	bureaucrats = {
@@ -6737,13 +6762,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 175
+		size = 118
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 75
+		size = 187
 	}
 
 	farmers = {
@@ -6761,7 +6786,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 80
+		size = 54
 	}
 
 	farmers = {
@@ -6780,13 +6805,18 @@
 		religion = catholic
 		size = 332
 	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 26
+	}
 }
 #St Augustine (48000/12000 POPS)
 199 = {
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 150
+		size = 58
 	}
 
 	clergymen = {
@@ -6804,7 +6834,7 @@
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 125
+		size = 217
 	}
 
 	farmers = {
@@ -6853,7 +6883,7 @@
 	clergymen = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 50
+		size = 28
 	}
 
 	artisans = {
@@ -6865,7 +6895,7 @@
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 25
+		size = 47
 	}
 
 	farmers = {
@@ -6886,7 +6916,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 750
+		size = 217
 	}
 
 	bureaucrats = {
@@ -6910,13 +6940,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1325
+		size = 959
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 550
+		size = 1449
 	}
 
 	farmers = {
@@ -6934,7 +6964,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 550
+		size = 398
 	}
 
 	farmers = {
@@ -6946,13 +6976,13 @@
 	slaves = {
 		culture = afro_castillian
 		religion = catholic
-		size = 22400
+		size = 21415
 	}
 
 	aristocrats = {
 		culture = cherokee
 		religion = animist
-		size = 50
+		size = 14
 	}
 
 	clergymen = {
@@ -6964,13 +6994,13 @@
 	artisans = {
 		culture = cherokee
 		religion = animist
-		size = 150
+		size = 109
 	}
 
 	soldiers = {
 		culture = cherokee
 		religion = animist
-		size = 25
+		size = 102
 	}
 
 	farmers = {
@@ -6978,13 +7008,18 @@
 		religion = animist
 		size = 2775
 	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 1137
+	}
 }
 #Valdosta (44000/11000 POPS)
 202 = {
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 150
+		size = 66
 	}
 
 	clergymen = {
@@ -6996,13 +7031,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 275
+		size = 278
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 125
+		size = 206
 	}
 
 	farmers = {
@@ -7020,7 +7055,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 75
+		size = 81
 	}
 
 	farmers = {
@@ -7032,7 +7067,12 @@
 	slaves = {
 		culture = afro_castillian
 		religion = catholic
-		size = 3900
+		size = 3725
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 169
 	}
 }
 #Savannah (200000/50000 POPS)
@@ -7040,7 +7080,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 700
+		size = 220
 	}
 
 	clergymen = {
@@ -7052,13 +7092,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1175
+		size = 862
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 500
+		size = 1293
 	}
 
 	farmers = {
@@ -7076,7 +7116,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 475
+		size = 348
 	}
 
 	farmers = {
@@ -7088,7 +7128,12 @@
 	slaves = {
 		culture = afro_castillian
 		religion = catholic
-		size = 20475
+		size = 19900
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 702
 	}
 }
 #Augusta (140000/35000 POPS)
@@ -7096,7 +7141,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 500
+		size = 168
 	}
 
 	clergymen = {
@@ -7114,7 +7159,7 @@
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 350
+		size = 682
 	}
 
 	farmers = {
@@ -7166,13 +7211,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1100
+		size = 677
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 2000
+		size = 2423
 	}
 
 	farmers = {
@@ -7186,7 +7231,7 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = jewish
-		size = 250
+		size = 154
 	}
 
 	clergymen = {
@@ -7198,7 +7243,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 675
+		size = 415
 	}
 
 	farmers = {
@@ -7212,13 +7257,23 @@
 		religion = catholic
 		size = 35300
 	}
+	soldiers = {
+		culture = nuevo_castillian
+		religion = jewish
+		size = 96
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 260
+	}
 }
 #Columbia (340000/85000 POPS)
 206 = {
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1100
+		size = 515
 	}
 
 	bureaucrats = {
@@ -7242,13 +7297,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1675
+		size = 733
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 2000
+		size = 3527
 	}
 
 	farmers = {
@@ -7266,7 +7321,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 500
+		size = 219
 	}
 
 	farmers = {
@@ -7279,6 +7334,11 @@
 		culture = afro_castillian
 		religion = catholic
 		size = 42450
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 281
 	}
 }
 #North Carolina Region (736000)
@@ -7412,7 +7472,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 500
+		size = 332
 	}
 
 	clergymen = {
@@ -7424,13 +7484,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 750
+		size = 405
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 350
+		size = 863
 	}
 
 	farmers = {
@@ -7448,7 +7508,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 550
+		size = 332
 	}
 
 	farmers = {
@@ -7460,7 +7520,12 @@
 	slaves = {
 		culture = afro_castillian
 		religion = catholic
-		size = 14400
+		size = 13798
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 820
 	}
 }
 #Wilmington (188000/47000 POPS)
@@ -7524,7 +7589,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 600
+		size = 246
 	}
 
 	clergymen = {
@@ -7536,13 +7601,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1350
+		size = 894
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 375
+		size = 1185
 	}
 
 	farmers = {
@@ -7560,7 +7625,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 500
+		size = 331
 	}
 
 	farmers = {
@@ -7574,6 +7639,11 @@
 		religion = catholic
 		size = 9300
 	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 169
+	}
 }
 #Virginia Region (1016000)
 #ruled by the USA
@@ -7582,7 +7652,7 @@
 	aristocrats = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 1452
+		size = 1011
 	}
 
 	bureaucrats = {
@@ -7606,13 +7676,13 @@
 	artisans = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 2783
+		size = 2069
 	}
 
 	soldiers = {
 		culture = nuevo_castillian
 		religion = catholic
-		size = 2420
+		size = 3575
 	}
 
 	farmers = {
@@ -7630,7 +7700,7 @@
 	artisans = {
 		culture = afro_castillian
 		religion = catholic
-		size = 1694
+		size = 1259
 	}
 
 	farmers = {
@@ -7642,7 +7712,12 @@
 	slaves = {
 		culture = afro_castillian
 		religion = catholic
-		size = 33880
+		size = 32499
+	}
+	soldiers = {
+		culture = afro_castillian
+		religion = catholic
+		size = 1816
 	}
 }
 #Manassas (68000/17000 POPS)

@@ -1,3 +1,113 @@
+army = {
+	name = "El Conquistadors"
+	location = 195
+	leader = {
+		name = "Pablo Montoya"
+		date = 1835.1.1
+		type = land
+		personality = unflinching
+		background = school_of_defense
+		prestige = 10
+	}
+
+	regiment = {
+		name= "1st Artillery Regiment"
+		type = artillery
+		home = 218
+	}
+
+	regiment = {
+		name= "2nd Artillery Regiment"
+		type = artillery
+		home = 211
+	}
+	
+	regiment = {
+		name= "3rd Artillery Regiment"
+		type = artillery
+		home = 211
+	}
+	
+	regiment = {
+		name= "4th Artillery Regiment"
+		type = artillery
+		home = 201
+	}
+	
+	regiment = {
+		name= "5th Artillery Regiment"
+		type = artillery
+		home = 201
+	}
+	
+	regiment = {
+		name= "1st Hussar Regiment"
+		type = hussar
+		home = 192
+	}
+	
+	regiment = {
+		name= "1st Infantry Regiment"
+		type = infantry
+		home = 195
+	}
+	
+	regiment = {
+		name= "2nd Infantry Regiment"
+		type = infantry
+		home = 206
+	}
+	
+	regiment = {
+		name= "3rd Infantry Regiment"
+		type = infantry
+		home = 143
+	}
+	
+	regiment = {
+		name= "4th Infantry Regiment"
+		type = infantry
+		home = 205
+	}
+}
+
+army = {
+	name = "The Vanguard of the Faith"
+	location = 144
+	leader = {
+		name = "Juan Hernandez"
+		date = 1835.1.1
+		type = land
+		personality = tactful
+		background = spoiled
+		prestige = 3
+	}
+
+	regiment = {
+		name= "1st Cuirassier Regiment"
+		type = cuirassier
+		home = 2556
+	}
+
+	regiment = {
+		name= "2nd Cuirassier Regiment"
+		type = cuirassier
+		home = 211
+	}
+	
+	regiment = {
+		name= "1st Dragoon Regiment"
+		type = dragoon
+		home = 204
+	}
+	
+	regiment = {
+		name= "1st Hussar Regiment"
+		type = hussar
+		home = 206
+	}
+}
+
 #Relations
 
 MEX = { value = -200 }

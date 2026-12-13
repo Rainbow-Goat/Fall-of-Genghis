@@ -1,4 +1,5 @@
 capital = 84
+oob = "KDS_oob.txt"
 primary_culture = kurdish
 religion = sunni
 set_country_flag = religion_sunni

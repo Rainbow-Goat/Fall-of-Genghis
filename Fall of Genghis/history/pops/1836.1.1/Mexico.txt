@@ -159,13 +159,13 @@
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 5000
+		size = 1238
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 14050
+		size = 17812
 	}
 
 	aristocrats = {
@@ -189,13 +189,13 @@
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 7500
+		size = 1857
 	}
 
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 8700
+		size = 14343
 	}
 }
 #Baja California Region (20000)
@@ -337,19 +337,19 @@
 	artisans = {
 		culture = mexican
 		religion = sunni
-		size = 932
+		size = 948
 	}
 
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 191
+		size = 39
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 16909
+		size = 17045
 	}
 
 	aristocrats = {
@@ -367,19 +367,19 @@
 	artisans = {
 		culture = rifian
 		religion = sunni
-		size = 2668
+		size = 3310
 	}
 
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 7534
+		size = 1531
 	}
 
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 15736
+		size = 21097
 	}
 	bureaucrats = {
 		culture = rifian
@@ -467,31 +467,31 @@
 	artisans = {
 		culture = mexican
 		religion = sunni
-		size = 85
+		size = 74
 	}
 
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 21
+		size = 2
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 4027
+		size = 4057
 	}
 
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 1254
+		size = 144
 	}
 
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 2973
+		size = 3806
 	}
 	aristocrats = {
 		culture = rifian
@@ -506,7 +506,7 @@
 	artisans = {
 		culture = rifian
 		religion = sunni
-		size = 15
+		size = 292
 	}
 }
 #Parral (16000/4000 POPS)
@@ -596,7 +596,7 @@
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 7881
+		size = 243
 	}
 
 	artisans = {
@@ -608,18 +608,18 @@
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 2119
+		size = 65
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 10767
+		size = 12821
 	}
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 1933
+		size = 9571
 	}
 }
 #Saltillo (44000/11000 POPS)
@@ -707,19 +707,19 @@
 	artisans = {
 		culture = mexican
 		religion = sunni
-		size = 509
+		size = 779
 	}
 
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 1060
+		size = 478
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 9219
+		size = 9531
 	}
 
 	aristocrats = {
@@ -735,17 +735,17 @@
 	artisans = {
 		culture = rifian
 		religion = sunni
-		size = 91
+		size = 139
 	}
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 190
+		size = 86
 	}
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 1656
+		size = 1712
 	}
 }
 #Torreon (56000/14000 POPS)
@@ -897,13 +897,18 @@
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 5000
+		size = 1391
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
 		size = 15575
+	}
+	farmers = {
+		culture = rifian
+		religion = sunni
+		size = 3609
 	}
 }
 #Matamoros (28000/7000 POPS)
@@ -1397,13 +1402,13 @@
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 500
+		size = 220
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 48500
+		size = 48780
 	}
 
 	clergymen = {
@@ -1421,13 +1426,13 @@
 	soldiers = {
 		culture = mayan
 		religion = sunni
-		size = 350
+		size = 154
 	}
 
 	farmers = {
 		culture = mayan
 		religion = sunni
-		size = 30525
+		size = 30721
 	}
 
 	aristocrats = {
@@ -1451,13 +1456,13 @@
 	soldiers = {
 		culture = rifian
 		religion = sunni
-		size = 8000
+		size = 3524
 	}
 
 	farmers = {
 		culture = rifian
 		religion = sunni
-		size = 12500
+		size = 16976
 	}
 }
 #Guanajuato (672000/168000 POPS)
@@ -2364,13 +2369,13 @@
 	soldiers = {
 		culture = mexican
 		religion = sunni
-		size = 7000
+		size = 3613
 	}
 
 	farmers = {
 		culture = mexican
 		religion = sunni
-		size = 9800
+		size = 13187
 	}
 
 	clergymen = {
@@ -2388,13 +2393,13 @@
 	soldiers = {
 		culture = mayan
 		religion = animist
-		size = 350
+		size = 181
 	}
 
 	farmers = {
 		culture = mayan
 		religion = animist
-		size = 31800
+		size = 31969
 	}
 }
 #Puebla-Hidalgo Region (692000)

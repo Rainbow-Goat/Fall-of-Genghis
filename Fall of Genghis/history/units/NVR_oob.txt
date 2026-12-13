@@ -1,6 +1,83 @@
+army = {
+	name = "Army of the Commonwealth"
+	location = 232
+	leader = {
+		name = "Callum Bruce"
+		date = 1835.1.1
+		type = land
+		personality = merciless
+		background = brownnoser
+		prestige = 0
+	}
+
+	regiment = {
+		name= "1st Artillery Regiment"
+		type = artillery
+		home = 223
+	}
+
+	regiment = {
+		name= "2nd Artillery Regiment"
+		type = artillery
+		home = 243
+	}
+	
+	regiment = {
+		name= "3rd Artillery Regiment"
+		type = artillery
+		home = 243
+	}
+	
+	regiment = {
+		name= "4th Artillery Regiment"
+		type = artillery
+		home = 243
+	}
+	
+	regiment = {
+		name= "5th Artillery Regiment"
+		type = artillery
+		home = 235
+	}
+	
+	regiment = {
+		name= "1st Cuirassier Regiment"
+		type = cuirassier
+		home = 219
+	}
+	
+	regiment = {
+		name= "1st Infantry Regiment"
+		type = infantry
+		home = 232
+	}
+	
+	regiment = {
+		name= "2nd Infantry Regiment"
+		type = infantry
+		home = 232
+	}
+	
+	regiment = {
+		name= "3rd Infantry Regiment"
+		type = infantry
+		home = 241
+	}
+	
+	regiment = {
+		name= "4th Infantry Regiment"
+		type = infantry
+		home = 241
+	}
+}
+
 #Relations
 
 CAN = { value = -150 }
-QUE = { value = -200 }
+QUE = { 
+	value = -200 
+	truce_until = 1847.3.12
+}
 FIT = { value = -100 }
 IRO = { value = -100 }
+

@@ -1,0 +1,85 @@
+army = {
+	name = "The Army of Free Kurds"
+	location = 84
+	leader = {
+		name = "Azad Barzani"
+		date = 1835.1.1
+		type = land
+		personality = implacable
+		background = cursed_luck
+		prestige = 20
+	}
+
+	regiment = {
+		name= "1st Artillery Regiment"
+		type = artillery
+		home = 85
+	}
+
+	regiment = {
+		name= "2nd Artillery Regiment"
+		type = artillery
+		home = 81
+	}
+	
+	regiment = {
+		name= "3rd Artillery Regiment"
+		type = artillery
+		home = 81
+	}
+	
+	regiment = {
+		name= "4th Artillery Regiment"
+		type = artillery
+		home = 81
+	}
+	
+	regiment = {
+		name= "5th Artillery Regiment"
+		type = artillery
+		home = 82
+	}
+	
+	regiment = {
+		name= "1st Hussar Regiment"
+		type = hussar
+		home = 80
+	}
+	
+	regiment = {
+		name= "2nd Hussar Regiment"
+		type = hussar
+		home = 78
+	}
+	
+	regiment = {
+		name= "3rd Hussar Regiment"
+		type = hussar
+		home = 79
+	}
+	
+	regiment = {
+		name= "1st Infantry Regiment"
+		type = infantry
+		home = 84
+	}
+	
+	regiment = {
+		name= "2nd Infantry Regiment"
+		type = infantry
+		home = 84
+	}
+	
+	regiment = {
+		name= "3rd Infantry Regiment"
+		type = infantry
+		home = 84
+	}
+	
+	regiment = {
+		name= "4th Infantry Regiment"
+		type = infantry
+		home = 86
+	}
+}
+

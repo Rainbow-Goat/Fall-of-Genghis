@@ -2,7 +2,7 @@ country_event = {
     id = 101344
     title = "A Native Tribe Seeks our Protection"
     desc = "101344D"
-    picture = Picture
+    picture = native_force
     
     trigger = {
         tag = FIT
@@ -52,11 +52,11 @@ country_event = {
             }
         }
         GHO = {
-            change_variable = { which = native_fear value = -10 }
+            change_variable = { which = native_fear value = -5 }
         }
         
         ai_chance = {
-            factor = 12
+            factor = 18
             modifier = {
                 factor = 1
             }
@@ -65,7 +65,7 @@ country_event = {
     
     option = {
         name = "At this moment we think it'd be best not to"
-        GHO = { change_variable = { which = native_fear value = -6 } }
+        GHO = { change_variable = { which = native_fear value = 2 } }
         
         ai_chance = {
             factor = 3
