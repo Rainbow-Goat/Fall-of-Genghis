@@ -23,7 +23,7 @@ country_event = {
     id = 101301
     title = "The Brothers to the North"
     desc = "101301D"
-    picture = Picture
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 
@@ -123,7 +123,7 @@ country_event = {
     id = 101303
     title = "The Quebecois Government Surrenders!"
     desc = "101303D"
-    picture = Picture
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 
@@ -245,7 +245,7 @@ country_event = {
     id = 101305
     title = "Defeated Once More"
     desc = "101305D"
-    picture = Picture
+    picture = map_northeast_usa
     
     is_triggered_only = yes
 

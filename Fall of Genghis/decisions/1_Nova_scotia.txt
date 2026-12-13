@@ -20,7 +20,7 @@ political_decisions = {
     }
 
     liberate_nova_scotia = {
-        picture = picture
+        picture = map_quebec
         potential = {
             tag = NVR
             exists = CAN
@@ -46,14 +46,17 @@ political_decisions = {
     }
 
     canadie_defeated = {
-        picture = picture
+        picture = canadian_revolution
         potential = {
             tag = NVR
             OR = {
                 CAN = { has_country_flag = canadie_unite }
                 CAN = { has_country_flag = canadie_revolution }
             }
-            NOT = { has_global_flag = canadie_independant }
+            OR = {
+                NOT = { has_global_flag = canadie_independant }
+                CAN = { exists = no }
+            }
         }
         allow = {
             war = no
@@ -142,7 +145,7 @@ political_decisions = {
     }
 
     nova_expand_southwards = {
-        picture = picture
+        picture = map_south_usa
         potential = {
             tag = NVR
             179 = { is_core = THIS }
@@ -165,7 +168,7 @@ political_decisions = {
     }
 
     cheyenne_cores_nova = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             OR = {
                 tag = NVR
@@ -198,7 +201,7 @@ political_decisions = {
     }
 
     form_avalonia = {
-        picture = picture
+        picture = map_northamerica
         potential = {
             tag = NVR
             has_country_flag = expand_southwards
@@ -227,6 +230,7 @@ political_decisions = {
                     remove_core = NVR
                 }
             }
+            add_accepted_culture = afro_castillian
             USA_201 = { add_core = THIS }
             USA_200 = { add_core = THIS }
             USA_139 = { add_core = THIS }
@@ -234,7 +238,7 @@ political_decisions = {
     }
 
     avalonia_push_beyond_misssissippi = {
-        picture = picture
+        picture = mississippi_map
         potential = {
             tag = AVL
             has_country_flag = manifest_destiny
@@ -260,7 +264,7 @@ political_decisions = {
     }
 
     kickapoo_cores_avl = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = AVL
             has_country_flag = manifest_destiny
@@ -290,7 +294,7 @@ political_decisions = {
     }
 
     omaha_cores_avl = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = AVL
             has_country_flag = manifest_destiny
@@ -318,7 +322,7 @@ political_decisions = {
     }
 
     ho_chunk_cores_avl = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = AVL
             has_country_flag = manifest_destiny
@@ -346,7 +350,7 @@ political_decisions = {
     }
 
     sutaio_cores_avl = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = AVL
             has_country_flag = manifest_destiny

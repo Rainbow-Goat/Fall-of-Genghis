@@ -21,7 +21,7 @@ V1.3 - The Great Plains (Active development)
 - Extensive content
     - Quebec (Done)
 Moderate content:
-    - Nova Scotia (Done, needs loc and GFX)
+    - Nova Scotia (Done)
     - Native American Tribes (Done, needs loc and GFX)
     - The Rifian Caliphate (Done, needs loc and GFX)
     - Holy Order of New Castille (Done, needs loc and GFX)
