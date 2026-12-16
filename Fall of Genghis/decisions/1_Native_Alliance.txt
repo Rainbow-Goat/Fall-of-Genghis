@@ -1,9 +1,9 @@
 political_decisions = {
     liberate_natives_avalonia = {
-        picture = picture
+        picture = natives_riding
         potential = {
             tag = IRO
-            NOT = { has_country_flag = defeated }
+            NOT = { has_country_flag = custom_treaty_loser }
             NOT = { has_global_flag = native_avalonian_war }
             NOT = { has_country_flag = current_native_war }
             any_core = {
@@ -81,10 +81,10 @@ political_decisions = {
     }
 
     liberate_natives_castille = {
-        picture = picture
+        picture = natives_riding
         potential = {
             tag = IRO
-            NOT = { has_country_flag = defeated }
+            NOT = { has_country_flag = custom_treaty_loser }
             NOT = { has_country_flag = current_native_war }
             NOT = { has_global_flag = native_castille_war }
         }
@@ -116,10 +116,10 @@ political_decisions = {
     }
 
     liberate_natives_kurds = {
-        picture = picture
+        picture = natives_riding
         potential = {
             tag = IRO
-            NOT = { has_country_flag = defeated }
+            NOT = { has_country_flag = custom_treaty_loser }
             NOT = { has_country_flag = current_native_war }
             NOT = { has_global_flag = native_kurdish_war }
         }
@@ -179,10 +179,10 @@ political_decisions = {
     }
 
     liberate_natives_quebec = {
-        picture = picture
+        picture = natives_riding
         potential = {
             tag = IRO
-            NOT = { has_country_flag = defeated }
+            NOT = { has_country_flag = custom_treaty_loser }
             NOT = { has_country_flag = current_native_war }
             NOT = { has_global_flag = native_french_war }
         }
@@ -242,10 +242,10 @@ political_decisions = {
     }
 
     liberate_natives_rifia = {
-        picture = picture
+        picture = natives_riding
         potential = {
             tag = IRO
-            NOT = { has_country_flag = defeated }
+            NOT = { has_country_flag = custom_treaty_loser }
             NOT = { has_country_flag = current_native_war }
             NOT = { has_global_flag = native_rifian_war }
         }
@@ -277,7 +277,7 @@ political_decisions = {
     }
 
     invite_the_dakotans = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { has_country_flag = dakota_added }
@@ -323,7 +323,7 @@ political_decisions = {
     }
 
     invite_the_osage = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { has_country_flag = osage_added }
@@ -394,7 +394,7 @@ political_decisions = {
     }
 
     invite_the_cherokee = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { has_country_flag = cherokee_added }
@@ -418,7 +418,7 @@ political_decisions = {
     }
 
     osage_accepted = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { accepted_culture = osage }
@@ -435,7 +435,7 @@ political_decisions = {
     }
 
     navajo_accepted = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { accepted_culture = navajo }
@@ -452,7 +452,7 @@ political_decisions = {
     }
 
     dakota_accepted = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { accepted_culture = dakota }
@@ -469,7 +469,7 @@ political_decisions = {
     }
 
     cree_accepted = {
-        picture = picture
+        picture = native_chief
         potential = {
             tag = IRO
             NOT = { accepted_culture = cree }
@@ -487,7 +487,7 @@ political_decisions = {
     }
 
     liberate_turtle_island_infinite = {
-        picture = picture
+        picture = natives_riding
         potential = {
             tag = IRO
             any_owned_province = {

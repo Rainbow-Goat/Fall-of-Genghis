@@ -272,7 +272,7 @@ country_event = {
     trigger = {
         tag = IRO
         has_country_flag = current_native_war
-        NOT = { has_country_flag = defeated }
+        NOT = { has_country_flag = custom_treaty_loser }
         war = no
     }
 

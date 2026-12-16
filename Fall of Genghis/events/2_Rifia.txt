@@ -6,6 +6,7 @@ country_event = {
     
     trigger = {
         tag = MEX
+        government = caliphate
         AND = {
             NOT = {
                 owns = 129

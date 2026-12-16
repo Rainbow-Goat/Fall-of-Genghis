@@ -24,7 +24,7 @@ political_decisions = {
     }
 
     tejan_accepted_mex = {
-        picture = picture
+        picture = enact_muhammad_alis_reforms
         potential = {
             tag = MEX
             has_country_flag = texas_cored
@@ -46,7 +46,7 @@ political_decisions = {
     }
 
     osage_admin_mex = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = MEX
             has_country_flag = texas_cored
@@ -82,7 +82,7 @@ political_decisions = {
     }
 
     northern_tribes_1_mex = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = MEX
             has_country_flag = osage_admin
@@ -116,7 +116,7 @@ political_decisions = {
     }
 
     northern_tribes_2_mex = {
-        picture = picture
+        picture = manifest_destiny
         potential = {
             tag = MEX
             has_country_flag = allowed_to_invade_natives
@@ -139,7 +139,7 @@ political_decisions = {
     }
 
     preaching_to_the_natives_mex = {
-        picture = picture
+        picture = islamic_conversion
         potential = {
             tag = MEX
             NOT = { has_country_flag = allowed_to_invade_natives }
@@ -156,7 +156,7 @@ political_decisions = {
     }
 
     accept_mexicans_mex = {
-        picture = picture
+        picture = islam_parliament
         potential = {
             tag = MEX
             NOT = { accepted_culture = mexican}
@@ -172,7 +172,7 @@ political_decisions = {
     }
 
     end_the_kurdish_state = {
-        picture = picture
+        picture = map_pacificstates
         potential = {
             tag = MEX
             NOT = { has_country_flag = kds_killed }
@@ -194,7 +194,7 @@ political_decisions = {
     }
 
     march_southwards_mex = {
-        picture = picture
+        picture = map_central_america
         potential = {
             tag = MEX
             accepted_culture = mexican

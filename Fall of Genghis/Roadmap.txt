@@ -22,13 +22,12 @@ V1.3 - The Great Plains (Active development)
     - Quebec (Done)
 Moderate content:
     - Nova Scotia (Done)
-    - Native American Tribes (Done, needs loc and GFX)
-    - The Rifian Caliphate (Done, needs loc and GFX)
-    - Holy Order of New Castille (Done, needs loc and GFX)
+    - Native American Tribes (Done)
+    - The Rifian Caliphate (Done)
+    - Holy Order of New Castille (Done)
 Minor content:
     - Kurdish Free State (Done)
     - The Occupied Territories (Done)
-    - The Pied-Rouge (Done)
 
 V1.4 - Glory of the Gods
 Extensive content:

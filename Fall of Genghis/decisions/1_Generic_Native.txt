@@ -1,6 +1,6 @@
 political_decisions = {
     iroquois_defeated = {
-        picture = picture
+        picture = iroquois_defeat
         potential = {
             has_global_flag = iroquois_active
             OR = {
@@ -59,7 +59,7 @@ political_decisions = {
     }
 
     remove_core_native_land_generic = {
-        picture = picture
+        picture = trail_of_tears
         potential = {
             has_global_flag = iroquois_defeated
             NOT = { has_country_flag = native_american }
@@ -139,7 +139,7 @@ political_decisions = {
     }
 
     annex_native_vassal = {
-        picture = picture
+        picture = miskatonic_university
         potential = {
             OR = {
                 has_country_flag = manifest_destiny
@@ -151,7 +151,7 @@ political_decisions = {
                     primary_culture = dakota
                     primary_culture = osage
                 }
-            }       
+            }
         }
         allow = {
             war = no
