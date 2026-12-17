@@ -1,0 +1,1018 @@
+country_event = {
+    id = 101320
+    title = "The Nova Scotians Demand an end to the Occupation"
+    desc = "101320D"
+    picture = map_northeast_usa
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "They can try to take it if they dare"
+        CAN = { country_event = { id = 101321 days = 7 } }
+        NVR = { country_event = { id = 101302 days = 30 } }
+
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+    
+    option = {
+        name = "We are left with no choice, we shall abandon the region"
+        clr_country_flag = nova_scotian_war
+        CAN = { country_event = { id = 101322 days = 7 } }
+        NVR = { country_event = { id = 101303 days = 30 } }
+
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 6
+                THIS = {
+                    NOT = {
+                        brigades_compare = 0.5
+                    }
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101323
+    title = "Defeat in the Nova Scotian War"
+    desc = "101323D"
+    picture = map_northeast_usa
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "A tragedy for the nation..."
+        prestige = -30
+        any_owned = {
+            limit = {
+                is_core = NVR
+            }
+            secede_province = NVR
+            remove_core = QUE
+        }
+        clr_country_flag = nova_scotian_war
+        clr_country_flag = custom_treaty_loser
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_loyal }
+                }
+            }
+            owner = {
+                ENG_68 = { 
+                    secede_province = QUE 
+                    add_core = QUE
+                    remove_core = CAN
+                }
+                NVR = {
+                    inherit = CAN
+                }
+                CAN = {
+                    all_core = {
+                        add_core = NVR
+                        remove_core = CAN
+                    }
+                }
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_secede }
+                }
+            }
+            owner = {
+                NVR = {
+                    inherit = CAN
+                }
+                CAN = {
+                    all_core = {
+                        add_core = NVR
+                        remove_core = CAN
+                    }
+                }
+            }
+        }
+        
+            
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101324
+    title = "The Nova Scotians have been Defeated once again!"
+    desc = "101324D"
+    major = yes
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = nova_scotian_war
+        war = no
+        NVR = { has_country_flag = custom_treaty_loser }
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "A glorious day for the nation!"
+        prestige = 30
+        war_exhaustion = -20
+        clr_country_flag = nova_scotian_war
+        NVR = { country_event = { id = 101305 days = 5 } }
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_secede }
+                }
+            }
+            owner = {
+                NVR = {
+                    release_vassal = CAN
+                    leave_alliance = CAN
+                }
+                inherit = CAN
+                CAN = {
+                    all_core = {
+                        add_core = QUE
+                        remove_core = CAN
+                    }
+                }
+            }
+        }
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101326
+    title = "The Opening of the Convention"
+    desc = "101326D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Let us hope that we can get along this time"
+        set_variable = { which = liberal_rizz value = 0 }
+        set_variable = { which = federalist_rizz value = 0 }
+        set_variable = { which = integralist_rizz value = 0 }
+        country_event = { id = 101327 days = 15 }
+    }
+}
+
+country_event = {
+    id = 101327
+    title = "The Issue of Administration and Bureaucracy"
+    desc = "101327D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "A diverse administration is needed"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_liberal_administrators duration = 7300 }
+        country_event = { id = 101328 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Local people know their needs best"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_federal_administrators duration = 7300 }
+        CAN = { add_country_modifier = { name = que_federal_administrators duration = 7300 } }
+        FIT = { add_country_modifier = { name = que_federal_administrators duration = 7300 } }
+        country_event = { id = 101328 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+        }
+    }
+
+    option = {
+        name = "Have you ever met an Italian? They are clearly untrustworthy"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_integralist_administrators duration = 7300 }
+        country_event = { id = 101328 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101328
+    title = "The Political Structure of Quebec"
+    desc = "101328D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "The Parliament is the only way to achieve a pure democracy"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_strong_parliament duration = -1 }
+        country_event = { id = 101329 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "We must enact safeguards against despotism and tyranny"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_seperation_of_powers duration = -1 }
+        country_event = { id = 101329 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "We can not allow foreign powers to infiltrate our nation"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_centralised_power duration = -1 }
+        country_event = { id = 101329 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101329
+    title = "Status of the French-Indian Territories"
+    desc = "101329D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Trade and diplomacy are increasingly important in the modern age"
+        change_variable = { which = liberal_rizz value = 1 }
+        FIT = { add_country_modifier = { name = que_fit_trade duration = -1 } }
+        country_event = { id = 101330 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Our mission on this continent is to civilize the natives"
+        change_variable = { which = federalist_rizz value = 1 }
+        FIT = { add_country_modifier = { name = que_fit_assimilate duration = -1 } }
+        country_event = { id = 101330 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "Do you seriously think that savages can be tamed?"
+        change_variable = { which = integralist_rizz value = 1 }
+        FIT = { add_country_modifier = { name = que_fuck_fit duration = -1 } }
+        country_event = { id = 101330 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101330
+    title = "The Status of Language"
+    desc = "101330D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Let every voice sing their own song"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_multilingual duration = -1 }
+        country_event = { id = 101331 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Some flexibility is required if we wish to govern well"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_bilingual duration = -1 }
+        country_event = { id = 101331 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+        }
+    }
+
+    option = {
+        name = "Any man found speaking Gaellic should be beaten with a stick"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_monolingual duration = -1 }
+        country_event = { id = 101331 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101331
+    title = "The Affairs of the Military"
+    desc = "101331D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "An Army of the People"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_large_military duration = 10950 }
+        country_event = { id = 101332 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "A meritocratic society is a just society"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_meritocratic_military duration = 10950 }
+        country_event = { id = 101332 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+        }
+    }
+
+    option = {
+        name = "No one should be forced to fight alongside Dutch 'people'"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_racist_military duration = 10950 }
+        country_event = { id = 101332 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101332
+    title = "The Issue of Church and State"
+    desc = "101332D"
+    picture = parliament
+
+    is_triggered_only = yes
+
+    option = {
+        name = "Religion is a private matter"
+        change_variable = { which = liberal_rizz value = 1 }
+        add_country_modifier = { name = que_secular duration = -1 }
+        country_event = { id = 101333 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Liberal
+            }
+        }
+    }
+
+    option = {
+        name = "Religion permeates all of politics"
+        change_variable = { which = federalist_rizz value = 1 }
+        add_country_modifier = { name = que_freedom_of_faith duration = -1 }
+        country_event = { id = 101333 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Federal
+            }
+            modifier = {
+                factor = 100
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+
+    option = {
+        name = "The Catholic Church is the only true faith"
+        change_variable = { which = integralist_rizz value = 1 }
+        add_country_modifier = { name = que_catholic duration = -1 }
+        country_event = { id = 101333 days = 15 }
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 5
+                has_country_flag = AI_Quebec_Integralist
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101333
+    title = "The Convention Comes to an End"
+    desc = ""
+    picture = parliament
+    
+    is_triggered_only = yes
+    immediate = {
+        random_owned = {
+            limit = {
+                owner = {
+                    check_variable = { which = liberal_rizz value = 3 }
+                    NOT = { check_variable = { which = federalist_rizz value = 3 } }
+                    NOT = { check_variable = { which = integralist_rizz value = 3 } }
+                }
+            }
+            owner = {
+                set_country_flag = liberal_constitution
+                quebec_liberal_big_w = {} 
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    check_variable = { which = federalist_rizz value = 3 }
+                    NOT = { check_variable = { which = liberal_rizz value = 3 } }
+                    NOT = { check_variable = { which = integralist_rizz value = 3 } }
+                }
+            }
+            owner = {
+                set_country_flag = federalist_constitution
+                quebec_federalist_big_w = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    check_variable = { which = integralist_rizz value = 3 }
+                    NOT = { check_variable = { which = federalist_rizz value = 3 } }
+                    NOT = { check_variable = { which = liberal_rizz value = 3 } }
+                }
+            }
+            owner = {
+                set_country_flag = integralist_constitution
+                quebec_integralist_big_w = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    OR = {
+                        AND = {
+                            check_variable = { which = integralist_rizz value = 2 }
+                            check_variable = { which = federalist_rizz value = 2 }
+                            check_variable = { which = liberal_rizz value = 2 }
+                        }
+                        AND = {
+                            check_variable = { which = integralist_rizz value = 3 }
+                            check_variable = { which = federalist_rizz value = 3 }
+                        }
+                        AND = {
+                            check_variable = { which = integralist_rizz value = 3 }
+                            check_variable = { which = liberal_rizz value = 3 }
+                        }
+                        AND = {
+                            check_variable = { which = federalist_rizz value = 3 }
+                            check_variable = { which = liberal_rizz value = 3 }
+                        }
+                    }
+                }
+            }
+            owner = {
+                set_country_flag = convention_failed
+                quebec_convention_fail = {}
+            }
+        }
+    }
+
+    option = {
+        name = "§!Without a constitution society is lawless"
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = liberal_constitution
+                }
+            }
+            owner = {
+                add_country_modifier = { name = liberal_temp duration = -1 }
+                government = democracy
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = federalist_constitution
+                }
+            }
+            owner = {
+                add_country_modifier = { name = federalist_temp duration = -1 }
+                set_country_flag = allowed_to_invade_natives
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = integralist_constitution
+                }
+            }
+            owner = {
+                add_country_modifier = { name = integralist_temp duration = -1 }
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    has_country_flag = convention_failed
+                }
+            }
+            owner = {
+                add_country_modifier = { name = chaos_temp duration = -1 }
+                prestige = -60
+            }
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101334
+    title = "The Dauphin Requests Permission to Return Home"
+    desc = "101334D"
+    picture = valois_exile
+    
+    trigger = {
+        tag = QUE
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "We wish him well in winning back his throne"
+        set_country_flag = dauphin_bye_bye
+        relation = { who = ORL value = -150 }
+
+        ai_chance = {
+            factor = 7
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+    
+    option = {
+        name = "The Dauphin would not be safe, he must stay in Quebec"
+        set_country_flag = dauphin_stays
+        prestige = 20
+
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101335
+    title = "A Proposal to End the Deadlock"
+    desc = "101335D"
+    picture = parliament
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = dauphin_stays
+        has_country_modifier = chaos_temp
+    }
+    
+    mean_time_to_happen = {
+        months = 24
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Long live the King!"
+        set_country_flag = quebec_imperial
+        government = absolute_monarchy
+        prestige = 10
+        country_event = { id = 101337 days = 30 }
+
+        ai_chance = {
+            factor = 7
+            modifier = {
+                factor = 1
+            }
+            modifier = {
+                factor = 20
+                has_country_flag = ai_quebec_imperial
+            }
+        }
+    }
+    
+    option = {
+        name = "We are a Republic and will remain a Republic!"
+        prestige = -10
+        set_country_flag = rejected_compromise
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101336
+    title = "The Defection of the Moderate Federalists"
+    desc = "101336D"
+    picture = parliament
+    
+    trigger = {
+        tag = QUE
+        has_country_modifier = chaos_temp
+        OR = {
+            NOT = { has_country_flag = dauphin_stays }
+            has_country_flag = rejected_compromise
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "The Constitution has been enacted!"
+        set_country_flag = quebec_liberal
+        add_country_modifier = { name = liberal_temp duration = -1 }
+        
+        ai_chance = {
+            factor = 6
+            modifier = {
+                factor = 1 
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101337
+    title = "Declaring support for one of the parties"
+    desc = "101337D"
+    picture = parliament
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "Support the Liberal constitution"
+        remove_country_modifier = chaos_temp
+        add_country_modifier = { name = liberal_temp duration = -1 }
+        set_country_flag = liberal_constitution
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+    
+    option = {
+        name = "Support the Federalist constitution"
+        remove_country_modifier = chaos_temp
+        add_country_modifier = { name = federalist_temp duration = -1 }
+        set_country_flag = federalist_constitution
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+
+    option = {
+        name = "Support the Integralist constitution"
+        remove_country_modifier = chaos_temp
+        add_country_modifier = { name = integralist_temp duration = -1 }
+        set_country_flag = integralist_constitution
+        
+        ai_chance = {
+            factor = 6
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101339
+    title = "The New French Man"
+    desc = "101339D"
+    picture = school
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = integralist_constitution
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "The Dawn of a New Quebec"
+        primary_culture = francien
+        65 = { assimilate = yes }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101340
+    title = "The Declaration of the French Empire"
+    desc = "101340D"
+    major = yes
+    
+    trigger = {
+        tag = QUE
+        has_country_flag = integralist_constitution
+        has_country_flag = quebec_imperial
+        primary_culture = francien
+    }
+    
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "Vive le Dauphin, Vive l'Empire!"
+        change_tag = IFR
+        QUE = {
+            all_core = {
+                add_core = IFR
+                remove_core = QUE
+            }
+        }
+        inherit = FIT
+        FIT = {
+            all_core = {
+                add_core = IFR
+                remove_core = FIT
+            }
+        }
+        set_country_flag = allowed_to_invade_natives
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101341
+    title = "The French Plan"
+    desc = "101341D"
+    picture = frenchkidnapping
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "A better life awaits them"
+        any_owned = {
+            limit = {
+                OR = {
+                    culture = french
+                    culture = norman
+                    culture = occitan
+                    is_core = FRA
+                }
+            }
+            add_province_modifier = { name = french_land duration = -1 }
+        }
+        any_owned = {
+            limit = {
+                continent = north_america
+                NOT = { total_pops = 200000 } 
+            }
+            add_province_modifier = { name = new_land duration = -1 }
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+province_event = {
+    id = 101342
+    title = "Another ship departs"
+    desc = "101342D"
+    
+    trigger = {
+        tag = IFR
+        has_country_flag = kidnap_the_french
+        any_owned_province = {
+            has_province_modifier = french_land
+        }
+    }
+    
+    mean_time_to_happen = {
+        months = 2
+    }
+
+    option = {
+        name = "Bon voyage!"
+        random_owned = {
+            limit = {
+                has_province_modifier = french_land
+            }
+            any_pop = {
+                move_pop = 65
+            }
+            secede_province = FRA
+            remove_province_modifier = french_land
+            add_province_modifier = { name = desolate_wasteland duration = -1 }
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+province_event = {
+    id = 101343
+    title = "Another Succesfull Integration"
+    desc = "101343D"
+    
+    trigger = {
+        tag = IFR
+        any_owned_province = {
+            AND = {
+                has_province_modifier = new_land
+                total_pops = 300000
+            }
+        }
+    }
+
+    option = {
+        name = "Splendid!"
+        any_owned = {
+            limit = {
+                has_province_modifier = new_land
+                total_pops = 300000
+            }
+            remove_province_modifier = new_land
+        }
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 3
+            }
+        }
+    }
+}

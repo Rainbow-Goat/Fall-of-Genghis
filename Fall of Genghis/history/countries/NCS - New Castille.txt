@@ -1,6 +1,7 @@
-capital = 220
+capital = 195
 primary_culture = nuevo_castillian
 religion = catholic
+set_country_flag = slavery_not_abolished
 government = monastic_order
 plurality = 25.0
 nationalvalue = nv_liberty
@@ -28,7 +29,7 @@ unemployment_subsidies = no_subsidies
 pensions = no_pensions 
 school_reforms = no_schools
 
-ruling_party = CAS_conservative
+ruling_party = NCS_conservative
 last_election = 1828.12.3
 upper_house = {
 	fascist = 0

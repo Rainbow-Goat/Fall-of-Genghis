@@ -1,0 +1,10 @@
+# 3257 - Newhamn: made in ModEditor from #249 Bangor (without buildings)
+owner = CAN
+controller = CAN
+add_core = NVR
+add_core = CAN
+trade_goods = fish
+life_rating = 35
+#add_core = NEN
+set_province_flag = island
+1861.1.1 = {  } 

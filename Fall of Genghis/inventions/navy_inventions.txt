@@ -436,7 +436,7 @@ commerce_raiders = {
 ironclads = {
 	limit = { iron_steamers = 1 }
 	chance = {
-		base = 5
+		base = 15
 		modifier = {
 			factor = 2
 			invention = monitors
@@ -491,7 +491,7 @@ torpedo_boats = {
 protected_cruisers = {
 	limit = { steel_steamers = 1 }
 	chance = {
-		base = 3
+		base = 10
 		modifier = {
 			factor = 2
 			invention = ironclads

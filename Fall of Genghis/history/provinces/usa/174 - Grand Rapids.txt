@@ -1,8 +1,7 @@
-owner = QUE
-controller = QUE
-add_core = QUE
-trade_goods = timber
-life_rating = 35 
-colony = 2
+owner = FIT
+controller = FIT
+add_core = FIT
+trade_goods = grain
+life_rating = 35
 1861.1.1 = { colony = 0 } 
 1861.1.1 = { railroad = 3 } 

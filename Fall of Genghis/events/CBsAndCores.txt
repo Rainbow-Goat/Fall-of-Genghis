@@ -351,7 +351,7 @@ country_event = {
 			}
 			add_casus_belli = {
 				target = THIS
-				type = place_in_the_sun
+				type = place_in_the_sun_medium
 				months = 6
 			}
 			relation = {
@@ -578,11 +578,11 @@ province_event = {
 		OR = {
 			is_primary_culture = yes
 			is_accepted_culture = yes
-			any_neighbor_province = {
-				AND = {
-					is_core = THIS
-					controlled_by = THIS
-				}
+		}
+		any_neighbor_province = {
+			AND = {
+				is_core = THIS
+				controlled_by = THIS
 			}
 		}
 

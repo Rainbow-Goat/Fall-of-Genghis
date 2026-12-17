@@ -1,0 +1,282 @@
+country_event = {
+    id = 101300
+    title = "Manifest Destiny"
+    desc = "101300D"
+    major = yes
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "We shall spread the torch of liberty across this vast continent we call home"
+        badboy = 2
+        GHO = {
+            set_variable = { which = native_fear value = 0 }
+            set_variable = { which = native_anger value = 2 }
+        }
+        ai_chance = {
+            factor = 1
+        }
+    }
+}
+
+country_event = {
+    id = 101301
+    title = "The Brothers to the North"
+    desc = "101301D"
+    picture = map_northeast_usa
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "Nova Scotia will either be returned with a pen or with Quebecois blood!"
+        QUE = {
+            country_event = { id = 101320 days = 15 }
+        }
+        
+        ai_chance = {
+            factor = 1
+        }
+    }
+}
+
+country_event = {
+    id = 101302
+    title = "Freedom or Death"
+    desc = "101302D"
+    major = yes
+    
+    is_triggered_only = yes
+
+    immediate = {
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_loyal }
+                }
+            }
+            owner = {
+                canadie_loyal_text = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_secede }
+                }
+            }
+            owner = {
+                canadie_secede_text = {}
+            }
+        }
+    }
+
+    option = {
+        name = "§RThe Connecticut river will run red with their blood!§!"
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_loyal }
+                }
+            }
+            owner = {
+                war = {
+                    target = QUE
+                    attacker_goal = {
+                        casus_belli = scripted_war_for_land_cb
+                    }
+                    defender_goal = {
+                        casus_belli = scripted_war_for_land_cb
+                    }
+                    call_ally = no
+                }
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_secede }
+                }
+            }
+            owner = {
+                create_alliance = CAN
+                create_vassal = CAN
+                war = {
+                    target = QUE
+                    attacker_goal = {
+                        casus_belli = scripted_war_for_land_cb
+                    }
+                    defender_goal = {
+                        casus_belli = scripted_war_for_land_cb
+                    }
+                    call_ally = no
+                }
+            }
+        }
+        
+        ai_chance = {
+            factor = 1
+        }
+    }
+}
+
+country_event = {
+    id = 101303
+    title = "The Quebecois Government Surrenders!"
+    desc = "101303D"
+    picture = map_northeast_usa
+    
+    is_triggered_only = yes
+
+    immediate = {
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_revolution }
+                }
+            }
+            owner = {
+                canadie_revolution_text = {}
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_unite }
+                }
+            }
+            owner = {
+                canadie_unite_text = {}
+            }
+        }
+    }
+
+    option = {
+        name = "Long live the Commonwealth of Nova Scotia!"
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_unite }
+                }
+            }
+            owner = {
+                ENG_68 = { 
+                    secede_province = QUE 
+                    add_core = QUE
+                    remove_core = CAN
+                }
+                inherit = CAN
+                CAN = {
+                    all_core = {
+                        remove_core = CAN
+                    }
+                }
+                clr_country_flag = nova_scotian_war
+                set_country_flag = nova_scotia_liberated
+            }
+        }
+        random_owned = {
+            limit = {
+                owner = {
+                    CAN = { has_country_flag = canadie_revolution }
+                }
+            }
+            owner = {
+                war = {
+                    target = CAN
+                    attacker_goal = {
+                        casus_belli = conquest
+                    }
+                    defender_goal = {
+                        casus_belli = scripted_war_for_treaty_cb
+                    }
+                    call_ally = no
+                }
+                set_country_flag = hidden_tooltip
+                random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
+                    owner = {
+                        badboy = -22
+                    }
+                }
+                clr_country_flag = hidden_tooltip
+            }
+        }
+        
+        ai_chance = {
+            factor = 1
+        }
+    }
+}
+
+country_event = {
+    id = 101304
+    title = "Our Struggle is Victorious"
+    desc = "101304D"
+    major = yes
+    
+    fire_only_once = yes
+
+    trigger = {
+        tag = NVR
+        war = no
+        has_country_flag = nova_scotian_war
+        QUE = { has_country_flag = custom_treaty_loser }
+    }
+
+    option = {
+        name = "Long live the Commonwealth!"
+        prestige = 20
+        war_exhaustion = -15
+        set_country_flag = nova_scotia_liberated
+        clr_country_flag = nova_scotian_war
+        QUE = {
+            country_event = { id = 101323 days = 5 }
+        }
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 101305
+    title = "Defeated Once More"
+    desc = "101305D"
+    picture = map_northeast_usa
+    
+    is_triggered_only = yes
+
+    option = {
+        name = "A day that shall live in infamy"
+        prestige = -20
+        set_country_flag = nova_scotian_defeat_vs_quebec
+        clr_country_flag = nova_scotian_war
+        clr_country_flag = custom_treaty_loser
+        QUE = {
+            any_core = {
+                limit = {
+                    is_core = NVR
+                }
+                remove_core = NVR
+            }
+        }
+        CAN = {
+            any_core = {
+                limit = {
+                    is_core = NVR
+                }
+                remove_core = NVR
+            }
+        }
+        
+        ai_chance = {
+            factor = 3
+            modifier = {
+                factor = 1
+            }
+        }
+    }
+}

@@ -4746,40 +4746,33 @@
 
 # Cody
 111 = {
-    unit = {
-        x = 1094.000000
-        y = 1696.000000
-    }
-
-    text_position = {
-        x = 1094.000000
-        y = 1686.099976
-    }
-
-    text_scale = 4.699998
-    building_construction = {
-        x = 1081.599976
-        y = 1676.000000
-    }
-
-    military_construction = {
-        x = 1082.000000
-        y = 1695.000000
-    }
-
-    factory = {
-        x = 1089.000000
-        y = 1717.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1113.099976
-            y = 1713.000000
-        }
-
-    }
-
+	unit = {
+		x = 1094.000000
+		y = 1696.000000
+	}
+	text_position = {
+		x = 1098.992296
+		y = 1699.863805
+	}
+	text_scale = 4.699998
+	building_construction = {
+		x = 1081.599976
+		y = 1676.000000
+	}
+	military_construction = {
+		x = 1082.000000
+		y = 1695.000000
+	}
+	factory = {
+		x = 1089.000000
+		y = 1717.000000
+	}
+	building_position = {
+		fort = {
+			x = 1113.099976
+			y = 1713.000000
+		}
+	}
 }
 
 # Casper
@@ -4862,73 +4855,63 @@
 
 # Great Falls
 115 = {
-    unit = {
-        x = 1099.000000
-        y = 1793.000000
-    }
-
-    text_position = {
-        x = 1099.000000
-        y = 1784.099976
-    }
-
-    text_scale = 3.799999
-    building_construction = {
-        x = 1112.000000
-        y = 1795.000000
-    }
-
-    factory = {
-        x = 1087.000000
-        y = 1799.000000
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1099.000000
+		y = 1793.000000
+	}
+	text_position = {
+		x = 1139.903042
+		y = 1787.758660
+	}
+	text_rotation = 0.000000
+	text_scale = 5.000000
+	building_construction = {
+		x = 1112.000000
+		y = 1795.000000
+	}
+	factory = {
+		x = 1120.500000
+		y = 1785.500000
+	}
+	spawn_railway_track = {
         {
             x = 1059.000000
             y = 1796.000000
         }
 
     }
-
 }
 
 # Billings
 116 = {
-    unit = {
-        x = 1137.000000
-        y = 1754.000000
-    }
-
-    text_position = {
-        x = 1138.000000
-        y = 1742.699951
-    }
-
-    text_scale = 4.899998
-    building_construction = {
-        x = 1150.900024
-        y = 1755.400024
-    }
-
-    military_construction = {
-        x = 1127.000000
-        y = 1756.000000
-    }
-
-    factory = {
-        x = 1148.000000
-        y = 1768.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1135.599976
-            y = 1739.000000
-        }
-
-    }
-
+	unit = {
+		x = 1167.901466
+		y = 1734.974747
+	}
+	text_position = {
+		x = 1155.738216
+		y = 1740.482633
+	}
+	text_rotation = 0.000000
+	text_scale = 5.000000
+	building_construction = {
+		x = 1154.361244
+		y = 1732.679794
+	}
+	military_construction = {
+		x = 1168.589951
+		y = 1748.514968
+	}
+	factory = {
+		x = 1140.500000
+		y = 1736.500000
+	}
+	building_position = {
+		fort = {
+			x = 1135.599976
+			y = 1739.000000
+		}
+	}
 }
 
 # Bismarck
@@ -5103,40 +5086,33 @@
 
 # Sioux Falls
 120 = {
-    unit = {
-        x = 1272.000000
-        y = 1719.000000
-    }
-
-    text_position = {
-        x = 1274.000000
-        y = 1710.500000
-    }
-
-    text_scale = 3.699999
-    building_construction = {
-        x = 1263.000000
-        y = 1721.000000
-    }
-
-    military_construction = {
-        x = 1282.900024
-        y = 1721.199951
-    }
-
-    factory = {
-        x = 1286.000000
-        y = 1735.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1264.500000
-            y = 1700.000000
-        }
-
-    }
-
+	unit = {
+		x = 1278.500000
+		y = 1700.500000
+	}
+	text_position = {
+		x = 1281.795382
+		y = 1699.981307
+	}
+	text_scale = 3.699999
+	building_construction = {
+		x = 1290.167369
+		y = 1702.478215
+	}
+	military_construction = {
+		x = 1287.229830
+		y = 1694.546859
+	}
+	factory = {
+		x = 1275.500000
+		y = 1703.500000
+	}
+	building_position = {
+		fort = {
+			x = 1264.500000
+			y = 1700.000000
+		}
+	}
 }
 
 # Dupree
@@ -5217,129 +5193,106 @@
 
 # Omaha
 123 = {
-    unit = {
-        x = 1266.000000
-        y = 1669.000000
-    }
-
-    text_position = {
-        x = 1267.000000
-        y = 1660.000000
-    }
-
-    text_scale = 4.299998
-    building_construction = {
-        x = 1288.000000
-        y = 1665.000000
-    }
-
-    military_construction = {
-        x = 1278.400024
-        y = 1673.199951
-    }
-
-    factory = {
-        x = 1247.000000
-        y = 1674.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1278.199951
-            y = 1656.300049
-        }
-
-    }
-
+	unit = {
+		x = 1266.000000
+		y = 1669.000000
+	}
+	text_position = {
+		x = 1267.000000
+		y = 1660.000000
+	}
+	text_scale = 4.000000
+	building_construction = {
+		x = 1288.000000
+		y = 1665.000000
+	}
+	military_construction = {
+		x = 1278.400024
+		y = 1673.199951
+	}
+	factory = {
+		x = 1247.000000
+		y = 1674.000000
+	}
+	building_position = {
+		fort = {
+			x = 1278.199951
+			y = 1656.300049
+		}
+	}
 }
 
 # Alliance
 124 = {
-    unit = {
-        x = 1215.000000
-        y = 1671.000000
-    }
-
-    text_position = {
-        x = 1213.000000
-        y = 1660.900024
-    }
-
-    text_scale = 5.099998
-    building_construction = {
-        x = 1232.000000
-        y = 1658.000000
-    }
-
-    military_construction = {
-        x = 1194.000000
-        y = 1656.000000
-    }
-
-    factory = {
-        x = 1197.000000
-        y = 1677.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1228.099976
-            y = 1675.000000
-        }
-
-    }
-
+	unit = {
+		x = 1215.000000
+		y = 1671.000000
+	}
+	text_position = {
+		x = 1213.000000
+		y = 1660.900024
+	}
+	text_scale = 4.000000
+	building_construction = {
+		x = 1232.000000
+		y = 1658.000000
+	}
+	military_construction = {
+		x = 1194.000000
+		y = 1656.000000
+	}
+	factory = {
+		x = 1197.000000
+		y = 1677.000000
+	}
+	building_position = {
+		fort = {
+			x = 1228.099976
+			y = 1675.000000
+		}
+	}
 }
 
 # North Platte
 125 = {
-    unit = {
-        x = 1263.000000
-        y = 1639.000000
-    }
-
-    text_position = {
-        x = 1264.199951
-        y = 1630.500000
-    }
-
-    text_scale = 3.899998
-    building_construction = {
-        x = 1289.000000
-        y = 1639.000000
-    }
-
-    military_construction = {
-        x = 1276.900024
-        y = 1639.000000
-    }
-
-    factory = {
-        x = 1234.300049
-        y = 1639.300049
-    }
-
-    building_position = {
-        fort = {
-            x = 1245.000000
-            y = 1633.199951
-        }
-
-        railroad = {
-            x = 1268.000000
-            y = 1636.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1263.000000
+		y = 1639.000000
+	}
+	text_position = {
+		x = 1271.954624
+		y = 1634.327298
+	}
+	text_scale = 3.899998
+	building_construction = {
+		x = 1289.000000
+		y = 1639.000000
+	}
+	military_construction = {
+		x = 1276.900024
+		y = 1639.000000
+	}
+	factory = {
+		x = 1234.300049
+		y = 1639.300049
+	}
+	building_position = {
+		fort = {
+			x = 1245.000000
+			y = 1633.199951
+		}
+		railroad = {
+			x = 1268.000000
+			y = 1636.000000
+		}
+	}
+	spawn_railway_track = {
         {
             x = 1229.505493
             y = 1634.900024
         }
 
     }
-
 }
 
 # Topeka
@@ -5382,78 +5335,65 @@
 
 # Goodland
 127 = {
-    unit = {
-        x = 1261.000000
-        y = 1623.000000
-    }
-
-    text_position = {
-        x = 1268.699951
-        y = 1616.199951
-    }
-
-    text_scale = 4.399998
-    building_construction = {
-        x = 1246.099976
-        y = 1612.300049
-    }
-
-    military_construction = {
-        x = 1287.300049
-        y = 1625.000000
-    }
-
-    factory = {
-        x = 1245.199951
-        y = 1624.500000
-    }
-
-    building_position = {
-        fort = {
-            x = 1286.000000
-            y = 1614.000000
-        }
-
-    }
-
+	unit = {
+		x = 1275.626549
+		y = 1589.676697
+	}
+	text_position = {
+		x = 1267.842069
+		y = 1584.682880
+	}
+	text_rotation = 0.000000
+	text_scale = 3.000000
+	building_construction = {
+		x = 1275.626549
+		y = 1580.717201
+	}
+	military_construction = {
+		x = 1287.300049
+		y = 1625.000000
+	}
+	factory = {
+		x = 1276.214057
+		y = 1597.020546
+	}
+	building_position = {
+		fort = {
+			x = 1261.232605
+			y = 1598.783069
+		}
+	}
 }
 
 # Wichita
 128 = {
-    unit = {
-        x = 1259.000000
-        y = 1591.000000
-    }
-
-    text_position = {
-        x = 1259.099976
-        y = 1582.900024
-    }
-
-    text_scale = 4.299998
-    building_construction = {
-        x = 1266.500000
-        y = 1597.199951
-    }
-
-    military_construction = {
-        x = 1241.199951
-        y = 1585.300049
-    }
-
-    factory = {
-        x = 1250.800049
-        y = 1596.099976
-    }
-
-    building_position = {
-        fort = {
-            x = 1277.000000
-            y = 1585.000000
-        }
-
-    }
-
+	unit = {
+		x = 1237.585412
+		y = 1593.054867
+	}
+	text_position = {
+		x = 1233.913487
+		y = 1599.811208
+	}
+	text_scale = 4.299998
+	building_construction = {
+		x = 1228.772793
+		y = 1623.311525
+	}
+	military_construction = {
+		x = 1241.199951
+		y = 1585.300049
+	}
+	factory = {
+		x = 1250.800049
+		y = 1596.099976
+	}
+	building_position = {
+		fort = {
+			x = 1241.404213
+			y = 1612.295751
+		}
+	}
 }
 
 # Oklahoma City
@@ -5735,36 +5675,30 @@
 
 # Lubbock
 135 = {
-    text_position = {
-        x = 1231.300049
-        y = 1509.199951
-    }
-
-    text_scale = 4.099998
-    building_construction = {
-        x = 1211.000000
-        y = 1516.900024
-    }
-
-    military_construction = {
-        x = 1223.000000
-        y = 1531.000000
-    }
-
-    factory = {
-        x = 1239.000000
-        y = 1522.199951
-    }
-
-    building_position = {
-        fort = {
-            x = 1231.699951
-            y = 1503.300049
-        }
-
-    }
-
-    spawn_railway_track = {
+	text_position = {
+		x = 1225.734275
+		y = 1519.708177
+	}
+	text_scale = 4.099998
+	building_construction = {
+		x = 1211.000000
+		y = 1516.900024
+	}
+	military_construction = {
+		x = 1223.000000
+		y = 1531.000000
+	}
+	factory = {
+		x = 1239.000000
+		y = 1522.199951
+	}
+	building_position = {
+		fort = {
+			x = 1231.699951
+			y = 1503.300049
+		}
+	}
+	spawn_railway_track = {
         {
             x = 0.000000
             y = 0.000000
@@ -5786,7 +5720,6 @@
         }
 
     }
-
 }
 
 # El Paso
@@ -6728,36 +6661,31 @@
 
 # Granite Falls
 156 = {
-    unit = {
-        x = 1320.000000
-        y = 1711.000000
-    }
-
-    text_position = {
-        x = 1318.699951
-        y = 1701.500000
-    }
-
-    text_scale = 2.999999
-    building_construction = {
-        x = 1339.000000
-        y = 1702.000000
-    }
-
-    factory = {
-        x = 1307.000000
-        y = 1717.000000
-    }
-
-    building_position = {
-        railroad = {
-            x = 1306.000000
-            y = 1725.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1309.531630
+		y = 1749.308471
+	}
+	text_position = {
+		x = 1312.061078
+		y = 1744.332570
+	}
+	text_rotation = 0.683216
+	text_scale = 3.000000
+	building_construction = {
+		x = 1301.541523
+		y = 1737.840316
+	}
+	factory = {
+		x = 1318.555752
+		y = 1744.044400
+	}
+	building_position = {
+		railroad = {
+			x = 1310.500000
+			y = 1737.500000
+		}
+	}
+	spawn_railway_track = {
         {
             x = 1299.400879
             y = 1747.999268
@@ -6774,7 +6702,6 @@
         }
 
     }
-
 }
 
 # Moorhead
@@ -7685,45 +7612,44 @@
 
 # Cleveland
 178 = {
-    unit = {
-        x = 1536.000000
-        y = 1641.000000
-    }
-
-    text_position = {
-        x = 1534.300049
-        y = 1646.900024
-    }
-
-    text_scale = 3.099999
-    building_construction = {
-        x = 1522.800049
-        y = 1652.099976
-    }
-
-    military_construction = {
-        x = 1534.000000
-        y = 1654.500000
-    }
-
-    factory = {
-        x = 1542.800049
-        y = 1657.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1532.000000
-            y = 1628.000000
-        }
-
-        railroad = {
-            x = 1536.000000
-            y = 1645.000000
-        }
-
-    }
-
+	unit = {
+		x = 1536.000000
+		y = 1641.000000
+	}
+	text_position = {
+		x = 1534.300049
+		y = 1646.900024
+	}
+	text_scale = 3.099999
+	building_construction = {
+		x = 1522.800049
+		y = 1652.099976
+	}
+	military_construction = {
+		x = 1534.000000
+		y = 1654.500000
+	}
+	factory = {
+		x = 1542.800049
+		y = 1657.000000
+	}
+	building_position = {
+		fort = {
+			x = 1532.000000
+			y = 1628.000000
+		}
+		naval_base = {
+			x = 1530.500000
+			y = 1660.500000
+		}
+		railroad = {
+			x = 1536.000000
+			y = 1645.000000
+		}
+	}
+	building_rotation = {
+		naval_base = 1.395685
+	}
 }
 
 # Columbus
@@ -7766,117 +7692,104 @@
 
 # Sandusky
 180 = {
-    unit = {
-        x = 1501.000000
-        y = 1657.000000
-    }
-
-    text_position = {
-        x = 1500.900024
-        y = 1652.099976
-    }
-
-    text_scale = 3.099999
-    building_construction = {
-        x = 1511.099976
-        y = 1650.300049
-    }
-
-    military_construction = {
-        x = 1494.099976
-        y = 1658.400024
-    }
-
-    factory = {
-        x = 1486.599976
-        y = 1658.099976
-    }
-
-    building_position = {
-        fort = {
-            x = 1507.000000
-            y = 1658.000000
-        }
-
-    }
-
+	unit = {
+		x = 1501.000000
+		y = 1657.000000
+	}
+	text_position = {
+		x = 1500.900024
+		y = 1652.099976
+	}
+	text_scale = 3.099999
+	building_construction = {
+		x = 1499.500000
+		y = 1657.500000
+	}
+	military_construction = {
+		x = 1494.099976
+		y = 1658.400024
+	}
+	factory = {
+		x = 1486.599976
+		y = 1658.099976
+	}
+	building_position = {
+		fort = {
+			x = 1496.500000
+			y = 1660.500000
+		}
+		naval_base = {
+			x = 1505.500000
+			y = 1663.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 1.672803
+	}
 }
 
 # Dayton
 181 = {
-    unit = {
-        x = 1491.000000
-        y = 1639.000000
-    }
-
-    text_position = {
-        x = 1490.400024
-        y = 1633.199951
-    }
-
-    text_scale = 2.899999
-    building_construction = {
-        x = 1494.800049
-        y = 1628.099976
-    }
-
-    military_construction = {
-        x = 1487.900024
-        y = 1646.599976
-    }
-
-    factory = {
-        x = 1496.699951
-        y = 1644.699951
-    }
-
-    building_position = {
-        fort = {
-            x = 1488.000000
-            y = 1628.000000
-        }
-
-    }
-
+	unit = {
+		x = 1491.000000
+		y = 1639.000000
+	}
+	text_position = {
+		x = 1492.035087
+		y = 1639.937998
+	}
+	text_rotation = 0.523599
+	text_scale = 2.899999
+	building_construction = {
+		x = 1494.800049
+		y = 1628.099976
+	}
+	military_construction = {
+		x = 1487.900024
+		y = 1646.599976
+	}
+	factory = {
+		x = 1496.699951
+		y = 1644.699951
+	}
+	building_position = {
+		fort = {
+			x = 1488.000000
+			y = 1628.000000
+		}
+	}
 }
 
 # Cincinnati
 182 = {
-    unit = {
-        x = 1495.000000
-        y = 1615.000000
-    }
-
-    text_position = {
-        x = 1493.699951
-        y = 1614.500000
-    }
-
-    text_scale = 2.600000
-    building_construction = {
-        x = 1496.099976
-        y = 1611.300049
-    }
-
-    military_construction = {
-        x = 1501.000000
-        y = 1617.500000
-    }
-
-    factory = {
-        x = 1487.000000
-        y = 1620.199951
-    }
-
-    building_position = {
-        fort = {
-            x = 1500.099976
-            y = 1608.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1495.000000
+		y = 1615.000000
+	}
+	text_position = {
+		x = 1495.912639
+		y = 1617.025190
+	}
+	text_scale = 2.600000
+	building_construction = {
+		x = 1496.099976
+		y = 1611.300049
+	}
+	military_construction = {
+		x = 1501.000000
+		y = 1617.500000
+	}
+	factory = {
+		x = 1487.000000
+		y = 1620.199951
+	}
+	building_position = {
+		fort = {
+			x = 1500.099976
+			y = 1608.000000
+		}
+	}
+	spawn_railway_track = {
         {
             x = 1482.900269
             y = 1621.399658
@@ -7893,7 +7806,6 @@
         }
 
     }
-
 }
 
 # Marietta
@@ -9682,57 +9594,50 @@
 
 # Washington
 220 = {
-    unit = {
-        x = 1608.000000
-        y = 1606.000000
-    }
-
-    text_position = {
-        x = 1606.300049
-        y = 1611.500000
-    }
-
-    text_rotation = 6.021386
-    text_scale = 2.000000
-    city = {
+	unit = {
+		x = 1608.000000
+		y = 1606.000000
+	}
+	text_position = {
+		x = 1607.031250
+		y = 1613.971354
+	}
+	text_rotation = 0.000000
+	text_scale = 2.000000
+	building_construction = {
+		x = 1606.599976
+		y = 1603.000000
+	}
+	military_construction = {
+		x = 1605.000000
+		y = 1616.699951
+	}
+	factory = {
+		x = 1602.400024
+		y = 1621.000000
+	}
+	building_position = {
+		fort = {
+			x = 1608.699951
+			y = 1598.400024
+		}
+		naval_base = {
+			x = 1615.500000
+			y = 1594.400024
+		}
+		railroad = {
+			x = 1606.000000
+			y = 1610.000000
+		}
+	}
+	building_rotation = {
+		naval_base = 3.228860
+	}
+	city = {
         x = 1598.800049
         y = 1614.500000
     }
-
-    building_construction = {
-        x = 1606.599976
-        y = 1603.000000
-    }
-
-    military_construction = {
-        x = 1605.000000
-        y = 1616.699951
-    }
-
-    factory = {
-        x = 1602.400024
-        y = 1621.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1608.699951
-            y = 1598.400024
-        }
-
-        naval_base = {
-            x = 1615.500000
-            y = 1594.400024
-        }
-
-        railroad = {
-            x = 1606.000000
-            y = 1610.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	spawn_railway_track = {
         {
             x = 0.000000
             y = 0.000000
@@ -9744,55 +9649,42 @@
         }
 
     }
-
-    building_rotation = {
-        naval_base = 3.228860
-    }
-
 }
 
 # Hagerstown
 221 = {
-    unit = {
-        x = 1591.000000
-        y = 1621.000000
-    }
-
-    text_position = {
-        x = 1581.500000
-        y = 1620.900024
-    }
-
-    text_scale = 1.900000
-    building_construction = {
-        x = 1588.000000
-        y = 1622.900024
-    }
-
-    military_construction = {
-        x = 1592.500000
-        y = 1618.400024
-    }
-
-    factory = {
-        x = 1570.000000
-        y = 1621.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1595.699951
-            y = 1621.400024
-        }
-
-        railroad = {
-            x = 1584.000000
-            y = 1622.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1591.000000
+		y = 1621.000000
+	}
+	text_position = {
+		x = 1588.083333
+		y = 1621.250000
+	}
+	text_scale = 1.900000
+	building_construction = {
+		x = 1588.000000
+		y = 1622.900024
+	}
+	military_construction = {
+		x = 1592.500000
+		y = 1618.400024
+	}
+	factory = {
+		x = 1570.000000
+		y = 1621.000000
+	}
+	building_position = {
+		fort = {
+			x = 1595.699951
+			y = 1621.400024
+		}
+		railroad = {
+			x = 1584.000000
+			y = 1622.000000
+		}
+	}
+	spawn_railway_track = {
         {
             x = 0.000000
             y = 0.000000
@@ -9809,7 +9701,6 @@
         }
 
     }
-
 }
 
 # Dover
@@ -9866,36 +9757,30 @@
 
 # Philadelphia
 223 = {
-    unit = {
-        x = 1626.000000
-        y = 1634.000000
-    }
-
-    text_position = {
-        x = 1624.800049
-        y = 1629.800049
-    }
-
-    text_scale = 2.200000
-    building_construction = {
-        x = 1617.500000
-        y = 1631.000000
-    }
-
-    factory = {
-        x = 1629.300049
-        y = 1640.900024
-    }
-
-    building_position = {
-        fort = {
-            x = 1622.000000
-            y = 1627.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1626.000000
+		y = 1634.000000
+	}
+	text_position = {
+		x = 1622.200012
+		y = 1631.664429
+	}
+	text_scale = 2.200000
+	building_construction = {
+		x = 1617.500000
+		y = 1631.000000
+	}
+	factory = {
+		x = 1629.300049
+		y = 1640.900024
+	}
+	building_position = {
+		fort = {
+			x = 1622.000000
+			y = 1627.000000
+		}
+	}
+	spawn_railway_track = {
         {
             x = 1624.000000
             y = 1627.000000
@@ -9907,7 +9792,6 @@
         }
 
     }
-
 }
 
 # Scranton
@@ -9993,53 +9877,44 @@
 
 # Harrisburg
 226 = {
-    unit = {
-        x = 1594.000000
-        y = 1636.000000
-    }
-
-    text_position = {
-        x = 1592.900024
-        y = 1627.599976
-    }
-
-    text_scale = 2.899999
-    building_construction = {
-        x = 1578.000000
-        y = 1629.699951
-    }
-
-    military_construction = {
-        x = 1583.000000
-        y = 1634.400024
-    }
-
-    factory = {
-        x = 1610.000000
-        y = 1640.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1606.000000
-            y = 1631.000000
-        }
-
-        railroad = {
-            x = 1596.000000
-            y = 1633.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1594.000000
+		y = 1636.000000
+	}
+	text_position = {
+		x = 1590.410868
+		y = 1629.121297
+	}
+	text_scale = 2.899999
+	building_construction = {
+		x = 1578.000000
+		y = 1629.699951
+	}
+	military_construction = {
+		x = 1583.000000
+		y = 1634.400024
+	}
+	factory = {
+		x = 1610.000000
+		y = 1640.000000
+	}
+	building_position = {
+		fort = {
+			x = 1606.000000
+			y = 1631.000000
+		}
+		railroad = {
+			x = 1596.000000
+			y = 1633.000000
+		}
+	}
+	spawn_railway_track = {
         {
             x = 1622.000000
             y = 1623.000000
         }
 
     }
-
 }
 
 # Pittsburgh
@@ -10289,91 +10164,83 @@
 
 # Long Island
 233 = {
-    text_position = {
-        x = 1664.699951
-        y = 1643.400024
-    }
-
-    text_rotation = 0.087266
-    text_scale = 1.700000
-    building_construction = {
-        x = 1657.000000
-        y = 1644.000000
-    }
-
-    military_construction = {
-        x = 1662.800049
-        y = 1645.500000
-    }
-
-    factory = {
-        x = 1672.000000
-        y = 1646.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1652.300049
-            y = 1642.000000
-        }
-
-        naval_base = {
-            x = 1659.199951
-            y = 1640.400024
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1669.500000
+		y = 1645.500000
+	}
+	text_position = {
+		x = 1663.208333
+		y = 1644.291667
+	}
+	text_rotation = 0.087266
+	text_scale = 1.700000
+	building_construction = {
+		x = 1653.500000
+		y = 1643.500000
+	}
+	military_construction = {
+		x = 1656.500000
+		y = 1642.500000
+	}
+	factory = {
+		x = 1667.500000
+		y = 1645.500000
+	}
+	building_position = {
+		fort = {
+			x = 1672.500000
+			y = 1646.500000
+		}
+		naval_base = {
+			x = 1664.500000
+			y = 1647.500000
+		}
+		railroad = {
+			x = 1656.500000
+			y = 1644.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 1.606925
+	}
+	spawn_railway_track = {
         {
             x = 1656.000000
             y = 1644.000000
         }
 
     }
-
-    building_rotation = {
-        naval_base = 4.625122
-    }
-
 }
 
 # Albany
 234 = {
-    unit = {
-        x = 1655.000000
-        y = 1680.000000
-    }
-
-    text_position = {
-        x = 1653.599976
-        y = 1682.099976
-    }
-
-    text_scale = 2.700000
-    building_construction = {
-        x = 1646.000000
-        y = 1685.000000
-    }
-
-    military_construction = {
-        x = 1656.000000
-        y = 1671.000000
-    }
-
-    factory = {
-        x = 1659.000000
-        y = 1688.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1656.000000
-            y = 1664.000000
-        }
-
-    }
-
+	unit = {
+		x = 1655.500000
+		y = 1687.500000
+	}
+	text_position = {
+		x = 1653.599976
+		y = 1682.099976
+	}
+	text_scale = 2.700000
+	building_construction = {
+		x = 1646.000000
+		y = 1685.000000
+	}
+	military_construction = {
+		x = 1652.500000
+		y = 1690.500000
+	}
+	factory = {
+		x = 1659.000000
+		y = 1688.000000
+	}
+	building_position = {
+		fort = {
+			x = 1655.500000
+			y = 1690.500000
+		}
+	}
 }
 
 # Binghamton
@@ -10741,110 +10608,91 @@
 
 # Boston
 243 = {
-    unit = {
-        x = 1692.000000
-        y = 1676.000000
-    }
-
-    text_position = {
-        x = 1692.000000
-        y = 1672.500000
-    }
-
-    text_scale = 2.300000
-    building_construction = {
-        x = 1691.699951
-        y = 1670.900024
-    }
-
-    factory = {
-        x = 1696.599976
-        y = 1679.500000
-    }
-
-    building_position = {
-        fort = {
-            x = 1697.000000
-            y = 1672.000000
-        }
-
-        naval_base = {
-            x = 1701.599976
-            y = 1677.300049
-        }
-
-        railroad = {
-            x = 1694.000000
-            y = 1677.000000
-        }
-
-    }
-
-    building_rotation = {
-        naval_base = 4.014256
-    }
-
+	unit = {
+		x = 1692.000000
+		y = 1676.000000
+	}
+	text_position = {
+		x = 1694.580078
+		y = 1675.380859
+	}
+	text_rotation = 0.785398
+	text_scale = 2.300000
+	building_construction = {
+		x = 1691.699951
+		y = 1670.900024
+	}
+	factory = {
+		x = 1696.599976
+		y = 1679.500000
+	}
+	building_position = {
+		fort = {
+			x = 1697.000000
+			y = 1672.000000
+		}
+		naval_base = {
+			x = 1701.599976
+			y = 1677.300049
+		}
+		railroad = {
+			x = 1694.000000
+			y = 1677.000000
+		}
+	}
+	building_rotation = {
+		naval_base = 4.014256
+	}
 }
 
 # New Bedford
 244 = {
-    unit = {
-        x = 1700.000000
-        y = 1667.000000
-    }
-
-    text_position = {
-        x = 1699.699951
-        y = 1663.300049
-    }
-
-    text_rotation = 6.021384
-    text_scale = 1.600000
-    building_construction = {
-        x = 1699.000000
-        y = 1661.199951
-    }
-
-    military_construction = {
-        x = 1704.400024
-        y = 1663.400024
-    }
-
-    factory = {
-        x = 1695.099976
-        y = 1667.900024
-    }
-
-    building_position = {
-        fort = {
-            x = 1703.199951
-            y = 1656.000000
-        }
-
-        naval_base = {
-            x = 1709.099976
-            y = 1659.699951
-        }
-
-        railroad = {
-            x = 1699.000000
-            y = 1665.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1700.000000
+		y = 1667.000000
+	}
+	text_position = {
+		x = 1700.683594
+		y = 1665.615234
+	}
+	text_rotation = 6.021384
+	text_scale = 1.600000
+	building_construction = {
+		x = 1699.000000
+		y = 1661.199951
+	}
+	military_construction = {
+		x = 1704.400024
+		y = 1663.400024
+	}
+	factory = {
+		x = 1695.099976
+		y = 1667.900024
+	}
+	building_position = {
+		fort = {
+			x = 1703.199951
+			y = 1656.000000
+		}
+		naval_base = {
+			x = 1709.099976
+			y = 1659.699951
+		}
+		railroad = {
+			x = 1699.000000
+			y = 1665.000000
+		}
+	}
+	building_rotation = {
+		naval_base = 4.363323
+	}
+	spawn_railway_track = {
         {
             x = 1691.000000
             y = 1663.000000
         }
 
     }
-
-    building_rotation = {
-        naval_base = 4.363323
-    }
-
 }
 
 # Pittsfield
@@ -10887,149 +10735,134 @@
 
 # Burlington
 246 = {
-    unit = {
-        x = 1671.000000
-        y = 1707.000000
-    }
-
-    text_position = {
-        x = 1670.500000
-        y = 1702.699951
-    }
-
-    text_scale = 2.400000
-    building_construction = {
-        x = 1669.099976
-        y = 1697.000000
-    }
-
-    military_construction = {
-        x = 1670.400024
-        y = 1721.000000
-    }
-
-    factory = {
-        x = 1682.000000
-        y = 1718.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1669.000000
-            y = 1688.000000
-        }
-
-        railroad = {
-            x = 1670.000000
-            y = 1701.000000
-        }
-
-    }
-
+	unit = {
+		x = 1671.000000
+		y = 1707.000000
+	}
+	text_position = {
+		x = 1675.807561
+		y = 1713.141484
+	}
+	text_rotation = 0.000000
+	text_scale = 3.500000
+	building_construction = {
+		x = 1674.500000
+		y = 1713.500000
+	}
+	military_construction = {
+		x = 1670.400024
+		y = 1721.000000
+	}
+	factory = {
+		x = 1682.000000
+		y = 1718.000000
+	}
+	building_position = {
+		fort = {
+			x = 1671.500000
+			y = 1716.500000
+		}
+		naval_base = {
+			x = 1663.500000
+			y = 1711.500000
+		}
+		railroad = {
+			x = 1677.500000
+			y = 1716.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 0.182560
+	}
 }
 
 # Concord
 247 = {
-    unit = {
-        x = 1688.000000
-        y = 1697.000000
-    }
-
-    text_position = {
-        x = 1688.000000
-        y = 1691.900024
-    }
-
-    text_scale = 2.500000
-    building_construction = {
-        x = 1681.000000
-        y = 1687.300049
-    }
-
-    military_construction = {
-        x = 1693.000000
-        y = 1715.000000
-    }
-
-    factory = {
-        x = 1694.199951
-        y = 1705.300049
-    }
-
-    building_position = {
-        fort = {
-            x = 1693.000000
-            y = 1686.000000
-        }
-
-        naval_base = {
-            x = 1702.400024
-            y = 1685.800049
-        }
-
-        railroad = {
-            x = 1691.400024
-            y = 1707.000000
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1692.500000
+		y = 1693.500000
+	}
+	text_position = {
+		x = 1686.500000
+		y = 1685.901750
+	}
+	text_rotation = 0.000000
+	text_scale = 3.000000
+	building_construction = {
+		x = 1681.000000
+		y = 1687.300049
+	}
+	military_construction = {
+		x = 1697.500000
+		y = 1696.500000
+	}
+	factory = {
+		x = 1697.500000
+		y = 1690.500000
+	}
+	building_position = {
+		fort = {
+			x = 1693.000000
+			y = 1686.000000
+		}
+		naval_base = {
+			x = 1702.400024
+			y = 1685.800049
+		}
+		railroad = {
+			x = 1695.500000
+			y = 1693.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 3.490659
+	}
+	spawn_railway_track = {
         {
             x = 1692.000000
             y = 1722.899780
         }
 
     }
-
-    building_rotation = {
-        naval_base = 3.490659
-    }
-
 }
 
 # Lewiston
 248 = {
-    unit = {
-        x = 1709.000000
-        y = 1719.000000
-    }
-
-    text_position = {
-        x = 1708.900024
-        y = 1713.599976
-    }
-
-    text_scale = 3.299999
-    building_construction = {
-        x = 1706.099976
-        y = 1707.000000
-    }
-
-    military_construction = {
-        x = 1709.000000
-        y = 1737.000000
-    }
-
-    factory = {
-        x = 1702.099976
-        y = 1722.099976
-    }
-
-    building_position = {
-        fort = {
-            x = 1704.000000
-            y = 1699.000000
-        }
-
-        naval_base = {
-            x = 1711.500000
-            y = 1698.599976
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1709.000000
+		y = 1719.000000
+	}
+	text_position = {
+		x = 1708.416600
+		y = 1719.472469
+	}
+	text_scale = 2.300000
+	building_construction = {
+		x = 1710.500000
+		y = 1722.500000
+	}
+	military_construction = {
+		x = 1709.000000
+		y = 1737.000000
+	}
+	factory = {
+		x = 1702.099976
+		y = 1722.099976
+	}
+	building_position = {
+		fort = {
+			x = 1707.500000
+			y = 1725.500000
+		}
+		naval_base = {
+			x = 1717.529297
+			y = 1695.481771
+		}
+	}
+	building_rotation = {
+		naval_base = 4.710438
+	}
+	spawn_railway_track = {
         {
             x = 1703.000000
             y = 1730.000000
@@ -11041,104 +10874,76 @@
         }
 
     }
-
-    building_rotation = {
-        naval_base = 3.228860
-    }
-
 }
 
 # Bangor
 249 = {
-    unit = {
-        x = 1734.000000
-        y = 1733.000000
-    }
-
-    text_position = {
-        x = 1734.599976
-        y = 1727.199951
-    }
-
-    text_scale = 3.899999
-    building_construction = {
-        x = 1742.099976
-        y = 1720.900024
-    }
-
-    military_construction = {
-        x = 1726.000000
-        y = 1738.099976
-    }
-
-    factory = {
-        x = 1742.099976
-        y = 1739.199951
-    }
-
-    building_position = {
-        fort = {
-            x = 1724.000000
-            y = 1710.000000
-        }
-
-        naval_base = {
-            x = 1756.000000
-            y = 1717.300049
-        }
-
-    }
-
-    spawn_railway_track = {
+	unit = {
+		x = 1734.000000
+		y = 1733.000000
+	}
+	text_position = {
+		x = 1731.202507
+		y = 1736.317496
+	}
+	text_rotation = 0.000000
+	text_scale = 4.000000
+	building_construction = {
+		x = 1729.500000
+		y = 1733.500000
+	}
+	military_construction = {
+		x = 1726.000000
+		y = 1738.099976
+	}
+	factory = {
+		x = 1742.099976
+		y = 1739.199951
+	}
+	building_position = {
+		fort = {
+			x = 1735.940171
+			y = 1735.941491
+		}
+	}
+	spawn_railway_track = {
         {
             x = 1710.301392
             y = 1758.102417
         }
 
     }
-
-    building_rotation = {
-        naval_base = 4.537856
-    }
-
 }
 
 # Caribou
 250 = {
-    unit = {
-        x = 1733.000000
-        y = 1763.000000
-    }
-
-    text_position = {
-        x = 1732.099976
-        y = 1753.900024
-    }
-
-    text_scale = 3.199999
-    building_construction = {
-        x = 1722.000000
-        y = 1760.000000
-    }
-
-    military_construction = {
-        x = 1741.000000
-        y = 1766.000000
-    }
-
-    factory = {
-        x = 1725.000000
-        y = 1769.000000
-    }
-
-    building_position = {
-        fort = {
-            x = 1741.000000
-            y = 1752.000000
-        }
-
-    }
-
+	unit = {
+		x = 1733.000000
+		y = 1763.000000
+	}
+	text_position = {
+		x = 1732.208321
+		y = 1758.849599
+	}
+	text_scale = 3.199999
+	building_construction = {
+		x = 1722.000000
+		y = 1760.000000
+	}
+	military_construction = {
+		x = 1741.000000
+		y = 1766.000000
+	}
+	factory = {
+		x = 1725.000000
+		y = 1769.000000
+	}
+	building_position = {
+		fort = {
+			x = 1741.000000
+			y = 1752.000000
+		}
+	}
 }
 
 # Godthab
@@ -122980,4 +122785,474 @@
 
     }
 
+}
+3257 = {
+	unit = {
+		x = 1722.500000
+		y = 1713.500000
+	}
+	text_position = {
+		x = 1726.904584
+		y = 1712.699352
+	}
+	text_rotation = 1.225731
+	text_scale = 2.010000
+	building_construction = {
+		x = 1727.500000
+		y = 1709.500000
+	}
+	military_construction = {
+		x = 1718.500000
+		y = 1707.500000
+	}
+	factory = {
+		x = 1720.500000
+		y = 1713.500000
+	}
+	building_position = {
+		fort = {
+			x = 1722.500000
+			y = 1716.500000
+		}
+		naval_base = {
+			x = 1729.500000
+			y = 1712.500000
+		}
+		railroad = {
+			x = 1720.500000
+			y = 1710.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 3.299361
+	}
+}
+3258 = {
+	unit = {
+		x = 1654.500000
+		y = 1668.500000
+	}
+	text_position = {
+		x = 1653.916667
+		y = 1664.250000
+	}
+	text_rotation = 0.000000
+	text_scale = 1.720000
+	building_construction = {
+		x = 1657.500000
+		y = 1668.500000
+	}
+	military_construction = {
+		x = 1657.500000
+		y = 1671.500000
+	}
+	factory = {
+		x = 1654.500000
+		y = 1674.500000
+	}
+	building_position = {
+		fort = {
+			x = 1654.500000
+			y = 1671.500000
+		}
+		railroad = {
+			x = 1651.500000
+			y = 1668.500000
+		}
+	}
+}
+3259 = {
+	unit = {
+		x = 1707.135417
+		y = 1705.000000
+	}
+	text_position = {
+		x = 1706.302083
+		y = 1701.197917
+	}
+	text_rotation = 0.000000
+	text_scale = 2.790000
+	building_construction = {
+		x = 1711.718750
+		y = 1706.718750
+	}
+	military_construction = {
+		x = 1702.500000
+		y = 1699.500000
+	}
+	factory = {
+		x = 1706.875000
+		y = 1696.666667
+	}
+	building_position = {
+		fort = {
+			x = 1702.395833
+			y = 1705.416667
+		}
+		naval_base = {
+			x = 1711.500000
+			y = 1701.500000
+		}
+		railroad = {
+			x = 1704.531250
+			y = 1697.395833
+		}
+	}
+	building_rotation = {
+		naval_base = 3.473393
+	}
+}
+3260 = {
+	unit = {
+		x = 1747.500000
+		y = 1727.500000
+	}
+	text_position = {
+		x = 1746.242710
+		y = 1721.051690
+	}
+	text_rotation = 0.000000
+	text_scale = 3.000000
+	building_construction = {
+		x = 1750.500000
+		y = 1727.500000
+	}
+	military_construction = {
+		x = 1744.500000
+		y = 1730.500000
+	}
+	factory = {
+		x = 1750.500000
+		y = 1730.500000
+	}
+	building_position = {
+		fort = {
+			x = 1747.500000
+			y = 1730.500000
+		}
+		naval_base = {
+			x = 1752.500000
+			y = 1718.500000
+		}
+		railroad = {
+			x = 1744.500000
+			y = 1727.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 4.518024
+	}
+}
+3261 = {
+	unit = {
+		x = 1669.500000
+		y = 1693.500000
+	}
+	text_position = {
+		x = 1669.500000
+		y = 1695.942000
+	}
+	text_rotation = 0.000000
+	text_scale = 3.280000
+	building_construction = {
+		x = 1669.500000
+		y = 1690.500000
+	}
+	military_construction = {
+		x = 1666.500000
+		y = 1690.500000
+	}
+	factory = {
+		x = 1672.500000
+		y = 1690.500000
+	}
+	building_position = {
+		fort = {
+			x = 1666.500000
+			y = 1693.500000
+		}
+		railroad = {
+			x = 1672.500000
+			y = 1693.500000
+		}
+	}
+}
+3262 = {
+	unit = {
+		x = 1693.500000
+		y = 1718.500000
+	}
+	text_position = {
+		x = 1692.000000
+		y = 1712.092750
+	}
+	text_rotation = 0.000000
+	text_scale = 1.910000
+	building_construction = {
+		x = 1696.500000
+		y = 1718.500000
+	}
+	military_construction = {
+		x = 1693.500000
+		y = 1715.500000
+	}
+	factory = {
+		x = 1690.500000
+		y = 1721.500000
+	}
+	building_position = {
+		fort = {
+			x = 1693.500000
+			y = 1721.500000
+		}
+		railroad = {
+			x = 1690.500000
+			y = 1718.500000
+		}
+	}
+}
+3263 = {
+	unit = {
+		x = 1687.500000
+		y = 1700.500000
+	}
+	text_position = {
+		x = 1689.000000
+		y = 1702.224750
+	}
+	text_rotation = 0.000000
+	text_scale = 3.000000
+	building_construction = {
+		x = 1687.500000
+		y = 1697.500000
+	}
+	military_construction = {
+		x = 1684.500000
+		y = 1697.500000
+	}
+	factory = {
+		x = 1690.500000
+		y = 1697.500000
+	}
+	building_position = {
+		fort = {
+			x = 1684.500000
+			y = 1700.500000
+		}
+		railroad = {
+			x = 1690.500000
+			y = 1700.500000
+		}
+	}
+}
+3264 = {
+	unit = {
+		x = 1511.500000
+		y = 1653.500000
+	}
+	text_position = {
+		x = 1510.000000
+		y = 1647.861250
+	}
+	text_rotation = 0.000000
+	text_scale = 3.450000
+	building_construction = {
+		x = 1508.500000
+		y = 1655.500000
+	}
+	military_construction = {
+		x = 1514.500000
+		y = 1656.500000
+	}
+	factory = {
+		x = 1516.500000
+		y = 1647.500000
+	}
+	building_position = {
+		fort = {
+			x = 1511.500000
+			y = 1656.500000
+		}
+		naval_base = {
+			x = 1511.500000
+			y = 1659.500000
+		}
+		railroad = {
+			x = 1514.500000
+			y = 1653.500000
+		}
+	}
+	building_rotation = {
+		naval_base = 1.485069
+	}
+}
+3265 = {
+	unit = {
+		x = 1258.093109
+		y = 1737.269699
+	}
+	text_position = {
+		x = 1256.257147
+		y = 1729.237365
+	}
+	text_rotation = 0.000000
+	text_scale = 6.170000
+	building_construction = {
+		x = 1256.500000
+		y = 1729.500000
+	}
+	military_construction = {
+		x = 1247.765822
+		y = 1729.466860
+	}
+	factory = {
+		x = 1264.289482
+		y = 1723.729478
+	}
+	building_position = {
+		fort = {
+			x = 1250.749261
+			y = 1737.728690
+		}
+		railroad = {
+			x = 1264.518977
+			y = 1737.728690
+		}
+	}
+}
+3266 = {
+	unit = {
+		x = 1289.932366
+		y = 1728.651693
+	}
+	text_position = {
+		x = 1288.500000
+		y = 1725.077500
+	}
+	text_rotation = 0.000000
+	text_scale = 5.100000
+	building_construction = {
+		x = 1300.860013
+		y = 1725.126645
+	}
+	military_construction = {
+		x = 1277.712202
+		y = 1740.284349
+	}
+	factory = {
+		x = 1290.284871
+		y = 1734.056766
+	}
+	building_position = {
+		fort = {
+			x = 1282.177262
+			y = 1732.411743
+		}
+		railroad = {
+			x = 1277.007192
+			y = 1729.004198
+		}
+	}
+}
+3267 = {
+	unit = {
+		x = 1083.805216
+		y = 1779.001121
+	}
+	text_position = {
+		x = 1066.914364
+		y = 1788.107493
+	}
+	text_rotation = 0.000000
+	text_scale = 4.000000
+	building_construction = {
+		x = 1082.189569
+		y = 1798.388882
+	}
+	military_construction = {
+		x = 1071.173796
+		y = 1781.204275
+	}
+	factory = {
+		x = 1068.383134
+		y = 1798.095128
+	}
+	building_position = {
+		fort = {
+			x = 1076.461367
+			y = 1785.463708
+		}
+		railroad = {
+			x = 1059.570515
+			y = 1795.891973
+		}
+	}
+}
+3268 = {
+	unit = {
+		x = 1107.500000
+		y = 1753.500000
+	}
+	text_position = {
+		x = 1123.000000
+		y = 1760.277250
+	}
+	text_rotation = 0.000000
+	text_scale = 5.000000
+	building_construction = {
+		x = 1110.500000
+		y = 1753.500000
+	}
+	military_construction = {
+		x = 1107.500000
+		y = 1750.500000
+	}
+	factory = {
+		x = 1104.500000
+		y = 1756.500000
+	}
+	building_position = {
+		fort = {
+			x = 1107.500000
+			y = 1756.500000
+		}
+		railroad = {
+			x = 1104.500000
+			y = 1753.500000
+		}
+	}
+}
+3269 = {
+	unit = {
+		x = 1270.500000
+		y = 1619.500000
+	}
+	text_position = {
+		x = 1275.626549
+		y = 1614.645783
+	}
+	text_rotation = 0.000000
+	text_scale = 3.000000
+	building_construction = {
+		x = 1287.817338
+		y = 1615.233291
+	}
+	military_construction = {
+		x = 1272.689009
+		y = 1611.120735
+	}
+	factory = {
+		x = 1277.242195
+		y = 1625.808433
+	}
+	building_position = {
+		fort = {
+			x = 1262.701375
+			y = 1625.808433
+		}
+		railroad = {
+			x = 1263.142006
+			y = 1613.617644
+		}
+	}
 }

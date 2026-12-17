@@ -1,0 +1,807 @@
+political_decisions = {
+    start_constitutional_convention_que = {
+        picture = brg_peace
+        potential = {
+            tag = QUE
+            NOT = { has_country_flag = constitutional_convention }
+        }
+        allow = {
+            war = no
+            ideological_thought = 1
+        }
+        effect = {
+            set_country_flag = constitutional_convention
+            prestige = 30
+            country_event = { id = 101326 days = 15 }
+        }
+    }
+
+    quebec_annex_fit = {
+        picture = manifest_destiny
+        potential = {
+            tag = QUE
+            OR = {
+                has_country_flag = liberal_constitution
+                has_country_flag = federalist_constitution
+                AND = {
+                    has_country_flag = integralist_constitution
+                    NOT = { has_country_flag = quebec_imperial }
+                }
+            }
+            exists = FIT
+            NOT = { has_global_flag = iroquois_active }
+        }
+        allow = {
+            war = no
+            is_our_vassal = FIT
+        }
+        effect = {
+            inherit = FIT
+            FIT = {
+                all_core = {
+                    add_core = THIS
+                    remove_core = FIT
+                }
+            }
+            random_owned = {
+                limit = {
+                    owner = {
+                        NOT = { has_country_flag = integralist_constitution }
+                    }
+                }
+                owner = {
+                    add_accepted_culture = franco_indian
+                }
+            }
+            random_owned = {
+                limit = {
+                    owner = {
+                        has_country_flag = integralist_constitution
+                    }
+                }
+                owner = {
+                    set_country_flag = allowed_to_invade_natives
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = { year = 1870 }
+            }
+        }
+    }
+
+    quebec_annex_can = {
+        picture = newengland
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            OR = {
+                has_country_flag = liberal_constitution
+                has_country_flag = federalist_constitution
+                has_country_flag = integralist_constitution
+            }
+            NOT = { has_country_flag = canadie_annexed }
+            OR = {
+                NOT = { has_global_flag = canadie_independant }
+                NOT = { exists = CAN }
+            }
+            OR = {
+                NOT = { NVR = { has_country_flag = nova_scotia_liberated } }
+                NVR = { has_country_flag = nova_scotian_defeat_vs_quebec }
+            }
+            OR = {
+                has_global_flag = nova_scotian_war_happened
+                AND = {
+                    NOT = { exists = NVR }
+                    NOT = { exists = AVL }
+                }
+            }
+        }
+        allow = {
+            war = no
+            state_n_government = 1
+            OR = {
+                is_our_vassal = CAN
+                NOT = { exists = CAN }
+            }
+        }
+        effect = {
+            set_country_flag = canadie_annexed
+            prestige = 20
+            inherit = CAN
+            CAN = {
+                all_core = {
+                    add_core = THIS
+                    remove_core = CAN
+                }
+            }
+        }
+    }
+
+    quebec_liberal_core_1 = {
+        picture = canadamap
+        potential = {
+            tag = QUE
+            has_country_flag = liberal_constitution
+            NOT = { has_country_flag = quebec_core_1 }
+        }
+        allow = {
+            war = no
+            medicine = 1
+        }
+        effect = {
+            set_country_flag = quebec_core_1
+            prestige = 10
+            ENG_43 = {
+                secede_province = THIS
+                add_core = THIS
+            }
+            ENG_36 = {
+                limit = {
+                    NOT = {
+                        province_id = 36
+                        province_id = 42
+                        province_id = 41
+                    }
+                }
+                secede_province = THIS
+            }
+            ENG_36 = {
+                add_core = THIS
+            }
+        }
+    }
+
+    quebec_liberal_core_2 = {
+        picture = canadamap
+        potential = {
+            tag = QUE
+            has_country_flag = liberal_constitution
+            has_country_flag = quebec_core_1
+            NOT = { has_country_flag = quebec_core_2 }
+        }
+        allow = {
+            war = no
+            inorganic_chemistry = 1
+        }
+        effect = {
+            set_country_flag = quebec_core_2
+            prestige = 10
+            ENG_30 = {
+                limit = {
+                    NOT = {
+                        province_id = 34
+                        province_id = 30
+                        province_id = 35
+                        province_id = 26
+                        province_id = 28
+                        province_id = 29
+                        owned_by = KDS
+                        owned_by = CSD
+                    }
+                }
+                secede_province = THIS
+            }
+            ENG_30 = {
+                add_core = THIS
+            }
+            ENG_9 = {
+                limit = {
+                    NOT = {
+                        owned_by = KDS
+                        owned_by = CSD
+                    }
+                }
+                secede_province = THIS
+            }
+            ENG_9 = { add_core = THIS }
+            2596 = {
+                life_rating = 10
+            }
+            12 = {
+                life_rating = 15
+            }
+            11 = {
+                life_rating = 15
+            }
+            9 = {
+                life_rating = 15
+            }
+            2598 = {
+                life_rating = 15
+            }
+            10 = {
+                life_rating = 15
+            }
+        }
+    }
+
+    quebec_liberal_core_3 = {
+        picture = map_alaska
+        potential = {
+            tag = QUE
+            has_country_flag = liberal_constitution
+            has_country_flag = quebec_core_2
+            NOT = { has_country_flag = quebec_core_3 }
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            NOT = { truce_with = KDS }
+            NOT = { truce_with = CSD }
+        }
+        effect = {
+            set_country_flag = quebec_core_3
+            prestige = 10
+            ENG_13 = { add_core = THIS }
+            USA_1 = { add_core = THIS }
+        }
+    }
+
+    quebec_liberal_boost_lr = {
+        picture = map_alaska
+        potential = {
+            tag = QUE
+            has_country_flag = liberal_constitution
+            has_country_flag = quebec_core_3
+            NOT = { has_country_flag = quebec_boost_lr }
+        }
+        allow = {
+            war = no
+            organic_chemistry = 1
+            treasury = 600000
+            owns = 3
+            owns = 14
+        }
+        effect = {
+            set_country_flag = quebec_boost_lr
+            prestige = 10
+            treasury = -500000
+            any_owned = {
+                limit = {
+                    continent = north_america
+                    life_rating = 15
+                    NOT = { life_rating = 16 }
+                }
+                life_rating = 15
+            }
+            any_owned = {
+                limit = {
+                    continent = north_america
+                    life_rating = 20
+                    NOT = { life_rating = 21 }
+                }
+                life_rating = 10
+            }
+        }
+    }
+
+    quebec_federalist_kill_nvr = {
+        picture = map_newyork
+        potential = {
+            tag = QUE
+            has_country_flag = federalist_constitution
+            has_country_flag = canadie_annexed
+            NOT = { has_country_flag = quebec_kill_nvr }
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            owns = 247
+            owns = 248
+            owns = 250
+        }
+        effect = {
+            set_country_flag = quebec_kill_nvr
+            prestige = 20
+            badboy = 15
+            USA_247 = {
+                add_core = THIS
+            }
+            USA_219 = {
+                add_core = THIS
+            }
+            USA_232 = {
+                add_core = THIS
+            }
+            NVR_220 = {
+                add_core = THIS
+            }
+        }
+    }
+
+    quebec_federalist_destroy_nvr = {
+        picture = burning_whitehouse
+        potential = {
+            tag = QUE
+            has_country_flag = quebec_kill_nvr
+            NOT = { has_country_flag = quebec_destroy_nvr }
+        }
+        allow = {
+            war = no
+            revolution_n_counterrevolution = 1
+            biologism = 1
+            NOT = { exists = NVR }
+            NOT = { exists = AVL }
+        }
+        effect = {
+            set_country_flag = quebec_destroy_nvr
+            prestige = 10
+            any_owned = {
+                limit = {
+                    OR = {
+                        is_core = NVR
+                        is_core = AVL
+                    }
+                }
+                remove_core = NVR
+                remove_core = AVL
+            }
+        }
+    }
+
+    quebec_federalist_core_1 = {
+        picture = manifest_destiny
+        potential = {
+            tag = QUE
+            has_country_flag = federalist_constitution
+            is_our_vassal = FIT
+            NOT = { has_country_flag = quebec_core_1 }
+        }
+        allow = {
+            war = no
+            is_our_vassal = FIT
+            SUS = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+            MES = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+        }
+        effect = {
+            set_country_flag = quebec_core_1
+            prestige = 5
+            SUS = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+            MES = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+        }
+    }
+
+    quebec_federalist_core_2 = {
+        picture = manifest_destiny
+        potential = {
+            tag = QUE
+            has_country_flag = federalist_constitution
+            is_our_vassal = FIT
+            NOT = { has_country_flag = quebec_core_2 }
+        }
+        allow = {
+            war = no
+            is_our_vassal = FIT
+            SUT = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+            KIC = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+            HOC = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+        }
+        effect = {
+            set_country_flag = quebec_core_2
+            prestige = 5
+            SUT = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+            KIC = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+            HOC = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+            147 = { add_core = FIT }
+            148 = { add_core = FIT }
+        }
+    }
+
+    quebec_federalist_core_3 = {
+        picture = manifest_destiny
+        potential = {
+            tag = QUE
+            has_country_flag = federalist_constitution
+            is_our_vassal = FIT
+            NOT = { has_country_flag = quebec_core_3 }
+        }
+        allow = {
+            war = no
+            is_our_vassal = FIT
+            CHY = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+            SHA = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+            MIA = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+        }
+        effect = {
+            set_country_flag = quebec_core_3
+            prestige = 5
+            CHY = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+            SHA = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+            MIA = {
+                all_core = {
+                    add_core = FIT
+                    secede_province = FIT
+                }
+            }
+        }
+    }
+
+    integralist_nova_scotia = {
+        picture = map_newyork
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            has_country_flag = integralist_constitution
+            NOT = { has_country_flag = integralist_nova_core }
+        }
+        allow = {
+            war = no
+            state_n_government = 1
+            owns = 224
+            owns = 238
+            owns = 243
+            owns = 219
+            owns = 212
+        }
+        effect = {
+            set_country_flag = integralist_nova_core
+            prestige = 20
+            USA_232 = { add_core = THIS }
+            USA_247 = { add_core = THIS }
+            USA_219 = { add_core = THIS }
+            NVR_220 = { add_core = THIS }
+        }
+    }
+
+    integralist_natives_cores = {
+        picture = manifest_destiny
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            has_country_flag = integralist_constitution
+            has_country_flag = integralist_nova_core
+            NOT = { has_country_flag = native_cores }
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            MIA = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+            SHA = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+            CHY = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+            HOC = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+        }
+        effect = {
+            set_country_flag = native_cores
+            prestige = 20
+            IRO_178 = { add_core = THIS }
+            USA_178 = { add_core = THIS }
+            USA_168 = { add_core = THIS }
+        }
+    }
+
+    integralist_new_castille_cores = {
+        picture = map_south_usa
+        potential = {
+            OR = {
+                tag = QUE
+                tag = IFR
+            }
+            has_country_flag = integralist_constitution
+            has_country_flag = integralist_nova_core
+            NOT = { has_country_flag = east_coast_conquered }
+        }
+        allow = {
+            war = no
+            nationalism_n_imperialism = 1
+            owns = 211
+            owns = 2556
+            owns = 184
+            owns = 195
+            owns = 200
+            owns = 139
+        }
+        effect = {
+            prestige = 30
+            set_country_flag = east_coast_conquered
+            USA_211 = { add_core = THIS }
+            USA_2556 = { add_core = THIS }
+            USA_185 = { add_core = THIS }
+            USA_201 = { add_core = THIS }
+            USA_200 = { add_core = THIS }
+            USA_139 = { add_core = THIS }
+        }
+    }
+
+
+
+    french_empire_fasc_monarchy = {
+        picture = burg_force_pm
+        potential = {
+            tag = IFR
+            has_country_flag = integralist_constitution
+            year = 1860
+            NOT = { has_country_flag = french_ambitions }
+            NOT = { government = fascist_monarchy }
+            has_country_modifier = que_centralised_power
+        }
+        allow = {
+            war = no
+            OR = {
+                ruling_party_ideology = reactionary
+                ruling_party_ideology = fascist
+            }
+            revolution_n_counterrevolution = 1
+        }
+        effect = {
+            prestige = -40
+            government = fascist_monarchy
+            political_reform = none_voting
+            political_reform = party_appointed
+        }
+    }
+
+    declare_french_ambitions = {
+        picture = kingdom_france
+        potential = {
+            tag = IFR
+            NOT = { government = fascist_monarchy }
+            has_country_flag = east_coast_conquered
+            has_country_flag = canadie_annexed
+            NOT = { has_country_flag = french_ambitions }
+        }
+        allow = {
+            nationalism_n_imperialism = 1
+            blue_water_school = 1
+            iron_steamers = 1
+        }
+        effect = {
+            set_country_flag = french_ambitions
+            badboy = 10
+            FRA_420 = { add_core = THIS }
+            FRA_418 = { add_core = THIS }
+            FRA_458 = { add_core = THIS }
+            FRA_442 = { add_core = THIS }
+        }
+    }
+
+    imperial_france_land_mmm = {
+        picture = mapfrance
+        potential = {
+            tag = IFR
+            has_country_flag = french_ambitions
+            NOT = { has_country_flag = french_land }
+        }
+        allow = {
+            war = no
+            owns = 420
+            owns = 418
+            owns = 458
+            owns = 442
+        }
+        effect = {
+            set_country_flag = french_land
+            prestige = 20
+            badboy = 20
+            FRA_455 = { add_core = THIS }
+            FRA_461 = { add_core = THIS }
+            FRA_438 = { add_core = THIS }
+            FRA_451 = { add_core = THIS }
+            FRA_428 = { add_core = THIS }
+            FRA_425 = { add_core = THIS }
+        }
+    }
+
+
+    form_franceatlantic_empire = {
+        picture = map_north_atlantic
+        potential = {
+            tag = IFR
+            NOT = { government = fascist_monarchy }
+            has_country_flag = east_coast_conquered
+            has_country_flag = canadie_annexed
+            has_country_flag = french_ambitions
+            has_global_flag = meme_yes
+        }
+        allow = {
+            war = no
+            revolution_n_counterrevolution = 1
+            IFR = {
+                all_core = {
+                    owned_by = THIS
+                }
+            }
+        }
+        effect = {
+            prestige = 100
+            set_country_flag = hidden_tooltip
+            random_owned = { limit = { owner = { has_country_flag = hidden_tooltip } }
+                owner = {
+                    change_tag = FAE
+                    IFR = {
+                        all_core = {
+                            add_core = FAE
+                            remove_core = IFR
+                        }
+                    }
+                }
+            }
+            clr_country_flag = hidden_tooltip
+            add_accepted_culture = french
+            add_country_modifier = { name = atlantique_hegemony duration = -1 }
+        }
+    }
+
+    quebec_the_french_plan = {
+        picture = mapfrance
+        potential = {
+            tag = IFR
+            government = fascist_monarchy
+            NOT = { has_country_flag = kidnap_the_french }
+            has_global_flag = meme_yes
+            NOT = { has_country_flag = french_ambitions }
+        }
+        allow = {
+            war = no
+            revolution_n_counterrevolution = 1
+            NOT = { exists = FRA }
+            FRA = {
+                all_core = {
+                    OR = {
+                        owned_by = THIS
+                        owner = {
+                            in_sphere = THIS
+                        }
+                        owner = {
+                            vassal_of = THIS
+                        }
+                    }
+                }
+            }
+        }
+        effect = {
+            any_country = {
+                limit = {
+                    OR = {
+                        in_sphere = THIS
+                        vassal_of = THIS
+                    }
+                    OR = {
+                        culture = french
+                        culture = norman
+                        culture = occitan
+                    }
+                }
+                annex_to = THIS
+            }
+            badboy = 15
+            set_country_flag = kidnap_the_french
+            FRA = {
+                government = anarchic_state
+            }
+            country_event = { id = 101341 days = -1 }
+        }
+    }
+}

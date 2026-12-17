@@ -70,10 +70,36 @@ CAP     = "countries/Cappadocia.txt"
 ERE     = "countries/Byzantium.txt"
 QAJ     = "countries/Qajar.txt"
 ILK     = "countries/Ilkhanate.txt"
+CAN     = "countries/Canada.txt"
+FIT     = "countries/French-Indian Tribes.txt"
+TEX     = "countries/Texas.txt"
+ITE     = "countries/Islamic Texas.txt"
+CTE     = "countries/Catholic Texas.txt"
+AZT     = "countries/Aztec Empire.txt"
 
 #Egyptian Vassal States
 ANA     = "countries/Anatolia.txt"
 DUL     = "countries/Dulkadir.txt"
+
+#Native American Tribes
+CHE		= "countries/Cherokee.txt"
+OMH     = "countries/Omaha.txt"
+SUS     = "countries/Susquehannock.txt"
+CHY     = "countries/Cheyenne.txt"
+COM     = "countries/Comanche.txt"
+DAK     = "countries/Dakota.txt"
+WCH     = "countries/Wichita.txt"
+MOH     = "countries/Mohican.txt"
+SAU     = "countries/Sauk.txt"
+OSA     = "countries/Osage.txt"
+POT     = "countries/Potawatomi.txt"
+MES     = "countries/Meskwaki.txt"
+MIA     = "countries/Miami.txt"
+HOC     = "countries/Ho Chunk.txt"
+KIO     = "countries/Kiowa.txt"
+SHA     = "countries/Shawnee.txt"
+SUT     = "countries/Sutaio.txt"
+KIC     = "countries/Kickapoo.txt"
 
 # Formables!
 HSE		= "countries/HolySlavicEmpire.txt"
@@ -107,6 +133,14 @@ NAN     = "countries/Nanda Empire.txt"
 IRA     = "countries/Iranzamin.txt"
 TIM     = "countries/Timurids.txt"
 TGC     = "countries/Global Caliphate.txt"
+BUH     = "countries/Bohemia-Hungary.txt"
+BHA     = "countries/Bohemia-Hungary-Austria.txt"
+AVL     = "countries/Avalonia.txt"
+SCR     = "countries/Seventh Crusade.txt"
+CSD     = "countries/Cascadia.txt"
+FAE     = "countries/Franceatlantic Empire.txt"
+IFR     = "countries/Imperial France.txt"
+
 
 
 
@@ -290,7 +324,6 @@ PHI		="countries/Philippines.txt"
 SXI		="countries/Shanxi.txt"
 
 # North America
-CHE		="countries/Cherokee.txt"
 COL		="countries/Columbia.txt"
 COS		="countries/Costa Rica.txt"
 CUB		="countries/Cuba.txt"

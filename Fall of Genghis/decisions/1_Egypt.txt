@@ -667,49 +667,65 @@ political_decisions = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 5
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             2585 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 5
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1758 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 10
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1759 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 10
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1760 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 10
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1761 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 10
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1835 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 15
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             2564 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 15
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
         }
     }
@@ -740,55 +756,73 @@ political_decisions = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1716 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1717 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1718 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1719 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1720 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1721 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1722 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
             1724 = {
                 add_core = THIS
                 secede_province = THIS
                 life_rating = 20
-                reduce_pop = 3
+                any_pop = {
+                    reduce_pop = 3
+                }
             }
         }
     }

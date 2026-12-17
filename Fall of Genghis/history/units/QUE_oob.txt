@@ -1,0 +1,150 @@
+army = {
+	name = "Army of Quebec"
+	location = 65
+	leader = {
+		name = "Henri Tremblay"
+		date = 1835.1.1
+		type = land
+		personality = skilled
+		background = hated
+		prestige = 2
+	}
+
+	regiment = {
+		name= "1st Artillery Regiment"
+		type = artillery
+		home = 65
+	}
+
+	regiment = {
+		name= "2nd Artillery Regiment"
+		type = artillery
+		home = 65
+	}
+	
+	regiment = {
+		name= "3rd Artillery Regiment"
+		type = artillery
+		home = 65
+	}
+	
+	regiment = {
+		name= "4th Artillery Regiment"
+		type = artillery
+		home = 65
+	}
+	
+	regiment = {
+		name= "5th Artillery Regiment"
+		type = artillery
+		home = 65
+	}
+	
+	regiment = {
+		name= "1st Hussar Regiment"
+		type = hussar
+		home = 64
+	}
+	
+	regiment = {
+		name= "1st Infantry Regiment"
+		type = infantry
+		home = 65
+	}
+	
+	regiment = {
+		name= "2nd Infantry Regiment"
+		type = infantry
+		home = 65
+	}
+	
+	regiment = {
+		name= "3rd Infantry Regiment"
+		type = infantry
+		home = 65
+	}
+	
+	regiment = {
+		name= "4th Infantry Regiment"
+		type = infantry
+		home = 65
+	}
+}
+
+army = {
+	name = "Grand Armee"
+	location = 55
+	leader = {
+		name = "Thomas Bouchard"
+		date = 1835.1.1
+		type = land
+		personality = unflinching
+		background = colonial_b
+		prestige = 2
+	}
+
+	regiment = {
+		name= "1st Artillery Regiment"
+		type = artillery
+		home = 56
+	}
+
+	regiment = {
+		name= "2nd Artillery Regiment"
+		type = artillery
+		home = 56
+	}
+	
+	regiment = {
+		name= "3rd Artillery Regiment"
+		type = artillery
+		home = 56
+	}
+	
+	regiment = {
+		name= "4th Artillery Regiment"
+		type = artillery
+		home = 56
+	}
+	
+	regiment = {
+		name= "5th Artillery Regiment"
+		type = artillery
+		home = 57
+	}
+	
+	regiment = {
+		name= "1st Hussar Regiment"
+		type = hussar
+		home = 57
+	}
+	
+	regiment = {
+		name= "1st Infantry Regiment"
+		type = infantry
+		home = 64
+	}
+	
+	regiment = {
+		name= "2nd Infantry Regiment"
+		type = infantry
+		home = 64
+	}
+	
+	regiment = {
+		name= "3rd Infantry Regiment"
+		type = infantry
+		home = 64
+	}
+	
+	regiment = {
+		name= "4th Infantry Regiment"
+		type = infantry
+		home = 63
+	}
+}
+
+NVR = { 
+	value = -200 
+	truce_until = 1847.3.12
+}

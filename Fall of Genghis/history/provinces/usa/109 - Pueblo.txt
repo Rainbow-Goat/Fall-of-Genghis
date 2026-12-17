@@ -1,7 +1,5 @@
-trade_goods = cattle
-life_rating = 35 
-1861.1.1 = {
-owner = USA
-controller = USA
-add_core = USA
-}
+owner = WCH
+controller = WCH
+add_core = WCH
+trade_goods = sulphur
+life_rating = 35

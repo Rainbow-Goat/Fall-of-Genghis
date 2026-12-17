@@ -1,0 +1,61 @@
+army = {
+	name = "Army of the North"
+	location = 248
+	leader = {
+		name = "Jean Baptiste"
+		date = 1835.1.1
+		type = land
+		personality = resolute
+		background = school_of_defense
+		prestige = 5
+	}
+
+	regiment = {
+		name= "1st Artillery Regiment"
+		type = artillery
+		home = 246
+	}
+
+	regiment = {
+		name= "2nd Artillery Regiment"
+		type = artillery
+		home = 246
+	}
+	
+	regiment = {
+		name= "3rd Artillery Regiment"
+		type = artillery
+		home = 247
+	}
+	
+	regiment = {
+		name= "1st Guard Regiment"
+		type = guard
+		home = 3261
+	}
+	
+	regiment = {
+		name= "1st Hussar Regiment"
+		type = hussar
+		home = 3261
+	}
+	
+	regiment = {
+		name= "1st Infantry Regiment"
+		type = infantry
+		home = 246
+	}
+	
+	regiment = {
+		name= "2nd Infantry Regiment"
+		type = infantry
+		home = 246
+	}
+	
+	regiment = {
+		name= "3rd Infantry Regiment"
+		type = infantry
+		home = 246
+	}
+}
+

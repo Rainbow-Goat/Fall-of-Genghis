@@ -1,7 +1,6 @@
-owner = QUE
-controller = QUE
-add_core = QUE
+owner = FIT
+controller = FIT
+add_core = FIT
 trade_goods = iron
-life_rating = 35 
-colony = 2
+life_rating = 35
 1861.1.1 = { colony = 0 } 

@@ -1,7 +1,7 @@
 color = { 102 71 195 }
 graphical_culture = GenericGC
 party = {
-	name = "CHE_liberal"
+	name = "IRO_liberal"
 	start_date = 1836.1.1
 	end_date = 2000.1.1
 
@@ -15,7 +15,7 @@ party = {
 }
 
 party = {
-	name = "CHE_conservative"
+	name = "IRO_conservative"
 	start_date = 1836.1.1
 	end_date = 2000.1.1
 
@@ -29,21 +29,7 @@ party = {
 }
 
 party = {
-	name = "CHE_conservative_2"
-	start_date = 1848.1.1
-	end_date = 2000.1.1
-
-	ideology = conservative
-
-	economic_policy = laissez_faire
-	trade_policy = free_trade
-	religious_policy = secularized
-	citizenship_policy = residency
-	war_policy = jingoism
-}
-
-party = {
-	name = "CHE_socialist"
+	name = "IRO_socialist"
 	start_date = 1848.1.1
 	end_date = 2000.1.1
 
@@ -57,7 +43,7 @@ party = {
 }
 
 party = {
-	name = "CHE_reactionary"
+	name = "IRO_reactionary"
 	start_date = 1820.1.1
 	end_date = 2000.1.1
 
@@ -71,7 +57,7 @@ party = {
 }
 
 party = {
-	name = "CHE_anarcho_liberal"
+	name = "IRO_anarcho_liberal"
 	start_date = 1830.1.1
 	end_date = 2000.1.1
 
@@ -85,7 +71,7 @@ party = {
 }
 
 party = {
-	name = "CHE_communist"
+	name = "IRO_communist"
 	start_date = 1848.1.1
 	end_date = 2000.1.1
 
@@ -99,7 +85,7 @@ party = {
 }
 
 party = {
-	name = "CHE_fascist"
+	name = "IRO_fascist"
 	start_date = 1905.1.1
 	end_date = 2000.1.1
 

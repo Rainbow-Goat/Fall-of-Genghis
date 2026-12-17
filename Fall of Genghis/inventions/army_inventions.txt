@@ -268,7 +268,7 @@ trench_systems = {
 gas_attack_capability = {
 	limit = { military_directionism = 1 }
 	chance = {
-		base = 0
+		base = 10
 		modifier = {
 			factor = 2
 			invention = cracking
@@ -285,7 +285,7 @@ gas_attack_capability = {
 gas_defense_capability = {
 	limit = { military_directionism = 1 }
 	chance = {
-		base = 0
+		base = 5
 		modifier = {
 			factor = 5
 			war = yes

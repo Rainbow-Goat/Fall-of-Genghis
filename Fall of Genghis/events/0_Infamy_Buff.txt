@@ -2,7 +2,7 @@ country_event = {
     id = 120020
     title = "Infamy Buff for MP"
     desc = "This event gives an infamy reduction for all nations if MP mode was selected."
-    picture = "census"
+    picture = census
     
     trigger = {
         has_global_flag = multiplayer_mode
@@ -23,9 +23,9 @@ country_event = {
 
 country_event = {
     id = 120021
-    title = "Infamy Buff for MP"
-    desc = "This event takes away the bonus infamy reduction for any nation that is at war."
-    picture = "census"
+    title = "The War on Infamy"
+    desc = "dubya_speech"
+    picture = dubya
     
     trigger = {
         has_global_flag = multiplayer_mode

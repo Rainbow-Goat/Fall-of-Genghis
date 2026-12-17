@@ -92,4 +92,43 @@ political_decisions = {
             country_event = { id = 300008 days = -1 }
         }
     }
+
+    history_nova_scotia = {
+        picture = history
+        potential = {
+            tag = NVR
+            ai = no
+            NOT = { year = 1838 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300009 days = -1 }
+        }
+    }
+
+    history_quebec = {
+        picture = history
+        potential = {
+            tag = QUE
+            ai = no
+            NOT = { year = 1838 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300010 days = -1 }
+        }
+    }
+
+    history_kurdish_free_state = {
+        picture = history
+        potential = {
+            tag = KDS
+            ai = no
+            NOT = { year = 1838 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300011 days = -1 }
+        }
+    }
 }

@@ -1,0 +1,9 @@
+# 3259 - Durham: made in ModEditor from #248 Lewiston (without buildings)
+owner = CAN
+controller = CAN
+add_core = NVR
+add_core = CAN
+trade_goods = wool
+life_rating = 35
+#add_core = NEN
+1861.1.1 = {   } 

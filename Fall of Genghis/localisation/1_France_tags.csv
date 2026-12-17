@@ -15,6 +15,8 @@ FRA_ADJ;French;x;
 FRA_hms_government;Kingdom of France;x;
 FRA_absolute_monarchy;The French Empire;x;
 FRA_republic;The Free French Republic;x;
+FRA_anarchic_state;The French Wastes;x;
+FRA_anarchic_state_ADJ;Anarcho;x;
 FRA_reactionary;Legitimiste;x;
 FRA_liberal;Orleaniste;x;
 FRA_conservative;Republicain modere;x;

@@ -137,56 +137,56 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 44
 		militancy = 9
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 87
 		militancy = 9
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 10
+		size = 29
 		militancy = 9
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 900
+		size = 1571
 		militancy = 9
 	}
 
 	clergymen = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 50
+		size = 31
 		militancy = 9
 	}
 
 	artisans = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 100
+		size = 63
 		militancy = 9
 	}
 
 	soldiers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 50
+		size = 31
 		militancy = 9
 	}
 
 	farmers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 1800
+		size = 1129
 		militancy = 9
 	}
 }
