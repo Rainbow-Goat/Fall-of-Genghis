@@ -94,3 +94,39 @@ country_event = {
         name = "Neat!"
     }
 }
+
+country_event = {
+    id = 300009
+    title = "The History of the Commonwealth"
+    desc = "300009D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300010
+    title = "The Youngest Nation in America"
+    desc = "300010D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300011
+    title = "The Turbulent Tale of the Kurds"
+    desc = "300011D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}

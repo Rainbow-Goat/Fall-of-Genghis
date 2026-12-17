@@ -106,19 +106,6 @@ political_decisions = {
         }
     }
 
-    history_new_castille = {
-        picture = history
-        potential = {
-            tag = NCS
-            ai = no
-            NOT = { year = 1838 }
-        }
-        allow = {}
-        effect = {
-            country_event = { id = 300010 days = -1 }
-        }
-    }
-
     history_quebec = {
         picture = history
         potential = {
@@ -128,33 +115,7 @@ political_decisions = {
         }
         allow = {}
         effect = {
-            country_event = { id = 300011 days = -1 }
-        }
-    }
-
-    history_canadie = {
-        picture = history
-        potential = {
-            tag = CAN
-            ai = no
-            NOT = { year = 1838 }
-        }
-        allow = {}
-        effect = {
-            country_event = { id = 300012 days = -1 }
-        }
-    }
-
-    history_rifia = {
-        picture = history
-        potential = {
-            tag = MEX
-            ai = no
-            NOT = { year = 1838 }
-        }
-        allow = {}
-        effect = {
-            country_event = { id = 300013 days = -1 }
+            country_event = { id = 300010 days = -1 }
         }
     }
 
@@ -167,7 +128,7 @@ political_decisions = {
         }
         allow = {}
         effect = {
-            country_event = { id = 300014 days = -1 }
+            country_event = { id = 300011 days = -1 }
         }
     }
 }

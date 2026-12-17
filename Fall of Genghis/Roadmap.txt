@@ -15,19 +15,19 @@ Moderate content:
 Minor content:
     - Armenia
 
-V1.3 - The Great Plains (Active development)
-- Rework to the starting map of North America (Finished)
-- Unique colonial mechanic for N. America (Finished)
+V1.3 - The Great Plains (Released 2026/12/17)
+- Rework to the starting map of North America
+- Unique colonial mechanic for N. America
 - Extensive content
-    - Quebec (Done)
+    - Quebec
 Moderate content:
-    - Nova Scotia (Done)
-    - Native American Tribes (Done)
-    - The Rifian Caliphate (Done)
-    - Holy Order of New Castille (Done)
+    - Nova Scotia
+    - Native American Tribes
+    - The Rifian Caliphate
+    - Holy Order of New Castille
 Minor content:
-    - Kurdish Free State (Done)
-    - The Occupied Territories (Done)
+    - Kurdish Free State
+    - The Occupied Territories
 
 V1.4 - Glory of the Gods
 Extensive content:
