@@ -7,7 +7,7 @@ army = {
 		type = land
 		personality = implacable
 		background = cursed_luck
-		prestige = 50
+		prestige = 0.3
 	}
 
 	regiment = {
@@ -80,7 +80,7 @@ army = {
 		type = land
 		personality = merciless
 		background = butcher
-		prestige = 10
+		prestige = 0.2
 	}
 
 	regiment = {

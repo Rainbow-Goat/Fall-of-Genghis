@@ -114,6 +114,7 @@ latin_colonial = {
 }
 
 new_british = {
+	leader = european
 	new_scottish = {
 		color = { 144 11 46 }
 		first_names = { James Robert Henry Alexander Arthur Walter John Charles Malcolm Donald David Duncan 

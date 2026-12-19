@@ -609,7 +609,7 @@ assimilation_chance =
 		}
 	}
 	modifier = {
-		factor = 8
+		factor = 11
 		has_country_flag = integralist_constitution
 	}
 	modifier = {

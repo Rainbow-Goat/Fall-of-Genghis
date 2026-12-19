@@ -16,7 +16,7 @@ army = {
 		type = land
 		personality = vicious
 		background = uncommonly_young
-		prestige = 20
+		prestige = 0.2
 	}
 
 	regiment = {

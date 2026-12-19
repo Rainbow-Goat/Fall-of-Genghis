@@ -1,52 +1,3 @@
-leader = {
-	name = "Antonio Santa Ana"
-	type = land
-	date="1836.1.1"
-	personality = wrathful
-	background = warmonger
-	prestige = 0.2
-}
-
-leader = {
-	name = "Martin de Cos"
-	type = land
-	date="1836.1.1"
-	personality = impulsive
-	background = aristocrat
-	prestige = 0.1
-}
-
-leader = {
-	name = "Nicolas Bravo"
-	type = land
-	date="1836.1.1"
-	personality = heroic
-	background = politician
-}
-
-leader = {
-	name = "Mariano Arista"
-	type = land
-	date="1836.1.1"
-	personality = skilled
-	background = war_college
-}
-
-leader = {
-	name = "Juan Álvarez"
-	type = land
-	date="1836.1.1"
-	personality = skilled
-	background = elderly
-}
-
-leader = {
-	name = "José de Herrera"
-	type = land
-	date="1836.1.1"
-	personality = soldierly
-	background = exranker
-}
 
 army = {
 	name = "Army of the North"
@@ -57,7 +8,7 @@ army = {
 		type = land
 		personality = unflinching
 		background = spoiled
-		prestige = 20
+		prestige = 0.1
 	}
 
 	regiment = {
@@ -124,7 +75,7 @@ army = {
 		type = land
 		personality = brash
 		background = school_of_offense
-		prestige = 3.2
+		prestige = 0.2
 	}
 
 	regiment = {
@@ -185,7 +136,7 @@ army = {
 		type = land
 		personality = stout
 		background = bootlicker
-		prestige = 2.4
+		prestige = 0.1
 	}
 
 	regiment = {

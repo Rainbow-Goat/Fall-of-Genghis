@@ -71,6 +71,33 @@ army = {
 	}
 }
 
+navy = {
+	name = "The Fleet of the Atlantic"
+	location = 231
+	leader = {
+		name = "Nicholas Hamilton"
+		date = 1835.1.1
+		type = sea
+		personality = relentless
+		background = school_of_defense
+		prestige = 0.15
+	}
+	
+	ship = { name= "Ship 1" type = frigate }
+	ship = { name= "Ship 2" type = frigate }
+	ship = { name= "Ship 3" type = frigate }
+	ship = { name= "Ship 4" type = frigate }
+	ship = { name= "Ship 5" type = frigate }
+	ship = { name= "Ship 6" type = frigate }
+	ship = { name= "Ship 7" type = manowar }
+	ship = { name= "Ship 8" type = manowar }
+	ship = { name= "Ship 9" type = manowar }
+	ship = { name= "Ship 10" type = manowar }
+	ship = { name= "Ship 11" type = clipper_transport }
+	ship = { name= "Ship 12" type = clipper_transport }
+	ship = { name= "Ship 13" type = clipper_transport }
+}
+
 #Relations
 
 CAN = { value = -150 }

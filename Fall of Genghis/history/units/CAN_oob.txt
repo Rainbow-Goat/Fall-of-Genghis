@@ -7,7 +7,7 @@ army = {
 		type = land
 		personality = resolute
 		background = school_of_defense
-		prestige = 5
+		prestige = 0.5
 	}
 
 	regiment = {

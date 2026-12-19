@@ -433,7 +433,7 @@ infantry;Infantry;;;x;;
 cavalry;Cavalry;;;x;;
 cuirassier;Cuirassier;;;x;;
 dragoon;Dragoon;;;x;;
-engineer;No Bonus;;;x;;
+engineer;Engineer;;;x;;
 guard;Guard;;;x;;
 hussar;Hussar;;;x;;
 irregular;Irregular;;;x;;

@@ -7,7 +7,7 @@ army = {
 		type = land
 		personality = skilled
 		background = hated
-		prestige = 2
+		prestige = 0.2
 	}
 
 	regiment = {
@@ -80,7 +80,7 @@ army = {
 		type = land
 		personality = unflinching
 		background = colonial_b
-		prestige = 2
+		prestige = 0.22
 	}
 
 	regiment = {
