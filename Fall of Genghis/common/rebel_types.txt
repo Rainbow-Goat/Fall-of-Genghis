@@ -66,26 +66,26 @@ reactionary_rebels = {
 	# triggers a general rising, modifier will be multiplied with the countrys army strength and compared to the factions strenght
 	will_rise = 
 	{
-		factor = 0.3
+		factor = 0.2
 		
 		modifier = {
 			war = yes
+			factor = 0.1
+		}
+		
+		modifier = {
+			war_exhaustion = 20
 			factor = 0.2
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
+			war_exhaustion = 40
+			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 		
 	}
@@ -284,33 +284,33 @@ fascist_rebels = {
 	# triggers a general rising, modifier will be multiplied with the countrys army strength and compared to the factions strenght
 	will_rise = 
 	{
-		factor = 0.3
+		factor = 0.2
 		
 		modifier = {
 			war = yes
-			factor = 0.4
+			factor = 0.1
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
+			war_exhaustion = 20
+			factor = 0.2
 		}
 		
 		modifier = {
-			factor = 0.5
+			factor = 0.6
 			country = {
 				has_unclaimed_cores = yes
 			}
 		}
 		
 		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
+			war_exhaustion = 40
+			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 	}
 	
@@ -505,11 +505,11 @@ communist_rebels = {
 	# triggers a general rising, modifier will be multiplied with the countrys army strength and compared to the factions strenght
 	will_rise = 
 	{
-		factor = 0.3
+		factor = 0.2
 		
 		modifier = {
 			war = yes
-			factor = 0.4
+			factor = 0.1
 		}
 		
 		modifier = {
@@ -520,23 +520,18 @@ communist_rebels = {
 		}
 		
 		modifier = {
-			factor = 0
-				 political_movement = yes
+			war_exhaustion = 20
+			factor = 0.2
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
+			war_exhaustion = 40
+			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 		
 		modifier = {
@@ -741,22 +736,22 @@ anarcho_liberal_rebels = {
 		
 		modifier = {
 			war = yes
+			factor = 0.2
+		}
+		
+		modifier = {
+			war_exhaustion = 20
+			factor = 0.2
+		}
+		
+		modifier = {
+			war_exhaustion = 40
 			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 		modifier = {
 			factor = 0.1
@@ -765,7 +760,7 @@ anarcho_liberal_rebels = {
 			}
 		}
 		modifier = {
-			factor = 2
+			factor = 1.5
 			country = {
 				has_country_modifier = global_liberal_agitation
 			}
@@ -952,7 +947,7 @@ nationalist_rebels = {
 	# triggers a general rising, modifier will be multiplied with the country's army strength and compared to the faction's strength
 	will_rise = 
 	{
-		factor = 0.3
+		factor = 0.2
 		
 		modifier = {
 			war = yes
@@ -960,18 +955,18 @@ nationalist_rebels = {
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
+			war_exhaustion = 15
+			factor = 0.3
 		}
 		
 		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
+			war_exhaustion = 30
+			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 50
+			factor = 0.8
 		}
 	}
 	
@@ -1219,26 +1214,26 @@ boxer_rebels = {
 	# triggers a general rising, modifier will be multiplied with the countrys army strength and compared to the factions strenght
 	will_rise = 
 	{
-		factor = 0.3
+		factor = 0.2
 		
 		modifier = {
 			war = yes
+			factor = 0.3
+		}
+		
+		modifier = {
+			war_exhaustion = 20
+			factor = 0.2
+		}
+		
+		modifier = {
+			war_exhaustion = 40
 			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 		
 	}
@@ -1465,26 +1460,26 @@ liberal_rebels = {
 	# triggers a general rising, modifier will be multiplied with the countrys army strength and compared to the factions strenght
 	will_rise = 
 	{
-		factor = 0.3
+		factor = 0.2
 		
 		modifier = {
 			war = yes
+			factor = 0.2
+		}
+		
+		modifier = {
+			war_exhaustion = 20
+			factor = 0.2
+		}
+		
+		modifier = {
+			war_exhaustion = 40
 			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
-		}
-		
-		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 		modifier = {
 			factor = 0.4
@@ -1695,22 +1690,22 @@ unciv_reactionary_rebels = {
 		
 		modifier = {
 			war = yes
-			factor = 0.8
+			factor = 0.5
 		}
 		
 		modifier = {
-			war_exhaustion = 4
-			factor = 0.95
+			war_exhaustion = 20
+			factor = 0.2
 		}
 		
 		modifier = {
-			war_exhaustion = 6
-			factor = 0.95
+			war_exhaustion = 40
+			factor = 0.4
 		}
 		
 		modifier = {
-			war_exhaustion = 8
-			factor = 0.95
+			war_exhaustion = 60
+			factor = 0.6
 		}
 		
 	}
@@ -1894,7 +1889,7 @@ chudjak = {
 
 	will_rise = 
 	{
-		factor = 0.5
+		factor = 0.7
 	}
 	
 	# The rebel type with the highest modifier for this pop gets picked

@@ -31,18 +31,19 @@ Minor content:
 
 V1.4 - Glory of the Gods
 Extensive content:
-    - West Indische Compagnie
     - Bolivarian Alliance
+    - Castille Rework
 Moderate content:
+    - West Indische Compagnie
     - Khanate of Bolivia
-    - Peru
     - Hanseatic League
 Minor:
     - Uruguay
+    - Castillian Colonies GENERIC CONTENT
 
 V1.5 - The Rising Sun
 Extensive content:
-    - Japan
+    - Japan (Skeleton / Simplified version)
 Moderate content:
     - Mongolian touch up   
 Minor content:
@@ -78,7 +79,7 @@ V1.9 - Century of Humiliation
 - Chinese content
 - Chinese Empire mechanic
 - Total Overhaul of the starting Chinese map
-- New Japanese content related to China
+- Japanese Total Rework
 - Korea Rework
 - Manchurian content
 - Treaty port system
@@ -167,7 +168,7 @@ The Heirs to Rome
 
 The Reconquista
 - Andalus Slight Rework
-- Castille Moderate Rework
+- Castille Slight Rework
 
 The Caliph and the Conquistador
 - Rifian Caliphate rework
@@ -186,5 +187,4 @@ The Rise of the Turks
 Viva libertad
 - Starting map of South America rework
 - Bolivarian Alliance Overhaul
-- Castillian New world Overhaul
 - Incan Khanate Rework
