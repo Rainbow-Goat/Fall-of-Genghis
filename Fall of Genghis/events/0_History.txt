@@ -130,3 +130,78 @@ country_event = {
         name = "Neat!"
     }
 }
+
+country_event = {
+    id = 300012
+    title = "The Collapse of the Kalmar Union"
+    desc = "300012D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300013
+    title = "The Kingdom of France"
+    desc = "300013D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300014 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300014
+    title = "The Birth of the French Confederation"
+    desc = "300014D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300015
+    title = "The Holy Slavic Empire"
+    desc = "300015D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300016 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300016
+    title = "The Outbreak of The Great German Revolution"
+    desc = "300016D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300017 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300017
+    title = "Germany in Flames"
+    desc = "300017D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
