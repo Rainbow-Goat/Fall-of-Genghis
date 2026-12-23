@@ -182,4 +182,49 @@ political_decisions = {
             country_event = { id = 300015 days = -1 }
         }
     }
+
+    history_aragon = {
+        picture = history
+        potential = {
+            OR = {
+                tag = ARO
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300018 days = -1 }
+        }
+    }
+
+    history_scotland = {
+        picture = history
+        potential = {
+            OR = {
+                tag = SCO
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300019 days = -1 }
+        }
+    }
+
+    history_burgundy = {
+        picture = history
+        potential = {
+            OR = {
+                tag = BRG
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300020 days = -1 }
+        }
+    }
 }

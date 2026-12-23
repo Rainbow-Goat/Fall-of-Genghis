@@ -205,3 +205,52 @@ country_event = {
         name = "Neat!"
     }
 }
+
+country_event = {
+    id = 300018
+    title = "The Heir to Rome"
+    desc = "300018D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300019
+    title = "The Isolated Island"
+    desc = "300019D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300020
+    title = "The Master of Europe"
+    desc = "300020D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300021 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300021
+    title = "The Great German Revolution"
+    desc = "300021D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
