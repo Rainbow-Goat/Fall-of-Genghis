@@ -994,7 +994,7 @@ national_confusion = {
 }
 
 mp_infamy_buff = {
-	badboy = -0.1
+	badboy = -0.05
 }
 
 post_militia_clash = {
