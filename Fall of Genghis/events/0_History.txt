@@ -130,3 +130,127 @@ country_event = {
         name = "Neat!"
     }
 }
+
+country_event = {
+    id = 300012
+    title = "The Collapse of the Kalmar Union"
+    desc = "300012D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300013
+    title = "The Kingdom of France"
+    desc = "300013D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300014 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300014
+    title = "The Birth of the French Confederation"
+    desc = "300014D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300015
+    title = "The Holy Slavic Empire"
+    desc = "300015D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300016 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300016
+    title = "The Outbreak of The Great German Revolution"
+    desc = "300016D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300017 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300017
+    title = "Germany in Flames"
+    desc = "300017D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300018
+    title = "The Heir to Rome"
+    desc = "300018D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300019
+    title = "The Isolated Island"
+    desc = "300019D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}
+
+country_event = {
+    id = 300020
+    title = "The Master of Europe"
+    desc = "300020D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+        country_event = { id = 300021 days = -1 }
+    }
+}
+
+country_event = {
+    id = 300021
+    title = "The Great German Revolution"
+    desc = "300021D"
+    picture = historyevent
+    is_triggered_only = yes
+    
+    option = {
+        name = "Neat!"
+    }
+}

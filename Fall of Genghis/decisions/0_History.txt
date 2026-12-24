@@ -3,7 +3,7 @@ political_decisions = {
         picture = history
         potential = {
             tag = NRM 
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
             ai = no
         }
         allow = {}
@@ -20,7 +20,7 @@ political_decisions = {
                 tag = SCL
             }
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -33,7 +33,7 @@ political_decisions = {
         potential = {
             tag = RUM
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -46,7 +46,7 @@ political_decisions = {
         potential = {
             tag = EGY
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -59,7 +59,7 @@ political_decisions = {
         potential = {
             tag = ARM
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -72,7 +72,7 @@ political_decisions = {
         potential = {
             tag = AFG
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -85,7 +85,7 @@ political_decisions = {
         potential = {
             tag = RAS
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -98,7 +98,7 @@ political_decisions = {
         potential = {
             tag = NVR
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -111,7 +111,7 @@ political_decisions = {
         potential = {
             tag = QUE
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
@@ -124,11 +124,107 @@ political_decisions = {
         potential = {
             tag = KDS
             ai = no
-            NOT = { year = 1838 }
+            NOT = { year = 1840 }
         }
         allow = {}
         effect = {
             country_event = { id = 300011 days = -1 }
+        }
+    }
+
+    history_scandinavia = {
+        picture = history
+        potential = {
+            OR = {
+                tag = SWE
+                tag = DEN
+                tag = SCA
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300012 days = -1 }
+        }
+    }
+
+    history_orleans = {
+        picture = history
+        potential = {
+            OR = {
+                tag = ORL
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300013 days = -1 }
+        }
+    }
+
+    history_bohemia = {
+        picture = history
+        potential = {
+            OR = {
+                primary_culture = bohemian
+                primary_culture = pommeranian
+                primary_culture = south_german
+                primary_culture = rhenish
+                primary_culture = north_german
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300015 days = -1 }
+        }
+    }
+
+    history_aragon = {
+        picture = history
+        potential = {
+            OR = {
+                tag = ARO
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300018 days = -1 }
+        }
+    }
+
+    history_scotland = {
+        picture = history
+        potential = {
+            OR = {
+                tag = SCO
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300019 days = -1 }
+        }
+    }
+
+    history_burgundy = {
+        picture = history
+        potential = {
+            OR = {
+                tag = BRG
+            }
+            ai = no
+            NOT = { year = 1840 }
+        }
+        allow = {}
+        effect = {
+            country_event = { id = 300020 days = -1 }
         }
     }
 }
