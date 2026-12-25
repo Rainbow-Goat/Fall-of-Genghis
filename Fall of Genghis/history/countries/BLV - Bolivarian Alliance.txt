@@ -1,4 +1,4 @@
-capital = 2247
+capital = 2204
 primary_culture = columbian
 religion = catholic
 government = presidential_dictatorship
@@ -9,9 +9,9 @@ civilized = yes
 is_releasable_vassal = no
 
 # Political reforms
-slavery = yes_slavery
-upper_house_composition = state_equal_weight
-vote_franschise = landed_voting
+slavery = no_slavery
+upper_house_composition = appointed
+vote_franschise = wealth_weighted_voting
 public_meetings = yes_meeting
 press_rights = state_press
 trade_unions = no_trade_unions
@@ -57,3 +57,18 @@ publishing_industry = 1
 # Inventions
 
 oob = "BLV_oob.txt"
+schools = traditional_academic
+culture = central_american
+strategic_mobility = 1
+army_professionalism = 1
+military_staff_system = 1
+military_plans = 1
+early_classical_theory_and_critique = 1
+freedom_of_trade = 1
+basic_chemistry = 1
+mechanized_mining = 1
+experimental_railroad = 1
+naval_design_bureaus = 1
+the_command_principle = 1
+alphabetic_flag_signaling = 1
+clipper_design = 1

@@ -1,7 +1,8 @@
 capital = 2295
-primary_culture = quechua
+primary_culture = columbian
+culture = quechua
 religion = catholic
-government = presidential_dictatorship
+government = crown_colony
 plurality = 25.0
 nationalvalue = nv_order
 literacy = 0.1

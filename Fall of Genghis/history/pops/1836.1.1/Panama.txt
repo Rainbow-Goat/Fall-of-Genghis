@@ -2,164 +2,409 @@
 #Ruled by Colombia 1836
 #Balboa (12000/3000 POPS)
 1723 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 20
-	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 57
+		size = 97
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 115
+		size = 172
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 26
+		size = 378
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 1751
+		size = 1619
 	}
 
 	clergymen = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 18
+		size = 6
 	}
 
 	artisans = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 35
-	}
-
-	soldiers = {
 		culture = afro_caribbean
 		religion = catholic
 		size = 9
 	}
 
+	soldiers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 26
+	}
+
 	farmers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 469
+		size = 68
 	}
-
-	slaves = {
+	bureaucrats = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 177
+		size = 2
 	}
-	slaves = {
+	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 323
+		size = 23
+	}
+	officers = {
+		culture = central_american
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = columbian
+		religion = catholic
+		size = 30
+	}
+	artisans = {
+		culture = columbian
+		religion = catholic
+		size = 51
+	}
+	soldiers = {
+		culture = columbian
+		religion = catholic
+		size = 140
+	}
+	farmers = {
+		culture = columbian
+		religion = catholic
+		size = 366
+	}
+	bureaucrats = {
+		culture = columbian
+		religion = catholic
+		size = 9
+	}
+	officers = {
+		culture = columbian
+		religion = catholic
+		size = 1
 	}
 }
 
 #Panama City (52000/13000 POPS)
 2204 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 225
-	}
 
 	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 66
 	}
 
 	officers = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 56
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 100
+		size = 170
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 450
+		size = 550
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 100
+		size = 714
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 8050
+		size = 7444
 	}
 
 	clergymen = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 75
+		size = 29
 	}
 
 	artisans = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 200
+		size = 56
 	}
 
 	soldiers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 50
+		size = 159
 	}
 
 	farmers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 2675
+		size = 389
 	}
-
-	slaves = {
+	bureaucrats = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 1100
+		size = 10
+	}
+	officers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = columbian
+		religion = catholic
+		size = 155
+	}
+	artisans = {
+		culture = columbian
+		religion = catholic
+		size = 300
+	}
+	soldiers = {
+		culture = columbian
+		religion = catholic
+		size = 854
+	}
+	farmers = {
+		culture = columbian
+		religion = catholic
+		size = 2085
+	}
+	bureaucrats = {
+		culture = columbian
+		religion = catholic
+		size = 55
+	}
+	officers = {
+		culture = columbian
+		religion = catholic
+		size = 7
 	}
 }
 #David (28000/7000 POPS)
 2205 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 150
-	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 97
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 300
+		size = 367
+	}
+
+	soldiers = {
+		culture = central_american
+		religion = catholic
+		size = 485
+	}
+
+	farmers = {
+		culture = central_american
+		religion = catholic
+		size = 4970
+	}
+
+	clergymen = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 7
+	}
+
+	artisans = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 14
+	}
+
+	soldiers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 37
+	}
+
+	farmers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 97
+	}
+	bureaucrats = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 2
+	}
+	bureaucrats = {
+		culture = central_american
+		religion = catholic
+		size = 27
+	}
+	officers = {
+		culture = central_american
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = columbian
+		religion = catholic
+		size = 38
+	}
+	artisans = {
+		culture = columbian
+		religion = catholic
+		size = 72
+	}
+	soldiers = {
+		culture = columbian
+		religion = catholic
+		size = 196
+	}
+	farmers = {
+		culture = columbian
+		religion = catholic
+		size = 522
+	}
+	bureaucrats = {
+		culture = columbian
+		religion = catholic
+		size = 13
+	}
+	officers = {
+		culture = columbian
+		religion = catholic
+		size = 2
+	}
+}
+#Penonome (24000/6000 POPS)
+2206 = {
+
+	clergymen = {
+		culture = central_american
+		religion = catholic
+		size = 91
+	}
+
+	artisans = {
+		culture = central_american
+		religion = catholic
+		size = 309
+	}
+
+	soldiers = {
+		culture = central_american
+		religion = catholic
+		size = 412
+	}
+
+	farmers = {
+		culture = central_american
+		religion = catholic
+		size = 4161
+	}
+
+	clergymen = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 7
+	}
+
+	artisans = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 14
+	}
+
+	soldiers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 37
+	}
+
+	farmers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 97
+	}
+	bureaucrats = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 2
+	}
+	bureaucrats = {
+		culture = central_american
+		religion = catholic
+		size = 24
+	}
+	officers = {
+		culture = central_american
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = columbian
+		religion = catholic
+		size = 38
+	}
+	artisans = {
+		culture = columbian
+		religion = catholic
+		size = 72
+	}
+	soldiers = {
+		culture = columbian
+		religion = catholic
+		size = 195
+	}
+	farmers = {
+		culture = columbian
+		religion = catholic
+		size = 523
+	}
+	bureaucrats = {
+		culture = columbian
+		religion = catholic
+		size = 13
+	}
+	officers = {
+		culture = columbian
+		religion = catholic
+		size = 2
+	}
+}
+#Yaviza (12000/3000 POPS)
+2208 = {
+
+	clergymen = {
+		culture = central_american
+		religion = catholic
+		size = 33
+	}
+
+	artisans = {
+		culture = central_american
+		religion = catholic
+		size = 60
 	}
 
 	soldiers = {
@@ -171,190 +416,115 @@
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 5375
-	}
-
-	clergymen = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 20
-	}
-
-	artisans = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 50
-	}
-
-	soldiers = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 10
-	}
-
-	farmers = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 670
-	}
-
-	slaves = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 250
-	}
-}
-#Penonome (24000/6000 POPS)
-2206 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 150
-	}
-
-	clergymen = {
-		culture = central_american
-		religion = catholic
-		size = 50
-	}
-
-	artisans = {
-		culture = central_american
-		religion = catholic
-		size = 250
-	}
-
-	soldiers = {
-		culture = central_american
-		religion = catholic
-		size = 50
-	}
-
-	farmers = {
-		culture = central_american
-		religion = catholic
-		size = 4500
-	}
-
-	clergymen = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 20
-	}
-
-	artisans = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 50
-	}
-
-	soldiers = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 10
-	}
-
-	farmers = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 670
-	}
-
-	slaves = {
-		culture = afro_caribbean
-		religion = catholic
-		size = 250
-	}
-}
-#Yaviza (12000/3000 POPS)
-2208 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 20
-	}
-
-	clergymen = {
-		culture = central_american
-		religion = catholic
-		size = 25
-	}
-
-	artisans = {
-		culture = central_american
-		religion = catholic
-		size = 50
-	}
-
-	soldiers = {
-		culture = central_american
-		religion = catholic
-		size = 10
-	}
-
-	farmers = {
-		culture = central_american
-		religion = catholic
-		size = 895
-	}
-
-	aristocrats = {
-		culture = columbian
-		religion = catholic
-		size = 20
+		size = 828
 	}
 
 	clergymen = {
 		culture = columbian
 		religion = catholic
-		size = 25
+		size = 33
 	}
 
 	artisans = {
 		culture = columbian
 		religion = catholic
-		size = 50
+		size = 60
 	}
 
 	soldiers = {
 		culture = columbian
 		religion = catholic
-		size = 10
+		size = 75
 	}
 
 	farmers = {
 		culture = columbian
 		religion = catholic
-		size = 895
+		size = 828
 	}
-
-	aristocrats = {
-		culture = mayan
+	bureaucrats = {
+		culture = central_american
+		religion = catholic
+		size = 4
+	}
+	bureaucrats = {
+		culture = columbian
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = columbian
+		religion = animist
+		size = 7
+	}
+	clergymen = {
+		culture = afro_caribbean
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = central_american
+		religion = animist
+		size = 24
+	}
+	artisans = {
+		culture = columbian
+		religion = animist
+		size = 13
+	}
+	artisans = {
+		culture = afro_caribbean
+		religion = animist
+		size = 2
+	}
+	artisans = {
+		culture = central_american
+		religion = animist
+		size = 45
+	}
+	soldiers = {
+		culture = columbian
 		religion = animist
 		size = 15
 	}
-
-	clergymen = {
-		culture = mayan
-		religion = animist
-		size = 25
-	}
-
-	artisans = {
-		culture = mayan
-		religion = animist
-		size = 50
-	}
-
 	soldiers = {
-		culture = mayan
+		culture = afro_caribbean
 		religion = animist
-		size = 10
+		size = 3
 	}
-
-	farmers = {
-		culture = mayan
+	soldiers = {
+		culture = central_american
 		religion = animist
-		size = 900
+		size = 53
+	}
+	farmers = {
+		culture = columbian
+		religion = animist
+		size = 180
+	}
+	farmers = {
+		culture = afro_caribbean
+		religion = animist
+		size = 29
+	}
+	farmers = {
+		culture = central_american
+		religion = animist
+		size = 623
+	}
+	bureaucrats = {
+		culture = central_american
+		religion = animist
+		size = 3
+	}
+	officers = {
+		culture = central_american
+		religion = animist
+		size = 1
+	}
+	bureaucrats = {
+		culture = columbian
+		religion = animist
+		size = 1
 	}
 }

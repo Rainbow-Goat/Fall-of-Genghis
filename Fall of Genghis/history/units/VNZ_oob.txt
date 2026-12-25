@@ -39,3 +39,7 @@ army = {
 
 }
 
+
+#Relations
+
+CAS = { value = 150 }

@@ -1,5 +1,6 @@
 owner = WIC
 controller = WIC
 add_core = WIC
+add_core = SAM
 trade_goods = tobacco
-life_rating = 38 
+life_rating = 38

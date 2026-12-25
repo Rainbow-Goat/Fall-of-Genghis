@@ -1,7 +1,7 @@
 owner = BLV
 controller = BLV
-add_core = BLV
 add_core = CLM
-add_core = GCO
+add_core = SAM
+add_core = BLV
 trade_goods = fish
-life_rating = 30 
+life_rating = 30

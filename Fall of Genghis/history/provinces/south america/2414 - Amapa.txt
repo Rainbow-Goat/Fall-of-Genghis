@@ -1,4 +1,5 @@
 owner = CAS
 controller = CAS
+add_core = SAM
 trade_goods = tropical_wood
-life_rating = 35 
+life_rating = 35

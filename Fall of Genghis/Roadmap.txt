@@ -2,18 +2,17 @@ BEING DEVELOPED IN THE ORDER LISTED
 
 V1.2 - Riches of the Orient (Released 2026/11/15)
 Extensive content:
-    - Rashidun Caliphate
     - Egypt
     - Sultanate of Rum
-    - Persia
-        - Shia Insurrection
-        - Ilkhanate
-        - Safavid Dynasty
+    - Ilkhanate
 Moderate content:
+    - Safavid Dynasty
     - Afghanistan
+    - Rashidun Caliphate
     - Religious Mechanics
 Minor content:
     - Armenia
+    - Shia Insurrection
 
 V1.3 - The Great Plains (Released 2026/12/17)
 - Rework to the starting map of North America
@@ -29,7 +28,7 @@ Minor content:
     - Kurdish Free State
     - The Occupied Territories
 
-V1.4 - Glory of the Gods
+V1.4 - Glory of the Gods (Pre-production)
 Extensive content:
     - Bolivarian Alliance
     - Castille Rework

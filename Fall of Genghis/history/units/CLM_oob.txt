@@ -26,3 +26,7 @@ army = {
 	}
 
 }
+
+#Relations
+
+CAS = { value = 80 }

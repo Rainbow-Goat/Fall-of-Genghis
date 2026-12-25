@@ -1,4 +1,4 @@
-color = { 13 182 7 }
+color = { 10 137 5 }
 graphical_culture = SouthAmericanGC
 
 party = {

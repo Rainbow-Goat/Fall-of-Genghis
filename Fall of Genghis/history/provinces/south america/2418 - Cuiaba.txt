@@ -1,2 +1,3 @@
+add_core = SAM
 trade_goods = fruit
-life_rating = 25 
+life_rating = 25

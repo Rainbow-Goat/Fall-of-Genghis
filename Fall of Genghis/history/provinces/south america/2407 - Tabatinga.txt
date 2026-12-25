@@ -1,2 +1,3 @@
+add_core = SAM
 trade_goods = timber
-life_rating = 25 
+life_rating = 25

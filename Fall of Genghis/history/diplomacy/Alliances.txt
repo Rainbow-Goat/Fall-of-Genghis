@@ -219,3 +219,33 @@ alliance = {
 	start_date = 1836.1.1
 	end_date = 1935.1.1
 }
+alliance = {
+	first = ECU
+	second = CAS
+	start_date = 1836.1.1
+	end_date = 1935.1.1
+}
+alliance = {
+	first = VNZ
+	second = CAS
+	start_date = 1836.1.1
+	end_date = 1935.1.1
+}
+alliance = {
+	first = CLM
+	second = CAS
+	start_date = 1836.1.1
+	end_date = 1935.1.1
+}
+alliance = {
+	first = PEU
+	second = CAS
+	start_date = 1836.1.1
+	end_date = 1935.1.1
+}
+alliance = {
+	first = CUB
+	second = CAS
+	start_date = 1836.1.1
+	end_date = 1935.1.1
+}

@@ -148,3 +148,33 @@ vassal = {
 	start_date = 1836.1.1
 	end_date = 1945.1.1
 }
+vassal = {
+	first = CAS
+	second = VNZ
+	start_date = 1836.1.1
+	end_date = 1945.1.1
+}
+vassal = {
+	first = CAS
+	second = CLM
+	start_date = 1836.1.1
+	end_date = 1945.1.1
+}
+vassal = {
+	first = CAS
+	second = ECU
+	start_date = 1836.1.1
+	end_date = 1945.1.1
+}
+vassal = {
+	first = CAS
+	second = PEU
+	start_date = 1836.1.1
+	end_date = 1945.1.1
+}
+vassal = {
+	first = CAS
+	second = CUB
+	start_date = 1836.1.1
+	end_date = 1945.1.1
+}

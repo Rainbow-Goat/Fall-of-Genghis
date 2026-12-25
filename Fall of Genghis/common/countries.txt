@@ -367,6 +367,7 @@ GCO		="countries/Gran Colombia.txt"
 #Anti smiley face measures
 AFR     = "countries/Africa.txt"
 AST		= "countries/Australia.txt"
+SAM     = "countries/South America.txt"
 
 #Meta Stuff
 GHO     = "countries/Ghost Country.txt"

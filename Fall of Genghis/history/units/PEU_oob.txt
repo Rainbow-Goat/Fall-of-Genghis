@@ -43,3 +43,7 @@ army = {
 	}
 
 }
+
+#Relations
+
+ECU = { value = -50 }

@@ -2,126 +2,111 @@
 #Ruled by Central America 1836
 #San Jose (52000/13000 POPS)
 2201 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 300
-		militancy = 9
-	}
 
 	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 50
-		militancy = 9
-	}
-
-	officers = {
-		culture = central_american
-		religion = catholic
-		size = 25
+		size = 113
 		militancy = 9
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 125
+		size = 572
 		militancy = 9
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 650
+		size = 919
 		militancy = 9
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 125
+		size = 1519
 		militancy = 9
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 11725
+		size = 9877
 		militancy = 9
 	}
 }
 #Liberia (20000/5000 POPS)
 2202 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 150
-		militancy = 9
-	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 227
 		militancy = 9
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 250
+		size = 357
 		militancy = 9
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 601
 		militancy = 9
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 4500
+		size = 3791
 		militancy = 9
+	}
+	bureaucrats = {
+		culture = central_american
+		religion = catholic
+		size = 24
 	}
 }
 #Limon (12000/3000 POPS)
 2203 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 75
-		militancy = 9
-	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 153
 		militancy = 9
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 150
+		size = 212
 		militancy = 9
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 346
 		militancy = 9
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 2700
+		size = 2275
 		militancy = 9
+	}
+	bureaucrats = {
+		culture = central_american
+		religion = catholic
+		size = 14
 	}
 }

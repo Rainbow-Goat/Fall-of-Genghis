@@ -1,4 +1,5 @@
 color = { 87  92  104 }
+viceroyalty = { 207 161 7 }
 graphical_culture = Generic
 
 party = {
