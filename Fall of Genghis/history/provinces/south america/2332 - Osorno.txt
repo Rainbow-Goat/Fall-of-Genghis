@@ -1,6 +1,3 @@
-owner = FDL
-controller = FDL
-add_core = FDL
 add_core = SAM
 trade_goods = grain
 life_rating = 35

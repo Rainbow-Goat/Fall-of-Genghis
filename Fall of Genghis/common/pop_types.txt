@@ -610,21 +610,24 @@ assimilation_chance =
 	}
 	modifier = {
 		factor = 11
-		has_country_flag = integralist_constitution
+		country = {
+			has_country_flag = integralist_constitution
+		}
 	}
 	modifier = {
 		factor = 22
-		has_country_flag = magyarization
+		country = {
+			has_country_flag = magyarization
+		}
 	}
 	modifier = {
 		factor = 20
-		AND = {
+		country = {
 			has_country_flag = rum_assimilation_boost
-			OR = {
-				has_pop_culture = novum_greek
-				has_pop_culture = armenian
-			}
-
+		}
+		OR = {
+			has_pop_culture = novum_greek
+			has_pop_culture = armenian
 		}
 	}
 	modifier = {
@@ -683,7 +686,9 @@ assimilation_chance =
 		factor = -1
 		is_accepted_culture = yes
 		NOT = {
-			has_country_flag = magyarization
+			country = {
+				has_country_flag = magyarization
+			}
 		}
 	}
 

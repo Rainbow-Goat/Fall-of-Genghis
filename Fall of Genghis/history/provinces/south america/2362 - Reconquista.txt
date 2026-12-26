@@ -1,5 +1,4 @@
-owner = FDL
-controller = FDL
+add_core = BOL
 add_core = FDL
 add_core = SAM
 trade_goods = cattle

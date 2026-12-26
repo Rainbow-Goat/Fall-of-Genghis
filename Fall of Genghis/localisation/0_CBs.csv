@@ -139,6 +139,18 @@ war_against_natives_cb;Claim the Frontier;x;
 war_against_natives_cb_desc;We must stake our claim on the Frontier;x;
 war_against_natives_cb_setup;Seize a border province from a native tribe;x;
 war_against_natives_cb_short;Take a province from $RECIPIENT$;x;
+scripted_war_for_land_cb;War for Land;x;
+scripted_war_for_land_cb_desc;Seize our claims from $RECIPIENT$;x;
+scripted_war_for_land_cb_short;Seize our claims from $RECIPIENT$;x;
+scripted_war_for_land_cb_setup;Seize specific claims from $RECIPIENT$;x;
+scripted_war_dynastic_cb;War of Royal Succession;x;
+scripted_war_dynastic_cb_short;Claim the throne of $RECIPIENT$;x;
+scripted_war_dynastic_cb_desc;Install a member of our dynasty on the throne of $RECIPIENT$;x;
+scripted_war_dynastic_cb_setup;Claim the throne of $RECIPIENT$;x;
+scripted_war_for_treaty_cb;Treaty War;x;
+scripted_war_for_treaty_cb_short;Enforce a treaty on $RECIPIENT$;x;
+scripted_war_for_treaty_cb_desc;Enforce a special treaty on $RECIPIENT$;x;
+scripted_war_for_treaty_cb_setup;Enforce a treaty on $RECIPIENT$;x;
 negotiated_transfer;Negotiated Transfer;;;;;;;x
 negotiated_transfer_cb;Negotiated Transfer §R(!)§!;;;;;;;x
 negotiated_transfer_cb_desc;§YCAN BE USED FOR YOURSELF OR A HUMAN ALLY.§! Take a state or colonial region from another player with no effect on infamy, prestige, or jingoism, with their consent;;;;;;;x
